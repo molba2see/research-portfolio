@@ -106,18 +106,20 @@
   "art": "mdae",
   "label": "WORKING PAPER / RECOMMENDATION",
   "title": "MDAE · 양측 콜드스타트 추천 논문",
-  "subtitle": "마스킹 듀얼타워 오토엔코더로 인플루언서–제품 매칭",
+  "subtitle": "마스킹 듀얼타워 오토엔코더와 선행연구 재현",
   "date": "2026 · 작성 중",
-  "status": "원고·실험·Figure 작업",
-  "role": "원고·평가 검토 · 모델 설명 · 발표와 Figure",
+  "status": "원고 · 선행연구 재현 · Figure",
+  "role": "원고·평가 검토 · 모델 재현 · 공통 실행기·임베딩 추론 · 발표와 Figure",
   "tags": [
    "Masked Autoencoder",
    "Two-Tower",
-   "BPR",
+   "BGE-M3",
+   "HGIB",
+   "RecBole-PJF",
    "Cold-start"
   ],
-  "repo": null,
-  "summary": "인플루언서와 제품 양측이 모두 신규인 콜드스타트 상황에서, 마스킹 듀얼타워 오토엔코더로 공유 표현을 학습해 매칭하는 추천 논문 작업입니다.",
+  "repo": "https://github.com/molba2see/hgib",
+  "summary": "인플루언서와 제품 양측이 모두 신규인 콜드스타트 상황에서 마스킹 듀얼타워 오토엔코더로 공유 표현을 학습해 매칭하는 추천 논문 작업과, 그 선행연구로서 행동 그래프·텍스트 기반 추천모델을 매칭 도메인에 재현·비교한 기록입니다.",
   "sections": [
    [
     "연구 질문",
@@ -129,18 +131,59 @@
    ],
    [
     "개인 기여",
-    "한·영 원고 검토와 문단별 정리, 전처리·마스킹·공유 투영·양방향 BPR·평가 조건 설명, 모델 구조와 결과표 Figure 제작, 10분 발표와 패널토크 준비를 맡았습니다."
+    "한·영 원고 검토와 문단별 정리, 전처리·마스킹·공유 투영·양방향 BPR·평가 조건 설명, 모델 구조·결과표 Figure 제작과 발표·패널토크 준비를 맡았습니다. 선행연구 재현에서는 HGIB 도메인 적용, 공통 실행기와 임베딩 추론 경로 구성을 담당했습니다."
+   ],
+   [
+    "선행연구 재현 · 베이스라인",
+    "조회·상세 확인·지원·홍보·주문 등 여러 행동을 보조 그래프로, 승인된 지원을 목표 신호로 두는 매칭 문제에 HGIB를 적용했습니다. link_d 로더가 쇼핑몰을 사용자 노드, 인플루언서를 아이템 노드로 구성하고 소개·카테고리·제목·캡션·해시태그를 BGE-M3로 인코딩합니다. RecBole-PJF 기반으로 BPR·NeuMF·LightGCN을 비교했고, 2026-08-10 단일 실행 Test Recall@5는 BPR 0.2653 / NeuMF 0.2097 / LightGCN 0.2283으로 기록됐습니다."
+   ],
+   [
+    "공통 실행 · 추론 경로",
+    "HGIB·MBCGCN·RecBole을 공통 run.py에서 실행하도록 구성하고, MBCGCN 입력 변환과 RecBole atomic 파일 생성 경로를 정리했습니다. 별도 추론 모듈은 인플루언서·상품의 수치·범주·텍스트 특성을 결합해 MaskedAEEncoder 임베딩을 산출합니다."
    ],
    [
     "산출물",
     "영어·한국어 원고, 그림 후보 19개와 편집용 자료, 고유 참고 논문 67편의 조사 기록을 정리했습니다. Cold–Cold 평가와 공유 projection은 현재 원고 기준으로 구분해 과거 초안 수치와 합산하지 않았습니다."
+   ],
+   [
+    "평가의 범위",
+    "재현 저장소 기본 설정은 사용자별 80/10/10 무작위 분할, uni20 샘플링, seed 2020, Recall@5 기반 모델 선택입니다. 실행 시 설정이 덮어써질 수 있어 단일 실행 결과를 다른 조건이나 전체 후보 랭킹과 직접 비교하지 않았습니다."
+   ],
+   [
+    "남은 연구 질문",
+    "신규 인플루언서와 시간 순서 분할에서도 텍스트·그래프 결합의 이득이 유지되는지 검증하고 싶습니다. 행동 채널·특성을 각각 제거하는 실험과 반복 시드의 평균·분산 보고를 계획하고 있습니다."
    ]
   ],
-  "note": "작성 중인 논문입니다. 저자 순서·투고처·심사·게재 여부는 확정하지 않았고, 파일명에 특정 학술지가 있다는 사실만으로 투고·접수를 단정하지 않았습니다. 수집 자료 기준 요약이며 실험을 재실행하지 않았습니다.",
-  "links": [],
+  "note": "작성 중인 논문입니다. 저자 순서·투고처·심사·게재 여부는 확정하지 않았고, 파일명에 특정 학술지가 있다는 사실만으로 투고·접수를 단정하지 않았습니다. HGIB·MBCGCN은 선행연구 코드 기반 재현·적용이며 원 논문의 모델 제안이나 게재 실적을 개인 성과로 주장하지 않습니다. 수치는 저장된 단일 실행 기록으로 재실행·재검증하지 않았습니다.",
+  "links": [
+   [
+    "HGIB 코드",
+    "https://github.com/molba2see/hgib"
+   ],
+   [
+    "베이스라인 결과 CSV",
+    "https://github.com/molba2see/RecBole/blob/main/results/full_run_retry/model_results.csv"
+   ],
+   [
+    "기본 평가 설정",
+    "https://github.com/molba2see/RecBole/blob/main/recbole_pjf/properties/overall.yaml"
+   ],
+   [
+    "통합 모델 실행 코드 · 비공개",
+    "https://github.com/molba2see/model_inference"
+   ],
+   [
+    "임베딩 추론 모듈 · 비공개",
+    "https://github.com/molba2see/inference"
+   ],
+   [
+    "연구·Figure 작업 자료 · 비공개",
+    "https://github.com/molba2see/lafd2"
+   ]
+  ],
   "kind": "research",
-  "outcome_kind": "원고·Figure 작업",
-  "outcome": "한·영 원고와 그림 후보 19개·참고 논문 67편 정리, 발표·패널토크 준비 · 투고·게재 미확정"
+  "outcome_kind": "원고·Figure · 선행연구 재현",
+  "outcome": "한·영 원고·그림 후보 19개·참고 논문 67편과 발표 준비 · HGIB 도메인 적용과 3개 베이스라인 비교·공통 실행·추론 경로 구성 (투고·게재 미확정)"
  },
  {
   "id": "feduf",
@@ -187,85 +230,6 @@
   "kind": "research",
   "outcome_kind": "원고·실험 검토",
   "outcome": "제안·사전등록·실험·선행연구로 이어지는 자료 검토와 평가 해석 · 저장된 분석 기준, 투고·게재 미확정"
- },
- {
-  "id": "recommendation",
-  "type": "recommendation",
-  "art": "research",
-  "label": "GRAPH LEARNING / EXPERIMENTS",
-  "title": "추천모델 재현과 적용",
-  "subtitle": "행동 그래프와 텍스트를 매칭 도메인에 적용",
-  "date": "2026 여름",
-  "status": "재현 및 실험 기록",
-  "role": "모델 재현 · 공통 실행기 · 임베딩 추론",
-  "tags": [
-   "HGIB",
-   "BGE-M3",
-   "RecBole-PJF",
-   "Graph"
-  ],
-  "repo": "https://github.com/molba2see/hgib",
-  "summary": "쇼핑몰과 인플루언서의 행동 신호를 추천모델 입력으로 구성하고 선행연구 모델의 도메인 적용과 베이스라인 비교를 진행했습니다.",
-  "sections": [
-   [
-    "문제와 접근",
-    "조회, 상세 확인, 지원, 홍보와 주문 등 여러 행동을 보조 그래프로 활용하고, 승인된 지원을 목표 신호로 다루는 매칭 문제입니다."
-   ],
-   [
-    "구현 기록",
-    "HGIB 저장소의 link_d 로더는 쇼핑몰을 사용자 노드, 인플루언서를 아이템 노드로 구성합니다. 소개·카테고리·제목·캡션·해시태그를 BGE-M3로 인코딩하고 통계 특성과 결합하는 경로가 구현되어 있습니다."
-   ],
-   [
-    "베이스라인 실험",
-    "RecBole-PJF 기반 저장소에 BPR, NeuMF, LightGCN 등의 실행 경로와 결과 CSV를 관리했습니다. 2026년 8월 10일 단일 실행에서 Test Recall@5는 BPR 0.2653, NeuMF 0.2097, LightGCN 0.2283으로 기록됐습니다."
-   ],
-   [
-    "비공개 코드에서 확인한 확장",
-    "HGIB·MBCGCN·RecBole을 공통 run.py에서 실행하도록 구성하고, MBCGCN 입력 변환과 RecBole atomic 파일 생성 경로를 정리했습니다. 별도 추론 모듈에서는 인플루언서와 상품의 수치·범주·텍스트 특성을 결합해 MaskedAEEncoder의 임베딩을 산출하는 함수를 제공합니다."
-   ],
-   [
-    "연구 자료 정리",
-    "MDAE 관련 원고 검토, 참고 논문 리서치, 모델 구조와 결과표의 Figure 제작 자료를 관리했습니다. 현재 원고와 이전 설계의 차이를 문서로 구분했습니다. 논문 조사·시각화 작업 기록이며, 저자 등재나 게재 성과가 확인된 상태는 아닙니다."
-   ],
-   [
-    "평가의 범위",
-    "저장소 기본 설정은 사용자별 80/10/10 무작위 분할, uni20 샘플링 평가, seed 2020, Recall@5 기반 모델 선택입니다. 실행 시 설정이 덮어써질 수 있어 단일 실행 결과를 다른 실험 조건이나 전체 후보 랭킹과 직접 비교하지 않습니다."
-   ],
-   [
-    "다음 연구 질문",
-    "신규 인플루언서와 시간 순서 분할에서도 텍스트·그래프 결합의 이득이 유지되는지 검증하고 싶습니다. 행동 채널과 특성을 각각 제거하는 실험, 반복 시드의 평균 및 분산 보고를 계획하고 있습니다."
-   ]
-  ],
-  "note": "HGIB와 MBCGCN은 선행연구 코드 기반 재현·적용 프로젝트입니다. 원 논문의 모델 제안이나 게재 실적을 개인 성과로 주장하지 않습니다.",
-  "links": [
-   [
-    "HGIB 코드",
-    "https://github.com/molba2see/hgib"
-   ],
-   [
-    "결과 CSV",
-    "https://github.com/molba2see/RecBole/blob/main/results/full_run_retry/model_results.csv"
-   ],
-   [
-    "기본 평가 설정",
-    "https://github.com/molba2see/RecBole/blob/main/recbole_pjf/properties/overall.yaml"
-   ],
-   [
-    "통합 모델 실행 코드 · 비공개",
-    "https://github.com/molba2see/model_inference"
-   ],
-   [
-    "임베딩 추론 모듈 · 비공개",
-    "https://github.com/molba2see/inference"
-   ],
-   [
-    "연구·Figure 작업 자료 · 비공개",
-    "https://github.com/molba2see/lafd2"
-   ]
-  ],
-  "kind": "research",
-  "outcome_kind": "재현 · 실험 관리",
-  "outcome": "HGIB 도메인 적용, 3개 베이스라인 결과 비교와 공통 실행·추론 경로 구성"
  },
  {
   "id": "persona",
