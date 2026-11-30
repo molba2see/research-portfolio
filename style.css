@@ -126,6 +126,7 @@ body{background:var(--paper);color:var(--ink)}
 .project-art.cicd{background:linear-gradient(135deg,#ffe8dd,#e6eef0)}
 .project-art.recipe{background:linear-gradient(135deg,#ffe4d4,#ffd7c6)}
 .project-art.blackjack{background:linear-gradient(135deg,#ffe8db,#f3dcc9)}
+.project-art.chiikawa{background:linear-gradient(135deg,#ffe6dc,#ffd0dd)}
 .project-art .art-word{color:#c0392b!important}
 .project-art.match .art-word{color:#fff!important}
 .outcome-box{background:#ffece3;border-color:#f6d2c5}
