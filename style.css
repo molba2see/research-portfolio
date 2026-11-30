@@ -135,6 +135,14 @@ body{background:var(--paper);color:var(--ink)}
 .project-art.has-photo .art-label{left:14px;top:12px}
 .project-art.has-photo .art-id{right:14px;bottom:12px}
 .detail-photo{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:12px;margin:2px 0 20px;background:#fff}
+/* Major-category segmented control + classification chips */
+.segmented{display:inline-flex;flex-wrap:wrap;gap:3px;background:#ffe3d8;border:1px solid #f3cdbf;border-radius:30px;padding:4px;margin:2px 0 16px}
+.segmented button{border:0;background:transparent;border-radius:30px;padding:8px 20px;font-size:12px;font-weight:600;color:#9a6f66}
+.segmented button.active{background:#e34234;color:#fff;box-shadow:0 2px 0 #b5362a}
+.segmented button:not(.active):hover{color:#c0392b}
+.tags .tag-major,.class-row .tag-major{background:#e34234;color:#fff;border:1px solid #e34234;font-weight:700;letter-spacing:.2px}
+.class-row{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 20px}
+@media(max-width:760px){.segmented button{padding:7px 14px}}
 .project-art.match .art-word{color:#fff!important}
 .outcome-box{background:#ffece3;border-color:#f6d2c5}
 .outcome-box>span{color:#b5362a}.outcome-box p{color:#5a3b36}
