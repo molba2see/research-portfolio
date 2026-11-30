@@ -128,6 +128,13 @@ body{background:var(--paper);color:var(--ink)}
 .project-art.blackjack{background:linear-gradient(135deg,#ffe8db,#f3dcc9)}
 .project-art.chiikawa{background:linear-gradient(135deg,#ffe6dc,#ffd0dd)}
 .project-art .art-word{color:#c0392b!important}
+/* Real project/paper photos */
+.project-art.has-photo{padding:0}
+.project-art.has-photo img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block}
+.project-art.has-photo .art-label,.project-art.has-photo .art-id{background:rgba(58,30,28,.6);color:#fff;padding:3px 9px;border-radius:20px;opacity:1}
+.project-art.has-photo .art-label{left:14px;top:12px}
+.project-art.has-photo .art-id{right:14px;bottom:12px}
+.detail-photo{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:12px;margin:2px 0 20px;background:#fff}
 .project-art.match .art-word{color:#fff!important}
 .outcome-box{background:#ffece3;border-color:#f6d2c5}
 .outcome-box>span{color:#b5362a}.outcome-box p{color:#5a3b36}
