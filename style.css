@@ -127,6 +127,7 @@ body{background:var(--paper);color:var(--ink)}
 .project-art.recipe{background:linear-gradient(135deg,#f0e7d3,#e3d1b6)}
 .project-art.blackjack{background:linear-gradient(135deg,#efe7d3,#e0d2b4)}
 .project-art.chiikawa{background:linear-gradient(135deg,#efe6d2,#e4cfca)}
+.project-art.dodumrun{background:linear-gradient(135deg,#f0e7d2,#e1d0b0)}
 .project-art .art-word{color:#7c001a!important}
 /* Real project/paper photos */
 .project-art.has-photo{padding:0}
