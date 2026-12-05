@@ -30,6 +30,7 @@ const workPanels={projects:document.querySelector('#projects-panel'),research:do
 function switchWorkTab(name){if(!workPanels[name])return;workTabs.forEach(t=>{const on=t.dataset.tab===name;t.classList.toggle('active',on);t.setAttribute('aria-selected',on?'true':'false')});Object.entries(workPanels).forEach(([k,el])=>{if(el)el.hidden=k!==name})}
 workTabs.forEach(t=>t.addEventListener('click',()=>switchWorkTab(t.dataset.tab)));
 document.querySelectorAll('[data-gototab]').forEach(a=>a.addEventListener('click',()=>switchWorkTab(a.dataset.gototab)));
+document.querySelectorAll('[data-rseg]').forEach(btn=>btn.addEventListener('click',()=>{const v=btn.dataset.rseg;document.querySelectorAll('[data-rseg]').forEach(b=>{b.classList.toggle('active',b===btn);b.setAttribute('aria-pressed',b===btn?'true':'false')});const rv=document.querySelector('#research-view'),vv=document.querySelector('#reviews-view');if(rv)rv.hidden=v!=='research';if(vv)vv.hidden=v!=='reviews';}));
 const todoHtml='<span class="todo">보완 필요</span>';
 const fieldVal=v=>(!v||v==='보완 필요')?todoHtml:esc(v);
 const linkList=p=>`<div class="detail-links">${p.links.map(([label,url])=>`<a href="${url}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>`).join('')}</div>`;
