@@ -13,5 +13,23 @@
    { "abbrev": "FedMemPrune", "title": "Rethinking Federated Unlearning via the Lens of Memorization", "authors": "Wei et al.", "year": 2026, "url": "" },
    { "abbrev": "ERASE", "title": "ERASE — A Real-World Aligned Benchmark for Unlearning in Recommender Systems", "authors": "Lubitzsch et al.", "year": 2026, "url": "" }
   ]
+ },
+ {
+  "venue": "D&A · 세션 강의 (발표자)",
+  "date": "2025",
+  "note": "빅데이터 분석 학회 D&A 세션에서 직접 강의·발표한 영상",
+  "papers": [
+   { "abbrev": "Deep 6차시", "title": "ResNet · GoogLeNet 리뷰", "authors": "D&A Deep Session", "year": 2025, "url": "https://youtu.be/A5_XWvtZouY" },
+   { "abbrev": "Basic 3차시", "title": "Python 객체지향 · 클래스 · 모듈", "authors": "D&A Basic Session", "year": 2025, "url": "https://youtu.be/jujD8GTh4Qg" }
+  ]
+ },
+ {
+  "venue": "D&X:W Conference · 발표",
+  "date": "2025–2026",
+  "note": "X:AI·D&A 연합 컨퍼런스에서 발표한 팀 프로젝트",
+  "papers": [
+   { "abbrev": "2025", "title": "Personal Port Color — 개인 성향에 맞춘 종목 리포트", "authors": "제2회 D&X:W · LLM 팀", "year": 2025, "url": "https://youtu.be/WF4iKWyuRB0" },
+   { "abbrev": "2026", "title": "모여락 — 밴드 합주·공연 팀 매칭 플랫폼", "authors": "제3회 D&X:W · 서비스 2팀", "year": 2026, "url": "https://youtu.be/J99mc-nt1m4" }
+  ]
  }
 ]
