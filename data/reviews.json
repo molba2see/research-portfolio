@@ -1,0 +1,17 @@
+[
+ {
+  "venue": "FedUF · 선행연구 리뷰",
+  "date": "2026.10",
+  "note": "연합·추천 언러닝 논문 8편을 핵심 주장·방법·실험·한계와 FedUF와의 관계로 정리 (리뷰 발표자료 160장)",
+  "papers": [
+   { "abbrev": "FRU", "title": "Federated Unlearning for On-Device Recommendation", "authors": "Yuan et al.", "year": 2023, "url": "" },
+   { "abbrev": "SRU", "title": "On the Effectiveness of Unlearning in Session-Based Recommendation", "authors": "Xin et al.", "year": 2024, "url": "" },
+   { "abbrev": "SalUn", "title": "SalUn: Empowering Machine Unlearning via Gradient-Based Weight Saliency in Both Image Classification and Generation", "authors": "Fan et al.", "year": 2024, "url": "" },
+   { "abbrev": "FedAU²", "title": "FedAU²: Attribute Unlearning for User-Level Federated Recommender Systems with Adaptive and Robust Adversarial Training", "authors": "Li et al.", "year": 2025, "url": "" },
+   { "abbrev": "SURF", "title": "SURF: Subtractive Updates for Recommender Forgetting", "authors": "Betello et al.", "year": 2026, "url": "" },
+   { "abbrev": "FedShare", "title": "Federated Learning and Unlearning for Recommendation with Personalized Data Sharing", "authors": "Qu et al.", "year": 2026, "url": "" },
+   { "abbrev": "FedMemPrune", "title": "Rethinking Federated Unlearning via the Lens of Memorization", "authors": "Wei et al.", "year": 2026, "url": "" },
+   { "abbrev": "ERASE", "title": "ERASE — A Real-World Aligned Benchmark for Unlearning in Recommender Systems", "authors": "Lubitzsch et al.", "year": 2026, "url": "" }
+  ]
+ }
+]

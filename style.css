@@ -194,3 +194,19 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline-color:#7c001a
 .ku-crest{display:flex;align-items:center;margin-left:18px;flex-shrink:0}
 .ku-crest img{height:54px;width:auto;display:block;border-radius:4px}
 @media(max-width:760px){.ku-crest img{height:40px}.ku-crest{margin-left:10px}}
+
+/* Paper reviews section */
+.review-list{display:flex;flex-direction:column;gap:30px}
+.review-group{border-top:1px solid var(--line);padding-top:20px}
+.review-group-head{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:12px}
+.review-group-head h3{font-size:18px;font-weight:600;color:var(--green)}
+.review-group-head span{font-size:11px;color:var(--muted);line-height:1.6;word-break:keep-all}
+.review-group ol{list-style:none;margin:0;padding:0;counter-reset:rv}
+.review-group ol li{counter-increment:rv;padding:12px 0 12px 36px;border-bottom:1px dashed var(--line);position:relative}
+.review-group ol li:last-child{border-bottom:0}
+.review-group ol li:before{content:counter(rv,decimal-leading-zero);position:absolute;left:0;top:13px;font-family:var(--serif);font-size:15px;color:#b89b63}
+.rv-title{font-size:13px;line-height:1.6;word-break:keep-all}
+.rv-title b{color:var(--green);margin-right:7px}
+.rv-title a{color:var(--green)}
+.rv-meta{font-size:11px;color:var(--muted);margin-top:3px}
+@media(max-width:760px){.review-group ol li{padding-left:28px}}
