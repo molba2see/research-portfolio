@@ -134,6 +134,7 @@
   - 데이터 적합도 문제의식 | 데이터의 과제 적합도가 결과를 좌우한다는 점을 확인했고, 후속으로 평가자 편향·응답 길이·제시 순서 효과와 긴 대화 일반화를 검증 과제로 남겼습니다.
 - 비고(note): 평가 설계와 결과는 팀의 기록입니다. 사람 평가의 응답자 수와 원점수에 대한 확인 없이 개선율을 제시하지 않았습니다.
 - 링크(links):
+  - 발표 영상 · 6th ADV 최종 발표 (에겐 테토 모델) | https://youtu.be/4EfPbqHBqwo
   - 발표 및 학습 기록 | https://app.notion.com/p/e389082a41fc8357ad3201fa4a604413
 - 카드 성과 종류(outcome_kind): 팀 비교 실험
 - 카드 성과 한 줄(outcome): 두 페르소나 × 세 학습 조건의 6개 모델 비교 · 일부 모델 학습과 최종 발표 담당
@@ -164,6 +165,7 @@
 - 링크(links):
   - 프로젝트 코드 | https://github.com/molba2see/Personal-Port-Color
   - 최종 발표 PDF | https://drive.google.com/file/d/1_7gyQNyCLge4HwthdG3da3VPoyUkFMX1/view
+  - 발표 영상 · 2025 D&X:W 컨퍼런스 | https://youtu.be/WF4iKWyuRB0
 - 카드 성과 종류(outcome_kind): 서비스 시연 · 발표
 - 카드 성과 한 줄(outcome): 성향별 종목 보고서 생성 시연 · 4인 팀장으로 연합 컨퍼런스 발표
 
@@ -387,6 +389,7 @@
 - 링크(links):
   - 본인 음악 분석 코드 · 비공개 | https://github.com/D-X-W-Service-2/moyeorock-ai/tree/main/eunjin
   - 추천 작업 브랜치 | https://github.com/D-X-W-Service-2/moyeorock-ai/tree/codex/backend-ai-api-20261111
+  - 발표 영상 · 2026 D&X:W 컨퍼런스 | https://youtu.be/J99mc-nt1m4
 - 카드 성과 종류(outcome_kind): 실측·통제 평가 · 추천
 - 카드 성과 한 줄(outcome): 한 곡 전처리 132→35.4초, 인위적 변화 11/11 탐지 · 곡·팀원 추천 API 구성
 
@@ -558,15 +561,14 @@
 - 성과 한 줄(outcome): 제안·사전등록·실험·선행연구로 이어지는 자료 검토와 평가 해석 · 저장된 분석 기준, 투고·게재 미확정
 
 ### 논문 리뷰 (Research 탭 · "논문 리뷰" 세그먼트)
-> 데이터 출처: `data/reviews.json` (사이트에서 영상/글 칩으로 자동 렌더링). 아래는 그룹·편수 요약입니다.
+> 데이터 출처: `data/reviews.json` (사이트에서 영상/글 칩으로 자동 렌더링).
 
 - **논문 리뷰 · 영상 & 블로그** (X:AI · galaxyou.tistory.com) — 학회에서 읽고 발표한 논문 22편 (발표 영상 7편, 블로그 정리 글 20편)
   - CV·검출: ResNet · Inception · U-Net · SPPNet · Fast R-CNN · YOLO · Faster R-CNN · RetinaNet · Mask R-CNN
   - 생성·표현: VAE · GAN
   - NLP·LLM: Transformer · GPT · BERT · Seq2Seq · T5 · ELECTRA · BART · GPT-3 · RAG · DSPy · Alpaca
-- **FedUF · 선행연구 리뷰** (2026.10) — 연합·추천 언러닝 논문 8편 (리뷰 발표자료 160장): FRU · SRU · SalUn · FedAU² · SURF · FedShare · FedMemPrune · ERASE
-- **학회 세션 강의 (발표자)** (2025–2026) — 직접 강의·발표한 영상 3편: D&A Deep 6차시(ResNet·GoogLeNet) · D&A Basic 3차시(Python 객체지향) · X:AI 7기 DEEP PREVIEW 2주차(CV)
-- **컨퍼런스·프로젝트 발표** (2025–2026) — 팀 프로젝트 발표 3편: 2025 D&X:W Personal Port Color · 2026 D&X:W 모여락 · 6th ADV 에겐 테토 모델
+
+> 학회 세션 강의(발표자) 영상은 → 05 활동 섹션의 해당 학회(X:AI·D&A) 카드로, 컨퍼런스·프로젝트 발표 영상은 → 02 해당 프로젝트(페르소나·Personal Port Color·모여락) 링크로 이동했습니다. FedUF 선행연구 리뷰 그룹은 제외했습니다.
 
 ## 03 / EXPERIMENT NOTE — 결과를 기록하고, 조건을 함께 읽습니다.
 부제: 추천 베이스라인의 저장된 단일 실행 기록. 수치의 차이와 실험의 범위를 함께 살펴봅니다.
@@ -600,8 +602,11 @@
   - 수어동아리 활동을 꾸준히 이어오며 부회장을 맡고 있습니다. 한국수어 AI 프로젝트와 함께 수어에 대한 관심과 대학생활을 소개합니다. _[수어, 동아리 부회장]_
 - **X:AI** (국민대학교 인공지능 학회) — 운영진 · 기획 운영 · 2025.11.16 – 현재
   - Base·ADV 세션 참여에 이어 운영진으로 기획 운영을 맡고 있습니다. 학회 프로젝트에서는 페르소나 파인튜닝과 최종 발표를 경험했습니다. _[학회 운영, AI 프로젝트]_
+  - 강의 영상(발표자): Computer Vision — 7기 DEEP PREVIEW 2주차 | https://youtu.be/Zb6VLXjArog
 - **D&A** (국민대학교 빅데이터 분석 학회) — 운영진 · 홍보 팀장 · 2024.11.18 – 2025.11.15
   - Basic 세션을 수강한 뒤 홍보 팀장으로 활동했습니다. D&A·X:AI·WINK 연합 컨퍼런스에서는 Personal Port Color의 LLM 팀장으로 개발과 발표를 주도했습니다. _[홍보 팀장, 연합 컨퍼런스]_
+  - 강의 영상(발표자): ResNet·GoogLeNet 리뷰 (Deep 6차시) | https://youtu.be/A5_XWvtZouY
+  - 강의 영상(발표자): Python 객체지향·클래스·모듈 (Basic 3차시) | https://youtu.be/jujD8GTh4Qg
 - **드림멘토 10기** (국민대학교 입학처) — 드림멘토 · 2023.03.28 – 2025.02.12
   - 입학 후 국민대학교 입학처 드림멘토 10기로 활동하며 학업과 대외 활동을 함께 이어갔습니다. _[대외 활동, 드림멘토]_
 
