@@ -417,3 +417,11 @@ html.dark .paper-pdf-frame{background:#2a2420}
 /* 카드 전체 클릭 (프로젝트 읽기 버튼 제거 후) */
 .project-card{cursor:pointer}
 .project-card:focus-visible{outline:3px solid #de8b2f;outline-offset:5px}
+
+/* 기타 프로젝트 더보기 */
+.misc-more{display:flex;justify-content:center;margin-top:34px}
+.misc-more button[hidden]{display:none}
+.misc-more button{border:1px solid var(--line);background:var(--white);color:#7c001a;font-size:12px;font-weight:600;letter-spacing:.3px;padding:12px 28px;border-radius:30px;cursor:pointer;transition:border-color .2s,transform .2s,box-shadow .2s}
+.misc-more button:hover{border-color:#c98a5a;transform:translateY(-1px);box-shadow:0 5px 16px rgba(124,0,26,.09)}
+html.dark .misc-more button{background:#221b17;color:#ef7a86;border-color:#352b25}
+html.dark .misc-more button:hover{border-color:#4a3a30;box-shadow:0 6px 18px rgba(0,0,0,.4)}
