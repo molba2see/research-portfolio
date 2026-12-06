@@ -31,4 +31,4 @@ python -m http.server 8765
 
 GitHub Pages는 `main` 브랜치의 루트를 배포합니다. 프로젝트 원고는 `app.js`, 화면은 `index.html`과 `style.css`, 다운로드 문서는 `assets/`에 있습니다.
 
-연락: molba2see@gmail.com
+연락: 20232861@kookmin.ac.kr

@@ -14,7 +14,7 @@
 - 제목(title): 이은진 · Research Portfolio
 - 설명(description): 이은진의 연구 포트폴리오. 추천시스템, 언어모델과 한국수어 AI 프로젝트 및 실험 기록을 소개합니다.
 - 테마색(theme-color): #7c001a (크림슨 + 크림 톤)
-- 이메일: molba2see@gmail.com · GitHub: https://github.com/molba2see
+- 이메일: 20232861@kookmin.ac.kr · GitHub: https://github.com/molba2see
 
 ## 헤더 / 내비게이션
 - 워드마크: EUNJIN LEE — RESEARCH PORTFOLIO
@@ -551,7 +551,7 @@
 
 ## CONTACT — 연구에 관한 대화를 기다립니다.
 - 설명: 추천시스템, 언어모델, 접근성을 위한 AI에 관심이 있습니다.
-- 이메일: molba2see@gmail.com
+- 이메일: 20232861@kookmin.ac.kr
 - GitHub: https://github.com/molba2see
 
 ## 푸터

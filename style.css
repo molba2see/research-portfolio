@@ -430,3 +430,11 @@ html.dark .misc-more button:hover{border-color:#4a3a30;box-shadow:0 6px 18px rgb
 #project-grid .project-art{aspect-ratio:16/9;height:auto}
 #project-grid .project-art svg{height:auto;max-height:180px}
 @media(max-width:760px){#project-grid .project-art{height:auto}}
+.to-top{position:fixed;right:28px;bottom:28px;z-index:90;width:46px;height:46px;border-radius:50%;border:0;background:var(--green);color:var(--paper);font-size:20px;line-height:1;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px #a95d2140;opacity:0;visibility:hidden;transform:translateY(14px);pointer-events:none;transition:opacity .25s,transform .25s,visibility .25s,background .2s,box-shadow .2s}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);pointer-events:auto}
+.to-top:hover{background:#b15f22;box-shadow:0 10px 26px #a95d2155}
+.to-top.show:hover{transform:translateY(-3px)}
+.to-top.show:active{transform:translateY(-1px)}
+html.dark .to-top{background:#e24b5d;color:#181311;box-shadow:0 6px 20px #0006}
+html.dark .to-top:hover{background:#ef7a86}
+@media(max-width:760px){.to-top{right:16px;bottom:16px;width:42px;height:42px;font-size:18px}}

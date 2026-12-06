@@ -279,7 +279,7 @@
   "kind": "research",
   "outcome_kind": "원고 투고·심사 중 · 선행연구 재현",
   "outcome": "한·영 원고·그림 후보 19개·참고 논문 67편 · HGIB 도메인 적용과 3개 베이스라인 비교·공통 실행·추론 경로 구성 (ESWA 투고 후 심사 중)",
-  "image": "assets/projects/mdae.png",
+  "image": "assets/projects/mdae-arch.jpg",
   "major": [
    "AI"
   ],
@@ -300,7 +300,7 @@
     "label": "FedUF 논문 원고 (작성 중)"
    }
   ],
-  "cardImage": "assets/projects/feduf-cover.jpg",
+  "cardImage": "assets/projects/feduf-arch.jpg",
   "type": "recommendation",
   "art": "feduf",
   "label": "WORKING PAPER / FEDERATED UNLEARNING",
@@ -350,7 +350,8 @@
   "detail": [
    "추천시스템",
    "머신러닝"
-  ]
+  ],
+  "image": "assets/projects/feduf-arch.jpg"
  },
  {
   "id": "persona",
@@ -1101,7 +1102,7 @@
   "title": "모아 · 파일 라이프사이클 에이전트",
   "subtitle": "아이폰 캡처와 강의자료를 맥에서 정리하는 로컬 에이전트",
   "date": "2026 가을",
-  "status": "KCC 캡스톤 동상 · 팀 성과",
+  "status": "KCC 동아리 캡스톤 동상 · 팀 성과",
   "role": "파일 분류 흐름 · Mac 에이전트와 웹 연동",
   "tags": [
    "Qwen3-1.7B",
@@ -1139,7 +1140,7 @@
   "competition": false,
   "kind": "project",
   "outcome_kind": "팀 수상 · 에이전트 시연",
-  "outcome": "2026 한국컴퓨터종합학술대회(KCC) 캡스톤 프로젝트 동상 · 캡처·강의자료 분류, 사용자 승인과 되돌리기, 웹 상태 연결",
+  "outcome": "KCC 동아리 캡스톤 프로젝트 동상 · 캡처·강의자료 분류, 사용자 승인과 되돌리기, 웹 상태 연결",
   "category": "팀 프로젝트",
   "benefitName": "모아 — 아이폰 캡처·강의자료를 맥에서 알아서 정리하는 로컬 에이전트",
   "problem": "다운로드·바탕화면에 쌓이는 강의자료·캡처·설치 파일을 매번 확인해 정리하는 반복 작업을 줄이려 했습니다.",
@@ -1169,7 +1170,7 @@
    "CV",
    "백엔드"
   ],
-  "result": "2026 한국컴퓨터종합학술대회(KCC) 캡스톤 프로젝트 동상"
+  "result": "KCC 동아리 캡스톤 프로젝트 동상"
  },
  {
   "id": "hymate",
