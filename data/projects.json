@@ -333,6 +333,8 @@
  },
  {
   "id": "persona",
+  "pdf": "assets/docs/persona-final.pdf",
+  "pdfLabel": "X:AI ADV 최종 발표 자료",
   "type": "language",
   "art": "language",
   "label": "LANGUAGE MODELS / POST-TRAINING",

@@ -131,6 +131,7 @@
 - 기술 스킬(tags): Ko-gemma, LoRA, SFT, DPO
 - 저장소(repo): (없음 → "프로젝트 기록")
 - 이미지(image): (없음)
+- 발표 자료(pdf): assets/docs/persona-final.pdf — X:AI ADV 최종 발표 자료 (에겐 테토 모델, 상세 다이얼로그 최상단에 임베드)
 - 문제 제시(problem): 멀티턴 대화에서 모델이 서로 다른 두 페르소나를 일관되게 유지하도록, 프롬프트와 SFT·DPO 학습 조건을 비교했습니다.
 - 사회 기여·경제적 이득(impact): (보완 필요)
 - 핵심 기능(features):
