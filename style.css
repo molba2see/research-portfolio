@@ -375,3 +375,20 @@ html.dark .paper-pdf-frame{background:#2a2420}
 .learning-record ul{gap:15px}
 .learning-record li{font-size:13px}
 .learning-record time{font-size:11px}
+
+/* Activities: X:AI & D&A as full-width feature rows; 손말·드림멘토 compact */
+.activity-card.feature{grid-column:1 / -1;display:grid;grid-template-columns:minmax(190px,0.82fr) 1.55fr;column-gap:52px;row-gap:3px;align-content:start;padding:34px 38px}
+.activity-card.feature>.mini-label{grid-column:1;grid-row:1}
+.activity-card.feature>h3{grid-column:1;grid-row:2;font-size:31px;margin:8px 0 4px}
+.activity-card.feature>.activity-org{grid-column:1;grid-row:3;font-size:12px}
+.activity-card.feature>.activity-role{grid-column:1;grid-row:4;margin-top:17px;font-size:13px}
+.activity-card.feature>time{grid-column:1;grid-row:5}
+.activity-card.feature>.activity-description{grid-column:2;grid-row:1 / 5;margin-top:0;font-size:13px;line-height:2.05}
+.activity-card.feature>.activity-videos{grid-column:2;grid-row:5;margin-top:14px}
+.activity-card.feature>.tags{grid-column:2;grid-row:6;margin-top:16px;padding-top:0}
+.activity-card.compact{padding:23px 23px}
+.activity-card.compact h3{font-size:20px}
+.activity-card.compact .activity-role{margin-top:17px;font-size:11px}
+.activity-card.compact .activity-description{font-size:11px;margin-top:14px}
+.activity-card.compact .mini-label{font-size:8px}
+@media(max-width:760px){.activity-card.feature{display:flex;flex-direction:column;padding:23px}.activity-card.feature>h3{font-size:25px;margin:8px 0 0}.activity-card.feature>.activity-description{line-height:1.95}}
