@@ -406,3 +406,7 @@ html.dark .paper-pdf-frame{background:#2a2420}
 .activity-card.compact .activity-description{font-size:11px;margin-top:14px}
 .activity-card.compact .mini-label{font-size:8px}
 @media(max-width:760px){.activity-card.feature{display:flex;flex-direction:column;padding:23px}.activity-card.feature>h3{font-size:25px;margin:8px 0 0}.activity-card.feature>.activity-description{line-height:1.95}}
+
+/* 학회 로고 (X:AI · D&A feature 카드 제목 옆) */
+.activity-card.feature>h3{display:flex;align-items:center;gap:13px}
+.activity-logo{height:38px;width:auto;max-width:130px;object-fit:contain;flex-shrink:0;border-radius:6px}
