@@ -189,11 +189,6 @@ dialog .detail-links a{border-color:#d8c8a6;color:#7c001a}
 #copy-status{color:#e7d6b4}
 .status:before{background:#7c001a}
 button:focus-visible,a:focus-visible,summary:focus-visible{outline-color:#7c001a}
-/* KU crest top-right */
-.site-header .wordmark{margin-right:auto}
-.ku-crest{display:flex;align-items:center;margin-left:18px;flex-shrink:0}
-.ku-crest img{height:54px;width:auto;display:block;border-radius:4px}
-@media(max-width:760px){.ku-crest img{height:40px}.ku-crest{margin-left:10px}}
 
 /* Paper reviews section */
 .review-list{display:flex;flex-direction:column;gap:30px}
