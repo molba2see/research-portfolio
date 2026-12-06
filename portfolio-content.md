@@ -74,6 +74,7 @@
 - 저장소(repo): https://github.com/kookmin-sw/2026-capstone-21
 - 이미지(image): assets/projects/match.jpg
 - 발표 자료(pdf): assets/docs/capstone-final.pdf — 캡스톤 기말 발표 자료 (상세 다이얼로그 최상단에 임베드)
+- 카드 미리보기(cardImage): assets/projects/match-cover.jpg — 발표자료 표지
 - 문제 제시(problem): 쇼핑몰은 상품에 맞는 인플루언서를 일일이 탐색하고 비교해야 합니다. 상품의 특성과 인플루언서 콘텐츠의 적합도를 연결해 이 탐색 부담을 줄이는 서비스를 만들었습니다.
 - 사회 기여·경제적 이득(impact): 쇼핑몰이 인플루언서를 찾는 탐색·비교 시간을 줄여 마케팅 매칭 비용을 낮추는 방향입니다. 의미적 적합도·영향력·사용자 선호를 함께 반영해 소규모 셀러도 맞는 인플루언서를 찾도록 돕는 것을 목표로 했습니다. (구체 비용 절감 수치는 미측정)
 - 핵심 기능(features):
@@ -132,6 +133,7 @@
 - 저장소(repo): (없음 → "프로젝트 기록")
 - 이미지(image): (없음)
 - 발표 자료(pdf): assets/docs/persona-final.pdf — X:AI ADV 최종 발표 자료 (에겐 테토 모델, 상세 다이얼로그 최상단에 임베드)
+- 카드 미리보기(cardImage): assets/projects/persona-cover.jpg — 발표자료 표지
 - 문제 제시(problem): 멀티턴 대화에서 모델이 서로 다른 두 페르소나를 일관되게 유지하도록, 프롬프트와 SFT·DPO 학습 조건을 비교했습니다.
 - 사회 기여·경제적 이득(impact): (보완 필요)
 - 핵심 기능(features):
@@ -162,6 +164,7 @@
 - 저장소(repo): https://github.com/molba2see/Personal-Port-Color
 - 이미지(image): (없음)
 - 발표 자료(pdf): assets/docs/ppc-final.pdf — 최종 발표 자료 (상세 다이얼로그 최상단에 임베드)
+- 카드 미리보기(cardImage): assets/projects/ppc-cover.jpg — 발표자료 표지
 - 문제 제시(problem): 보유 종목과 수량으로 투자 성향을 분류하고, 뉴스·재무 정보를 연결해 종목별 보고서를 생성하는 서비스를 만들었습니다.
 - 사회 기여·경제적 이득(impact): 개인 투자자가 종목별 뉴스·재무 정보를 일일이 찾아 해석하는 부담을 줄이는 방향입니다. (투자 수익·판단 정확도는 검증하지 않음)
 - 핵심 기능(features):

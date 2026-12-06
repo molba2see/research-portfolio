@@ -113,6 +113,7 @@
   "outcome_kind": "팀 수상 · 서비스 구현",
   "outcome": "2026 국민대학교 캡스톤 디자인 금상",
   "image": "assets/projects/match.jpg",
+  "cardImage": "assets/projects/match-cover.jpg",
   "pdf": "assets/docs/capstone-final.pdf",
   "pdfLabel": "캡스톤 기말 발표 자료",
   "major": [
@@ -335,6 +336,7 @@
   "id": "persona",
   "pdf": "assets/docs/persona-final.pdf",
   "pdfLabel": "X:AI ADV 최종 발표 자료",
+  "cardImage": "assets/projects/persona-cover.jpg",
   "type": "language",
   "art": "language",
   "label": "LANGUAGE MODELS / POST-TRAINING",
@@ -420,6 +422,7 @@
   "id": "ppc",
   "pdf": "assets/docs/ppc-final.pdf",
   "pdfLabel": "최종 발표 자료",
+  "cardImage": "assets/projects/ppc-cover.jpg",
   "type": "language",
   "art": "financial",
   "label": "PERSONALIZATION / GENERATION",
