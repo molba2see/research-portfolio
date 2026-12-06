@@ -161,6 +161,7 @@
 - 기술 스킬(tags): LLaMA, PEFT, RAG, Crawling
 - 저장소(repo): https://github.com/molba2see/Personal-Port-Color
 - 이미지(image): (없음)
+- 발표 자료(pdf): assets/docs/ppc-final.pdf — 최종 발표 자료 (상세 다이얼로그 최상단에 임베드)
 - 문제 제시(problem): 보유 종목과 수량으로 투자 성향을 분류하고, 뉴스·재무 정보를 연결해 종목별 보고서를 생성하는 서비스를 만들었습니다.
 - 사회 기여·경제적 이득(impact): 개인 투자자가 종목별 뉴스·재무 정보를 일일이 찾아 해석하는 부담을 줄이는 방향입니다. (투자 수익·판단 정확도는 검증하지 않음)
 - 핵심 기능(features):

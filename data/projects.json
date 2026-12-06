@@ -418,6 +418,8 @@
  },
  {
   "id": "ppc",
+  "pdf": "assets/docs/ppc-final.pdf",
+  "pdfLabel": "최종 발표 자료",
   "type": "language",
   "art": "financial",
   "label": "PERSONALIZATION / GENERATION",
