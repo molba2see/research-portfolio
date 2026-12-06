@@ -488,6 +488,8 @@
 - 기술 스킬(tags): Federated Learning, SASRec, Machine Unlearning, Membership Inference
 - 저장소(repo): (없음)
 - 이미지(image): (없음)
+- 문서(docs · 다이얼로그 최상단 임베드): ① FedUF 선행연구 리뷰 (타깃논문 8편) = assets/papers/feduf-review.pdf · ② FedUF 논문 원고 (작성 중) = assets/papers/feduf.pdf
+- 카드 미리보기(cardImage): assets/projects/feduf-cover.jpg — 선행연구 리뷰 표지
 - 요약(summary): 연합 순차추천 모델에서 탈퇴한 사용자나 삭제된 구매의 흔적을 줄이는 언러닝(FedUF, Federated Uprooting of Footprints) 연구입니다. 삭제 사용자의 기울기로 고른 아이템 임베딩과 시퀀스 인코더를 함께 편집하고 남은 사용자로 보수 학습합니다.
 - 섹션(sections):
   - 연구 질문 | 중앙 서버가 원본 데이터를 보지 못하는 연합 환경에서, 특정 사용자·구매 흔적을 전체 재학습 없이 제거하면서 남은 사용자 성능을 지킬 수 있는지를 다룹니다.

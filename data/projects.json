@@ -281,7 +281,17 @@
  },
  {
   "id": "feduf",
-  "pdf": "assets/papers/feduf.pdf",
+  "docs": [
+   {
+    "pdf": "assets/papers/feduf-review.pdf",
+    "label": "FedUF 선행연구 리뷰 (타깃논문 8편)"
+   },
+   {
+    "pdf": "assets/papers/feduf.pdf",
+    "label": "FedUF 논문 원고 (작성 중)"
+   }
+  ],
+  "cardImage": "assets/projects/feduf-cover.jpg",
   "type": "recommendation",
   "art": "feduf",
   "label": "WORKING PAPER / FEDERATED UNLEARNING",
