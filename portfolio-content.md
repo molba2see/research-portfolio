@@ -399,7 +399,7 @@
 - 팀 구성(teamSize): 개인 (1인)
 - 성과·결과(result): (비움 → X)
 - 기술 스킬(tags): Agent Orchestration, Next.js, TypeScript, Drizzle ORM, Cloudflare Workers, Google OAuth, OpenAI
-- 저장소(repo): (없음 → "프로젝트 기록")
+- 저장소(repo): https://github.com/molba2see/chiikawa-todo
 - 이미지(image): assets/projects/chiikawa-cover.jpg — 실제 앱 화면 (분야별 에이전트 + 자격증첩, 상세 다이얼로그 사진)
 - 발표 자료(deckUrl): assets/decks/todo.html — 직접 제작한 요약 발표덱 (HTML 슬라이드, 다이얼로그 최상단 임베드)
 - 카드 미리보기(cardImage): assets/projects/todo-cover.jpg — 발표덱 표지
@@ -415,7 +415,7 @@
 - 비고(note): 비공개 저장소의 구성·파일을 근거로 요약했습니다. Next.js·Drizzle ORM·Cloudflare Workers/EC2 배포 경로가 있으며, 이번에 앱 실행·동작 검증을 새로 수행하지는 않았습니다. 개인 토이 프로젝트입니다.
 - 링크(links):
   - 라이브 사이트 (Google 로그인) | https://chiikawa.54.180.143.60.sslip.io/
-  - 앱 코드 · 비공개 | https://github.com/molba2see/chiikawa-todo
+  - 앱 코드 (GitHub) | https://github.com/molba2see/chiikawa-todo
 - 카드 성과 종류(outcome_kind): 풀스택 웹 앱 구현
 - 카드 성과 한 줄(outcome): 분야별 에이전트 오케스트레이션·자연어 할 일 구조화·성취도 기반 자격증·Google 로그인을 갖춘 할 일 관리 앱 구현
 

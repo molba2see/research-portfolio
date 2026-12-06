@@ -1188,7 +1188,7 @@
    "Google OAuth",
    "OpenAI"
   ],
-  "repo": null,
+  "repo": "https://github.com/molba2see/chiikawa-todo",
   "problem": "할 일이 공부·운동·사이드 프로젝트처럼 여러 분야에 흩어지면, 하나의 목록만으로는 분야별 진행과 성취를 따로 관리하기 어렵습니다. 분야마다 전담 에이전트를 두고 오케스트레이터가 할 일을 나눠 맡기며, 분야별 성취도에 따라 자격증을 발급해 동기 부여까지 연결한 할 일 관리 앱입니다.",
   "features": [
    [
@@ -1215,7 +1215,7 @@
     "https://chiikawa.54.180.143.60.sslip.io/"
    ],
    [
-    "앱 코드 · 비공개",
+    "앱 코드 (GitHub)",
     "https://github.com/molba2see/chiikawa-todo"
    ]
   ],
