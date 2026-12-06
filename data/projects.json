@@ -355,6 +355,10 @@
   "note": "평가 설계와 결과는 팀의 기록입니다. 사람 평가의 응답자 수와 원점수에 대한 확인 없이 개선율을 제시하지 않았습니다.",
   "links": [
    [
+    "발표 영상 · 6th ADV 최종 발표 (에겐 테토 모델)",
+    "https://youtu.be/4EfPbqHBqwo"
+   ],
+   [
     "발표 및 학습 기록",
     "https://app.notion.com/p/e389082a41fc8357ad3201fa4a604413"
    ]
@@ -440,6 +444,10 @@
    [
     "최종 발표 PDF",
     "https://drive.google.com/file/d/1_7gyQNyCLge4HwthdG3da3VPoyUkFMX1/view"
+   ],
+   [
+    "발표 영상 · 2025 D&X:W 컨퍼런스",
+    "https://youtu.be/WF4iKWyuRB0"
    ]
   ],
   "kind": "project",
@@ -1063,6 +1071,10 @@
    [
     "추천 작업 브랜치",
     "https://github.com/D-X-W-Service-2/moyeorock-ai/tree/codex/backend-ai-api-20261111"
+   ],
+   [
+    "발표 영상 · 2026 D&X:W 컨퍼런스",
+    "https://youtu.be/J99mc-nt1m4"
    ]
   ],
   "competition": false,

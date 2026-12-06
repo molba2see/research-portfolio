@@ -365,3 +365,7 @@ html.dark .paper-pdf-head a{border-color:#4a3a30}
 html.dark .paper-pdf-head a:hover{background:#352a24}
 html.dark .pdf-fallback a{color:#ef7a86}
 html.dark .paper-pdf-frame{background:#2a2420}
+
+/* Session-lecture videos inside activity cards */
+.activity-videos{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:16px}
+.av-label{font-size:8px;font-weight:700;letter-spacing:1.2px;color:var(--muted)}
