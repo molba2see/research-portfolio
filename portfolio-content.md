@@ -196,6 +196,8 @@
 - 기술 스킬(tags): ke-t5, LoRA, VQ-VAE, KSL
 - 저장소(repo): https://github.com/molba2see/adv-pj-a
 - 이미지(image): (없음)
+- 발표 자료(pdf): assets/docs/sign-final.pdf — X:AI ADV 최종 발표 자료 (SIGNIX, 상세 다이얼로그 최상단에 임베드)
+- 카드 미리보기(cardImage): assets/projects/sign-cover.jpg — 발표자료 표지
 - 문제 제시(problem): 한국어의 의미를 수어 글로스와 동작으로 연결하되, 언어 단계(단어 선택·어순)와 모션 단계(신체·손 표현)를 각각 검증할 수 있도록 파이프라인을 나눴습니다.
 - 사회 기여·경제적 이득(impact): 청각장애인을 위한 수어 접근성을 높이는 방향입니다. (완성된 아바타 서비스·정확도 성과는 아직 아님)
 - 핵심 기능(features):

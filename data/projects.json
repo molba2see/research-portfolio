@@ -514,6 +514,9 @@
  },
  {
   "id": "sign",
+  "pdf": "assets/docs/sign-final.pdf",
+  "pdfLabel": "X:AI ADV 최종 발표 자료",
+  "cardImage": "assets/projects/sign-cover.jpg",
   "type": "language",
   "art": "sign",
   "label": "ACCESSIBILITY / LANGUAGE & MOTION",
