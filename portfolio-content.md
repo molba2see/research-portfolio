@@ -399,6 +399,7 @@
 - 기술 스킬(tags): Agent Orchestration, Next.js, TypeScript, Drizzle ORM, Cloudflare Workers, Google OAuth, OpenAI
 - 저장소(repo): (없음 → "프로젝트 기록")
 - 이미지(image): (없음)
+- 카드 미리보기(cardImage): assets/projects/chiikawa-cover.jpg — 실제 앱 화면 (분야별 에이전트 우사기·시사·쿠리만쥬·랏코·하치와레 + 자격증첩)
 - 문제 제시(problem): 할 일이 공부·운동·사이드 프로젝트처럼 여러 분야에 흩어지면, 하나의 목록만으로는 분야별 진행과 성취를 따로 관리하기 어렵습니다. 분야마다 전담 에이전트를 두고 오케스트레이터가 할 일을 나눠 맡기며, 분야별 성취도에 따라 자격증을 발급해 동기 부여까지 연결한 할 일 관리 앱입니다.
 - 사회 기여·경제적 이득(impact): (보완 필요)
 - 핵심 기능(features):
@@ -410,6 +411,7 @@
   - (없음)
 - 비고(note): 비공개 저장소의 구성·파일을 근거로 요약했습니다. Next.js·Drizzle ORM·Cloudflare Workers/EC2 배포 경로가 있으며, 이번에 앱 실행·동작 검증을 새로 수행하지는 않았습니다. 개인 토이 프로젝트입니다.
 - 링크(links):
+  - 라이브 사이트 (Google 로그인) | https://chiikawa.54.180.143.60.sslip.io/
   - 앱 코드 · 비공개 | https://github.com/molba2see/chiikawa-todo
 - 카드 성과 종류(outcome_kind): 풀스택 웹 앱 구현
 - 카드 성과 한 줄(outcome): 분야별 에이전트 오케스트레이션·자연어 할 일 구조화·성취도 기반 자격증·Google 로그인을 갖춘 할 일 관리 앱 구현
