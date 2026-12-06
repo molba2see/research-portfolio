@@ -339,6 +339,8 @@
 - 기술 스킬(tags): Qwen3-1.7B, macOS Vision, Django, iCloud Drive
 - 저장소(repo): https://github.com/molba2see/KCC_agent
 - 이미지(image): assets/projects/moa.png
+- 발표 자료(deckUrl): https://molba2see.github.io/KCC_agent/ — KCC 발표 자료 (웹 슬라이드, 상세 다이얼로그 최상단에 iframe 임베드)
+- 카드 미리보기(cardImage): assets/projects/moa-cover.jpg — 발표 슬라이드 표지
 - 문제 제시(problem): 다운로드·바탕화면에 쌓이는 강의자료·캡처·설치 파일을 매번 확인해 정리하는 반복 작업을 줄이려 했습니다.
 - 사회 기여·경제적 이득(impact): (보완 필요)
 - 핵심 기능(features):

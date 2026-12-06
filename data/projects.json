@@ -895,6 +895,9 @@
  },
  {
   "id": "moa",
+  "deckUrl": "https://molba2see.github.io/KCC_agent/",
+  "pdfLabel": "KCC 발표 자료 (웹)",
+  "cardImage": "assets/projects/moa-cover.jpg",
   "type": "software",
   "art": "moa",
   "label": "LOCAL AI AGENT / FILE WORKFLOW",
