@@ -308,6 +308,8 @@
 - 기술 스킬(tags): Demucs, librosa, DTW, CLAP, MDAE
 - 저장소(repo): https://github.com/D-X-W-Service-2/moyeorock-ai
 - 이미지(image): (없음)
+- 발표 자료(pdf): assets/docs/moyeorock-final.pdf — D&X:W 컨퍼런스 발표 자료 (MoyeoROCK, 26MB 원본을 1.5MB로 압축, 상세 다이얼로그 최상단에 임베드)
+- 카드 미리보기(cardImage): assets/projects/music-cover.jpg — 발표자료 표지
 - 문제 제시(problem): 밴드의 곡 선택과 합주 연습을 연결하기 위해, 곡의 악기별 특징·난이도 후보를 추천 입력으로 제공하고 합주 뒤 다시 들어볼 구간과 근거를 제시합니다.
 - 사회 기여·경제적 이득(impact): (보완 필요)
 - 핵심 기능(features):

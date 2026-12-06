@@ -821,6 +821,9 @@
  {
   "id": "music",
   "kind": "project",
+  "pdf": "assets/docs/moyeorock-final.pdf",
+  "pdfLabel": "D&X:W 컨퍼런스 발표 자료",
+  "cardImage": "assets/projects/music-cover.jpg",
   "category": "팀 프로젝트",
   "type": "analysis",
   "art": "musicrec",
