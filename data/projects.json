@@ -130,6 +130,7 @@
  {
   "id": "dodumrun",
   "kind": "project",
+  "cardImage": "assets/projects/dodumrun-cover.jpg",
   "category": "창업 · 팀 프로젝트",
   "type": "software",
   "art": "dodumrun",
