@@ -14,7 +14,7 @@
   "eyebrow": "AI ENGINEER · NLP & LANGUAGE MODELS",
   "intro": "언어모델의 신뢰성과 추천을 연구하는 예비 AI 연구자입니다. LLM 파인튜닝·RAG·추천을 실제 서비스와 논문으로 이어 왔습니다.",
   "ribbon": "예시 — NLP 연구실 지원용 버전",
-  "pinned": ["persona", "customs", "ppc", "agent", "chiikawa"],
+  "pinned": ["persona", "ppc", "agent", "chiikawa"],
   "title": "이은진 — NLP 연구 포트폴리오"
  }
 ]
