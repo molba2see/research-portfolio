@@ -1245,67 +1245,6 @@
   ]
  },
  {
-  "id": "crawling",
-  "type": "software",
-  "art": "crawl",
-  "label": "DATA ENGINEERING / CRAWLING",
-  "title": "라프디 다중 플랫폼 크롤링",
-  "subtitle": "인스타·유튜브·네이버 블로그를 한 스키마로 수집",
-  "date": "2026 · 회사 프로젝트",
-  "status": "코드 비공개",
-  "role": "플랫폼별 수집기 · URL 정규화 · 공통 스키마 · 재개 처리",
-  "tags": [
-   "Python",
-   "Apify",
-   "YouTube API",
-   "Playwright"
-  ],
-  "repo": null,
-  "summary": "Instagram·YouTube·네이버 블로그의 프로필과 최근 게시물을 같은 구조로 수집하는 데이터 파이프라인입니다. Link:D 매칭 서비스의 후속 데이터 작업을 데이터 엔지니어링 관점에서 분리해 기록했습니다.",
-  "sections": [
-   [
-    "구현",
-    "crawling.py와 common.py로 공통 흐름을 두고 instagram_crawler·youtube_crawler·naver_blog_crawler를 분리했습니다. URL 정규화와 공통 결과 스키마, 중간 저장과 done·error 출력 경로를 구성했습니다."
-   ],
-   [
-    "기록 범위",
-    "회사 저장소의 최신 README와 서비스 문서를 대조했습니다. 실제 API 키와 원본 개인 데이터는 포함하지 않았습니다."
-   ]
-  ],
-  "note": "비공개 회사 저장소의 구조와 문서를 근거로 요약했습니다. 고객 데이터·키·운영 성능은 포함·검증하지 않았습니다.",
-  "links": [
-   [
-    "수집·전처리 코드 · 비공개",
-    "https://github.com/yujalabs-dev/lafd-data-processing"
-   ]
-  ],
-  "competition": false,
-  "kind": "project",
-  "outcome_kind": "데이터 파이프라인",
-  "outcome": "3개 플랫폼 수집기, URL 정규화·공통 스키마·재개 처리와 오류 출력 경로 구성",
-  "category": "회사 프로젝트",
-  "benefitName": "라프디 다중 플랫폼 크롤링 — 인스타·유튜브·네이버 블로그를 한 스키마로 수집",
-  "problem": "Instagram·YouTube·네이버 블로그의 프로필·최근 게시물을 같은 구조로 수집해 추천 데이터로 쓰는 파이프라인이 필요했습니다.",
-  "features": [
-   [
-    "플랫폼별 수집기",
-    "crawling.py·common.py로 공통 흐름을 두고 instagram·youtube·naver_blog 수집기를 분리했습니다."
-   ],
-   [
-    "정규화·재개",
-    "URL 정규화와 공통 결과 스키마, 중간 저장과 done·error 출력 경로로 재개 가능하게 구성했습니다."
-   ]
-  ],
-  "major": [
-   "개발",
-   "빅데이터"
-  ],
-  "detail": [
-   "백엔드",
-   "데이터분석"
-  ]
- },
- {
   "id": "chiikawa",
   "kind": "project",
   "category": "개인 프로젝트",
