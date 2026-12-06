@@ -166,6 +166,7 @@
  },
  {
   "id": "mdae",
+  "pdf": "assets/papers/mdae.pdf",
   "type": "recommendation",
   "art": "mdae",
   "label": "UNDER REVIEW / RECOMMENDATION",
@@ -263,6 +264,7 @@
  },
  {
   "id": "feduf",
+  "pdf": "assets/papers/feduf.pdf",
   "type": "recommendation",
   "art": "feduf",
   "label": "WORKING PAPER / FEDERATED UNLEARNING",

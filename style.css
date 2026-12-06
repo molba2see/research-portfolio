@@ -347,3 +347,21 @@ html.dark .lab-ribbon{background:#2a1f1b;border-color:#3a2e27}
 .topbar a{color:var(--muted);display:inline-flex;align-items:center;gap:4px;transition:color .2s}
 .topbar a:hover{color:var(--green)}
 html.dark .topbar{border-color:#352b25}
+
+/* Research dialog: embedded paper PDF at the top */
+.paper-pdf{margin:0 0 22px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--white)}
+.paper-pdf-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 15px;background:#f1e9d7;border-bottom:1px solid var(--line)}
+.pdf-badge{font-size:9px;font-weight:700;letter-spacing:1.4px;color:#7c001a}
+.paper-pdf-head a{font-size:10px;color:#7c001a;border:1px solid #d8c8a6;border-radius:3px;padding:6px 11px;white-space:nowrap}
+.paper-pdf-head a:hover{background:#eaddc0}
+.paper-pdf-frame{display:block;width:100%;height:430px;border:0;background:#f4f1ea}
+.pdf-fallback{font-size:9px;color:var(--muted);padding:9px 15px;margin:0;border-top:1px solid var(--line);line-height:1.7}
+.pdf-fallback a{color:#7c001a;text-decoration:underline}
+@media(max-width:760px){.paper-pdf-frame{height:340px}}
+html.dark .paper-pdf{background:#201a16;border-color:#352b25}
+html.dark .paper-pdf-head{background:#2a211c;border-color:#3a2e27}
+html.dark .pdf-badge,html.dark .paper-pdf-head a{color:#ef7a86}
+html.dark .paper-pdf-head a{border-color:#4a3a30}
+html.dark .paper-pdf-head a:hover{background:#352a24}
+html.dark .pdf-fallback a{color:#ef7a86}
+html.dark .paper-pdf-frame{background:#2a2420}
