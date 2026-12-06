@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hy! mate · 발표 자료</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0d1b36;--navy2:#13244a;--cyan:#39d0d8;--blue:#5b8cff;--ink:#e8eefc;--mut:#9fb0d0;--line:#26355c}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:'DM Sans','Noto Sans KR',sans-serif;background:var(--navy);color:var(--ink);scroll-snap-type:y mandatory;overflow-y:scroll;scroll-behavior:smooth}
+.slide{height:100vh;width:100vw;scroll-snap-align:start;position:relative;display:flex;flex-direction:column;justify-content:center;padding:7vh 9vw;overflow:hidden}
+.tag{display:inline-flex;align-items:center;gap:8px;font:600 13px/1 'DM Sans';letter-spacing:2px;color:var(--cyan);text-transform:uppercase}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--cyan);box-shadow:0 0 14px var(--cyan)}
+h1{font-family:'Noto Sans KR';font-weight:800;line-height:1.08;letter-spacing:-2px}
+h2{font-family:'Noto Sans KR';font-weight:800;font-size:clamp(30px,4.6vw,56px);line-height:1.2;letter-spacing:-1.6px}
+.mut{color:var(--mut)}
+.foot{position:absolute;left:9vw;right:9vw;bottom:5vh;display:flex;justify-content:space-between;align-items:center;font-size:13px;color:var(--mut);border-top:1px solid var(--line);padding-top:16px}
+.pg{font:600 12px/1 'DM Sans';letter-spacing:1px}
+/* cover */
+.cover{background:radial-gradient(130% 120% at 85% 10%,#1b2f5e 0%,var(--navy2) 42%,var(--navy) 100%)}
+.cover::before{content:"";position:absolute;inset:0;background-image:linear-gradient(transparent 0,transparent calc(100% - 1px),#ffffff0a 100%);background-size:100% 46px;opacity:.5;mask:linear-gradient(180deg,transparent,#000 60%)}
+.brand{font:700 14px/1 'DM Sans';letter-spacing:4px;color:var(--mut)}
+.cover h1{font-size:clamp(58px,11vw,150px);margin:14px 0 0}
+.cover h1 b{color:var(--cyan)}
+.cover .sub{font-family:'Noto Sans KR';font-weight:700;font-size:clamp(20px,3vw,34px);margin-top:22px;max-width:20ch;line-height:1.4;word-break:keep-all}
+.cover .line2{color:var(--mut);font-size:clamp(14px,1.5vw,18px);margin-top:16px;letter-spacing:.3px}
+.scene{position:absolute;right:6vw;bottom:0;width:min(46vw,760px);opacity:.96;pointer-events:none}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+.chip{border:1px solid var(--line);background:#ffffff08;color:var(--ink);font:600 12px/1 'DM Sans';letter-spacing:.5px;padding:9px 14px;border-radius:30px}
+/* content */
+.kicker{font-family:'Noto Sans KR';font-weight:500;color:var(--cyan);font-size:15px;letter-spacing:1px;margin-bottom:14px}
+.lead{font-size:clamp(16px,1.7vw,21px);color:var(--mut);margin-top:22px;max-width:42ch;line-height:1.8;word-break:keep-all}
+.flow{display:flex;gap:16px;align-items:stretch;margin-top:44px;flex-wrap:wrap}
+.step{flex:1;min-width:200px;background:#ffffff07;border:1px solid var(--line);border-radius:16px;padding:24px 22px}
+.step .n{font:700 13px/1 'DM Sans';color:var(--cyan);letter-spacing:1px}
+.step h3{font-family:'Noto Sans KR';font-weight:700;font-size:20px;margin:12px 0 8px}
+.step p{color:var(--mut);font-size:14px;line-height:1.7;word-break:keep-all}
+.arrow{align-self:center;color:var(--line);font-size:26px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:40px}
+.feat{background:#ffffff07;border:1px solid var(--line);border-radius:16px;padding:26px 24px}
+.feat b{font-family:'Noto Sans KR';font-weight:700;font-size:19px;color:var(--cyan)}
+.feat p{color:var(--mut);font-size:14.5px;line-height:1.75;margin-top:10px;word-break:keep-all}
+@media(max-width:760px){.slide{padding:8vh 7vw}.scene{display:none}.grid2{grid-template-columns:1fr}.cover h1{font-size:19vw}}
+</style>
+</head>
+<body>
+
+<section class="slide cover">
+ <span class="brand">PLEOS VEHICLE APP · 2026</span>
+ <h1>Hy! <b>mate</b></h1>
+ <p class="sub">차량 신호로 초보운전을 조용히 코치하는 동승 앱</p>
+ <p class="line2">실도로 경로 · 차량 신호 판정 · 정차 중 피드백 · 주차 후 리포트</p>
+ <div class="chips"><span class="chip">Kotlin</span><span class="chip">Jetpack Compose</span><span class="chip">Pleos Vehicle SDK</span><span class="chip">OSRM</span></div>
+ <svg class="scene" viewBox="0 0 760 420" fill="none" aria-hidden="true">
+  <defs><linearGradient id="road" x1="0" y1="420" x2="0" y2="120"><stop offset="0" stop-color="#1a2d58"/><stop offset="1" stop-color="#0d1b36" stop-opacity="0"/></linearGradient></defs>
+  <path d="M120 420 L330 150 L430 150 L300 420Z" fill="url(#road)"/>
+  <g stroke="#39d0d8" stroke-width="5" stroke-linecap="round" stroke-dasharray="26 26" opacity=".9"><path d="M372 420 L380 155"/></g>
+  <g stroke="#5b8cff" stroke-width="2" opacity=".5"><path d="M120 420 L330 150 L430 150 L300 420"/></g>
+  <circle cx="560" cy="120" r="78" stroke="#39d0d8" stroke-width="3" opacity=".55" fill="none"/>
+  <circle cx="560" cy="120" r="48" stroke="#5b8cff" stroke-width="2" opacity=".4" fill="none"/>
+  <g transform="translate(560 120)"><path d="M0 -30 L0 30 M-30 0 L30 0" stroke="#39d0d8" stroke-width="3" opacity=".7"/><circle r="6" fill="#39d0d8"/></g>
+  <g transform="translate(600 300)" opacity=".92"><rect x="-54" y="-30" width="108" height="56" rx="12" fill="#13244a" stroke="#26355c"/><circle cx="-30" cy="26" r="11" fill="#0d1b36" stroke="#39d0d8" stroke-width="3"/><circle cx="30" cy="26" r="11" fill="#0d1b36" stroke="#39d0d8" stroke-width="3"/><path d="M-40 -30 L-26 -50 L26 -50 L40 -30" fill="#13244a" stroke="#26355c"/><rect x="34" y="-16" width="8" height="12" rx="3" fill="#ffd36b"/></g>
+ </svg>
+ <div class="foot"><span>국민대학교 · 5인 팀 · 초보운전 동승 코치</span><span class="pg">01 / 05</span></div>
+</section>
+
+<section class="slide">
+ <span class="tag"><span class="dot"></span> Problem</span>
+ <h2 style="margin-top:18px">혼자 하는 운전 연습,<br>뭘 잘했고 뭘 놓쳤는지 모른다.</h2>
+ <p class="lead">동승자 없이 운전하는 초보·장롱면허 운전자는 피드백이 없습니다. 주행 중에 화면을 조작할 수도 없죠. 그래서 Hy! mate는 <b style="color:var(--ink)">화면 조작 대신 차량 데이터</b>로 연습을 돕습니다.</p>
+ <div class="foot"><span>Hy! mate</span><span class="pg">02 / 05</span></div>
+</section>
+
+<section class="slide">
+ <span class="tag"><span class="dot"></span> How it works</span>
+ <h2 style="margin-top:18px">가이드 → 주행 판정 → 피드백</h2>
+ <div class="flow">
+  <div class="step"><div class="n">01 GUIDE</div><h3>출발 전 가이드</h3><p>OSRM·OpenStreetMap으로 실제 도로 경로를 탐색하고 회전·합류 지점을 미리 안내합니다.</p></div>
+  <div class="arrow">→</div>
+  <div class="step"><div class="n">02 DRIVE</div><h3>차량 신호 판정</h3><p>방향지시등·전조등·와이퍼·차속 신호를 읽어 운전 행동을 주행 중 조용히 기록합니다.</p></div>
+  <div class="arrow">→</div>
+  <div class="step"><div class="n">03 FEEDBACK</div><h3>정차·주차 피드백</h3><p>정차 중 한 건의 음성 피드백, 주차 후 리포트로 다음 운전의 가이드에 반영합니다.</p></div>
+ </div>
+ <div class="foot"><span>Hy! mate</span><span class="pg">03 / 05</span></div>
+</section>
+
+<section class="slide">
+ <span class="tag"><span class="dot"></span> Features</span>
+ <h2 style="margin-top:18px">차량에 특화된 조용한 코치</h2>
+ <div class="grid2">
+  <div class="feat"><b>실도로 경로 판정</b><p>실제 도로의 회전·합류 지점을 경로에 연결해, 어디서 무엇을 연습할지 맥락을 만듭니다.</p></div>
+  <div class="feat"><b>신호 기반 피드백</b><p>전조등 OFF 등 놓친 조작을 차량 데이터로 감지해 정차 시 음성으로 알려줍니다.</p></div>
+  <div class="feat"><b>주행 중 개입 최소화</b><p>주행 중에는 화면·음성 개입을 제한하고, 안전한 순간에만 한 건씩 안내합니다.</p></div>
+  <div class="feat"><b>모르는 신호는 보류</b><p>지원하지 않는 신호를 실패로 단정하지 않고 자가 확인·이의 제기 흐름으로 넘깁니다.</p></div>
+ </div>
+ <div class="foot"><span>Hy! mate</span><span class="pg">04 / 05</span></div>
+</section>
+
+<section class="slide cover" style="justify-content:center">
+ <span class="brand">MY ROLE</span>
+ <h2 style="margin-top:16px;max-width:20ch">앱 개발 · 차량 신호 기반<br><span style="color:var(--cyan)">판정과 화면 구현</span></h2>
+ <p class="line2" style="max-width:52ch">5인 팀에서 차량 신호를 읽어 운전 행동을 판정하는 로직과 화면을 맡았습니다. Pleos Connect Emulator에서 신호를 조작하며 시연하는 프로젝트입니다.</p>
+ <div class="foot"><span>Hy! mate · 2026.11</span><span class="pg">05 / 05</span></div>
+</section>
+
+</body>
+</html>

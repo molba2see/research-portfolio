@@ -1083,6 +1083,9 @@
  },
  {
   "id": "hymate",
+  "deckUrl": "assets/decks/hymate.html",
+  "pdfLabel": "발표 자료",
+  "cardImage": "assets/projects/hymate-cover.jpg",
   "type": "software",
   "art": "vehicle",
   "label": "VEHICLE APP / CONTEXTUAL FEEDBACK",
@@ -1161,7 +1164,10 @@
  {
   "id": "chiikawa",
   "kind": "project",
-  "cardImage": "assets/projects/chiikawa-cover.jpg",
+  "deckUrl": "assets/decks/todo.html",
+  "pdfLabel": "발표 자료",
+  "cardImage": "assets/projects/todo-cover.jpg",
+  "image": "assets/projects/chiikawa-cover.jpg",
   "category": "개인 프로젝트",
   "type": "software",
   "art": "chiikawa",

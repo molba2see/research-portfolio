@@ -372,6 +372,8 @@
 - 기술 스킬(tags): Kotlin, Jetpack Compose, Pleos Vehicle SDK, OSRM
 - 저장소(repo): https://github.com/molba2see/Hymate
 - 이미지(image): assets/projects/hymate.png
+- 발표 자료(deckUrl): assets/decks/hymate.html — 직접 제작한 요약 발표덱 (HTML 슬라이드, 다이얼로그 최상단 임베드)
+- 카드 미리보기(cardImage): assets/projects/hymate-cover.jpg — 발표덱 표지
 - 문제 제시(problem): 혼자 운전 연습을 하면 어떤 조작을 잘했는지 놓쳤는지 알기 어렵습니다. 주행 중 화면 조작을 요구하지 않고 차량 데이터로 연습을 돕는 방식을 택했습니다.
 - 사회 기여·경제적 이득(impact): 초보운전자의 사고 위험을 줄이고 안전한 운전 습관을 돕는 방향입니다.
 - 핵심 기능(features):
@@ -398,8 +400,9 @@
 - 성과·결과(result): (비움 → X)
 - 기술 스킬(tags): Agent Orchestration, Next.js, TypeScript, Drizzle ORM, Cloudflare Workers, Google OAuth, OpenAI
 - 저장소(repo): (없음 → "프로젝트 기록")
-- 이미지(image): (없음)
-- 카드 미리보기(cardImage): assets/projects/chiikawa-cover.jpg — 실제 앱 화면 (분야별 에이전트 우사기·시사·쿠리만쥬·랏코·하치와레 + 자격증첩)
+- 이미지(image): assets/projects/chiikawa-cover.jpg — 실제 앱 화면 (분야별 에이전트 + 자격증첩, 상세 다이얼로그 사진)
+- 발표 자료(deckUrl): assets/decks/todo.html — 직접 제작한 요약 발표덱 (HTML 슬라이드, 다이얼로그 최상단 임베드)
+- 카드 미리보기(cardImage): assets/projects/todo-cover.jpg — 발표덱 표지
 - 문제 제시(problem): 할 일이 공부·운동·사이드 프로젝트처럼 여러 분야에 흩어지면, 하나의 목록만으로는 분야별 진행과 성취를 따로 관리하기 어렵습니다. 분야마다 전담 에이전트를 두고 오케스트레이터가 할 일을 나눠 맡기며, 분야별 성취도에 따라 자격증을 발급해 동기 부여까지 연결한 할 일 관리 앱입니다.
 - 사회 기여·경제적 이득(impact): (보완 필요)
 - 핵심 기능(features):
