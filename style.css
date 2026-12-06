@@ -381,11 +381,14 @@ html.dark .paper-pdf-frame{background:#2a2420}
 .activity-videos{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:16px}
 .av-label{font-size:8px;font-weight:700;letter-spacing:1.2px;color:var(--muted)}
 
-/* 학회 교육 이력: a touch larger */
-.learning-record h3{font-size:19px}
-.learning-record ul{gap:15px}
-.learning-record li{font-size:13px}
-.learning-record time{font-size:11px}
+/* 학회 교육 이력: noticeably larger */
+.learning-record{padding:40px 0 44px}
+.learning-record h3{font-size:26px}
+.learning-record ul{gap:22px}
+.learning-record li{font-size:18px}
+.learning-record b{font-weight:600}
+.learning-record time{font-size:14px}
+@media(max-width:760px){.learning-record h3{font-size:22px}.learning-record li{font-size:16px}}
 
 /* Activities: X:AI & D&A as full-width feature rows; 손말·드림멘토 compact */
 .activity-card.feature{grid-column:1 / -1;display:grid;grid-template-columns:minmax(190px,0.82fr) 1.55fr;column-gap:52px;row-gap:3px;align-content:start;padding:34px 38px}
