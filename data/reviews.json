@@ -4,13 +4,202 @@
   "date": "2025–2026",
   "note": "국민대 인공지능 학회 X:AI 세션에서 직접 읽고 발표한 논문 리뷰",
   "papers": [
-   { "abbrev": "DSPy", "title": "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines", "authors": "Khattab et al.", "year": 2023, "url": "https://youtu.be/Bfu-hVAdZ4M" },
-   { "abbrev": "T5", "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer", "authors": "Raffel et al.", "year": 2020, "url": "https://youtu.be/yIfHg_jjS14" },
-   { "abbrev": "Seq2Seq", "title": "Sequence to Sequence Learning with Neural Networks", "authors": "Sutskever et al.", "year": 2014, "url": "https://youtu.be/6RHmxrmVq3c" },
-   { "abbrev": "Alpaca", "title": "Alpaca: A Strong, Replicable Instruction-Following Model", "authors": "Taori et al.", "year": 2023, "url": "https://youtu.be/BvgGVUO48zM" },
-   { "abbrev": "RAG", "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks", "authors": "Lewis et al.", "year": 2020, "url": "https://youtu.be/3Q-uVGiNqao" },
-   { "abbrev": "RetinaNet", "title": "Focal Loss for Dense Object Detection", "authors": "Lin et al.", "year": 2017, "url": "https://youtu.be/ugcMg9h7AqA" },
-   { "abbrev": "BERT", "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding", "authors": "Devlin et al.", "year": 2019, "url": "https://youtu.be/lgm0uonwtSw" }
+   {
+    "abbrev": "DSPy",
+    "title": "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines",
+    "authors": "Khattab et al.",
+    "year": 2023,
+    "url": "https://youtu.be/Bfu-hVAdZ4M"
+   },
+   {
+    "abbrev": "T5",
+    "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+    "authors": "Raffel et al.",
+    "year": 2020,
+    "url": "https://youtu.be/yIfHg_jjS14"
+   },
+   {
+    "abbrev": "Seq2Seq",
+    "title": "Sequence to Sequence Learning with Neural Networks",
+    "authors": "Sutskever et al.",
+    "year": 2014,
+    "url": "https://youtu.be/6RHmxrmVq3c"
+   },
+   {
+    "abbrev": "Alpaca",
+    "title": "Alpaca: A Strong, Replicable Instruction-Following Model",
+    "authors": "Taori et al.",
+    "year": 2023,
+    "url": "https://youtu.be/BvgGVUO48zM"
+   },
+   {
+    "abbrev": "RAG",
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "authors": "Lewis et al.",
+    "year": 2020,
+    "url": "https://youtu.be/3Q-uVGiNqao"
+   },
+   {
+    "abbrev": "RetinaNet",
+    "title": "Focal Loss for Dense Object Detection",
+    "authors": "Lin et al.",
+    "year": 2017,
+    "url": "https://youtu.be/ugcMg9h7AqA"
+   },
+   {
+    "abbrev": "BERT",
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+    "authors": "Devlin et al.",
+    "year": 2019,
+    "url": "https://youtu.be/lgm0uonwtSw"
+   }
+  ]
+ },
+ {
+  "venue": "블로그 · 논문 정리 (Tistory)",
+  "date": "galaxyou.tistory.com",
+  "note": "학습하며 읽은 논문 20편을 글로 정리 — NLP·CV·생성모델",
+  "papers": [
+   {
+    "abbrev": "",
+    "title": "[CV] ResNet",
+    "authors": "",
+    "year": "",
+    "url": "https://galaxyou.tistory.com/2"
+   },
+   {
+    "abbrev": "",
+    "title": "[CV] Inception V2/V3",
+    "authors": "",
+    "year": "",
+    "url": "https://galaxyou.tistory.com/3"
+   },
+   {
+    "abbrev": "",
+    "title": "[CV] U-Net",
+    "authors": "",
+    "year": "",
+    "url": "https://galaxyou.tistory.com/4"
+   },
+   {
+    "abbrev": "",
+    "title": "Transformer - Attention is All you need",
+    "authors": "",
+    "year": "",
+    "url": "https://galaxyou.tistory.com/5"
+   },
+   {
+    "abbrev": "",
+    "title": "[NLP] GPT",
+    "authors": "",
+    "year": "",
+    "url": "https://galaxyou.tistory.com/6"
+   },
+   {
+    "abbrev": "",
+    "title": "[NLP] BERT",
+    "authors": "",
+    "year": "",
+    "url": "https://galaxyou.tistory.com/7"
+   },
+   {
+    "abbrev": "",
+    "title": "[CV] SPPNet",
+    "authors": "",
+    "year": "",
+    "url": "https://galaxyou.tistory.com/8"
+   },
+   {
+    "abbrev": "",
+    "title": "[CV] Fast R-CNN",
+    "authors": "",
+    "year": "",
+    "url": "https://galaxyou.tistory.com/9"
+   },
+   {
+    "abbrev": "",
+    "title": "[CV] YOLO",
+    "authors": "",
+    "year": "",
+    "url": "https://galaxyou.tistory.com/10"
+   },
+   {
+    "abbrev": "",
+    "title": "[NLP] Seq2Seq — LSTM으로 문장을 문장으로 바꾸기",
+    "authors": "",
+    "year": "",
+    "url": "https://galaxyou.tistory.com/12"
+   },
+   {
+    "abbrev": "",
+    "title": "[CV] Faster R-CNN — Region Proposal도 신경망으로 학습하기",
+    "authors": "",
+    "year": "",
+    "url": "https://galaxyou.tistory.com/17"
+   },
+   {
+    "abbrev": "",
+    "title": "[CV] RetinaNet — Focal Loss로 쉬운 배경의 영향 줄이기",
+    "authors": "",
+    "year": "",
+    "url": "https://galaxyou.tistory.com/18"
+   },
+   {
+    "abbrev": "",
+    "title": "[CV] Mask R-CNN — RoIAlign으로 픽셀 위치까지 맞추기",
+    "authors": "",
+    "year": "",
+    "url": "https://galaxyou.tistory.com/19"
+   },
+   {
+    "abbrev": "",
+    "title": "[생성모델] VAE — 잠재분포를 학습하고 샘플링하기",
+    "authors": "",
+    "year": "",
+    "url": "https://galaxyou.tistory.com/20"
+   },
+   {
+    "abbrev": "",
+    "title": "[생성모델] GAN — 생성기와 판별기의 경쟁으로 분포 배우기",
+    "authors": "",
+    "year": "",
+    "url": "https://galaxyou.tistory.com/21"
+   },
+   {
+    "abbrev": "",
+    "title": "[NLP] T5 — 모든 언어 문제를 Text-to-Text로 통일하기",
+    "authors": "",
+    "year": "",
+    "url": "https://galaxyou.tistory.com/22"
+   },
+   {
+    "abbrev": "",
+    "title": "[NLP] ELECTRA — 바뀐 토큰을 찾아 더 효율적으로 사전학습하기",
+    "authors": "",
+    "year": "",
+    "url": "https://galaxyou.tistory.com/23"
+   },
+   {
+    "abbrev": "",
+    "title": "[NLP] BART — 손상된 문서를 복원하며 이해와 생성 함께 배우기",
+    "authors": "",
+    "year": "",
+    "url": "https://galaxyou.tistory.com/24"
+   },
+   {
+    "abbrev": "",
+    "title": "[NLP] GPT-3 — 파인튜닝 없이 예시로 과제 수행하기",
+    "authors": "",
+    "year": "",
+    "url": "https://galaxyou.tistory.com/25"
+   },
+   {
+    "abbrev": "",
+    "title": "[NLP] RAG — 검색한 지식과 언어 생성을 함께 학습하기",
+    "authors": "",
+    "year": "",
+    "url": "https://galaxyou.tistory.com/26"
+   }
   ]
  },
  {
@@ -18,14 +207,62 @@
   "date": "2026.10",
   "note": "연합·추천 언러닝 논문 8편을 핵심 주장·방법·실험·한계와 FedUF와의 관계로 정리 (리뷰 발표자료 160장)",
   "papers": [
-   { "abbrev": "FRU", "title": "Federated Unlearning for On-Device Recommendation", "authors": "Yuan et al.", "year": 2023, "url": "" },
-   { "abbrev": "SRU", "title": "On the Effectiveness of Unlearning in Session-Based Recommendation", "authors": "Xin et al.", "year": 2024, "url": "" },
-   { "abbrev": "SalUn", "title": "SalUn: Empowering Machine Unlearning via Gradient-Based Weight Saliency in Both Image Classification and Generation", "authors": "Fan et al.", "year": 2024, "url": "" },
-   { "abbrev": "FedAU²", "title": "FedAU²: Attribute Unlearning for User-Level Federated Recommender Systems with Adaptive and Robust Adversarial Training", "authors": "Li et al.", "year": 2025, "url": "" },
-   { "abbrev": "SURF", "title": "SURF: Subtractive Updates for Recommender Forgetting", "authors": "Betello et al.", "year": 2026, "url": "" },
-   { "abbrev": "FedShare", "title": "Federated Learning and Unlearning for Recommendation with Personalized Data Sharing", "authors": "Qu et al.", "year": 2026, "url": "" },
-   { "abbrev": "FedMemPrune", "title": "Rethinking Federated Unlearning via the Lens of Memorization", "authors": "Wei et al.", "year": 2026, "url": "" },
-   { "abbrev": "ERASE", "title": "ERASE — A Real-World Aligned Benchmark for Unlearning in Recommender Systems", "authors": "Lubitzsch et al.", "year": 2026, "url": "" }
+   {
+    "abbrev": "FRU",
+    "title": "Federated Unlearning for On-Device Recommendation",
+    "authors": "Yuan et al.",
+    "year": 2023,
+    "url": ""
+   },
+   {
+    "abbrev": "SRU",
+    "title": "On the Effectiveness of Unlearning in Session-Based Recommendation",
+    "authors": "Xin et al.",
+    "year": 2024,
+    "url": ""
+   },
+   {
+    "abbrev": "SalUn",
+    "title": "SalUn: Empowering Machine Unlearning via Gradient-Based Weight Saliency in Both Image Classification and Generation",
+    "authors": "Fan et al.",
+    "year": 2024,
+    "url": ""
+   },
+   {
+    "abbrev": "FedAU²",
+    "title": "FedAU²: Attribute Unlearning for User-Level Federated Recommender Systems with Adaptive and Robust Adversarial Training",
+    "authors": "Li et al.",
+    "year": 2025,
+    "url": ""
+   },
+   {
+    "abbrev": "SURF",
+    "title": "SURF: Subtractive Updates for Recommender Forgetting",
+    "authors": "Betello et al.",
+    "year": 2026,
+    "url": ""
+   },
+   {
+    "abbrev": "FedShare",
+    "title": "Federated Learning and Unlearning for Recommendation with Personalized Data Sharing",
+    "authors": "Qu et al.",
+    "year": 2026,
+    "url": ""
+   },
+   {
+    "abbrev": "FedMemPrune",
+    "title": "Rethinking Federated Unlearning via the Lens of Memorization",
+    "authors": "Wei et al.",
+    "year": 2026,
+    "url": ""
+   },
+   {
+    "abbrev": "ERASE",
+    "title": "ERASE — A Real-World Aligned Benchmark for Unlearning in Recommender Systems",
+    "authors": "Lubitzsch et al.",
+    "year": 2026,
+    "url": ""
+   }
   ]
  },
  {
@@ -33,9 +270,27 @@
   "date": "2025–2026",
   "note": "D&A·X:AI 학회 세션에서 직접 강의·발표한 영상",
   "papers": [
-   { "abbrev": "D&A Deep 6차시", "title": "ResNet · GoogLeNet 리뷰", "authors": "D&A Deep Session", "year": 2025, "url": "https://youtu.be/A5_XWvtZouY" },
-   { "abbrev": "D&A Basic 3차시", "title": "Python 객체지향 · 클래스 · 모듈", "authors": "D&A Basic Session", "year": 2025, "url": "https://youtu.be/jujD8GTh4Qg" },
-   { "abbrev": "X:AI Preview", "title": "Computer Vision (7기 DEEP PREVIEW 2주차)", "authors": "X:AI 세션", "year": 2026, "url": "https://youtu.be/Zb6VLXjArog" }
+   {
+    "abbrev": "D&A Deep 6차시",
+    "title": "ResNet · GoogLeNet 리뷰",
+    "authors": "D&A Deep Session",
+    "year": 2025,
+    "url": "https://youtu.be/A5_XWvtZouY"
+   },
+   {
+    "abbrev": "D&A Basic 3차시",
+    "title": "Python 객체지향 · 클래스 · 모듈",
+    "authors": "D&A Basic Session",
+    "year": 2025,
+    "url": "https://youtu.be/jujD8GTh4Qg"
+   },
+   {
+    "abbrev": "X:AI Preview",
+    "title": "Computer Vision (7기 DEEP PREVIEW 2주차)",
+    "authors": "X:AI 세션",
+    "year": 2026,
+    "url": "https://youtu.be/Zb6VLXjArog"
+   }
   ]
  },
  {
@@ -43,9 +298,27 @@
   "date": "2025–2026",
   "note": "학회 컨퍼런스·ADV 세션에서 발표한 팀 프로젝트",
   "papers": [
-   { "abbrev": "2025 D&X:W", "title": "Personal Port Color — 개인 성향에 맞춘 종목 리포트", "authors": "제2회 · LLM 팀", "year": 2025, "url": "https://youtu.be/WF4iKWyuRB0" },
-   { "abbrev": "2026 D&X:W", "title": "모여락 — 밴드 합주·공연 팀 매칭 플랫폼", "authors": "제3회 · 서비스 2팀", "year": 2026, "url": "https://youtu.be/J99mc-nt1m4" },
-   { "abbrev": "6th ADV", "title": "에겐 테토 모델 (ADV 최종 발표)", "authors": "X:AI ADV Session", "year": 2025, "url": "https://youtu.be/4EfPbqHBqwo" }
+   {
+    "abbrev": "2025 D&X:W",
+    "title": "Personal Port Color — 개인 성향에 맞춘 종목 리포트",
+    "authors": "제2회 · LLM 팀",
+    "year": 2025,
+    "url": "https://youtu.be/WF4iKWyuRB0"
+   },
+   {
+    "abbrev": "2026 D&X:W",
+    "title": "모여락 — 밴드 합주·공연 팀 매칭 플랫폼",
+    "authors": "제3회 · 서비스 2팀",
+    "year": 2026,
+    "url": "https://youtu.be/J99mc-nt1m4"
+   },
+   {
+    "abbrev": "6th ADV",
+    "title": "에겐 테토 모델 (ADV 최종 발표)",
+    "authors": "X:AI ADV Session",
+    "year": 2025,
+    "url": "https://youtu.be/4EfPbqHBqwo"
+   }
   ]
  }
 ]
