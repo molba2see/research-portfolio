@@ -340,3 +340,9 @@ html.dark .status:before{background:#e24b5d}
 /* Lab (per-grad-school) ribbon */
 .lab-ribbon{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.3px;color:var(--green);background:var(--peach);border:1px solid var(--line);border-radius:20px;padding:5px 13px;margin-bottom:16px}
 html.dark .lab-ribbon{background:#2a1f1b;border-color:#3a2e27}
+
+/* Highlight bar: 5 items */
+.highlight-bar{grid-template-columns:repeat(5,1fr)}
+.highlight-bar>div,.highlight-bar>a{padding:0 20px}
+.highlight-bar>:first-child{padding-left:0}
+@media(max-width:1000px){.highlight-bar{grid-template-columns:1fr;padding:6px 0}.highlight-bar>div,.highlight-bar>a{padding:15px 0;border-right:0;border-bottom:1px solid var(--line)}.highlight-bar>:first-child{padding-top:6px}.highlight-bar>:last-child{border-bottom:0;padding-bottom:6px}}
