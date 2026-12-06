@@ -183,7 +183,16 @@
  },
  {
   "id": "mdae",
-  "pdf": "assets/papers/mdae.pdf",
+  "docs": [
+   {
+    "pdf": "assets/papers/mdae-presentation.pdf",
+    "label": "논문 발표자료 (오랩실 세미나)"
+   },
+   {
+    "pdf": "assets/papers/mdae.pdf",
+    "label": "논문 원고 (ESWA 투고본)"
+   }
+  ],
   "type": "recommendation",
   "art": "mdae",
   "label": "UNDER REVIEW / RECOMMENDATION",

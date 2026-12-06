@@ -456,6 +456,7 @@
 - 기술 스킬(tags): Masked Autoencoder, Two-Tower, BGE-M3, HGIB, RecBole-PJF, Cold-start
 - 저장소(repo): https://github.com/molba2see/hgib
 - 이미지(image): assets/projects/mdae.png
+- 문서(docs · 다이얼로그 최상단 임베드): ① 논문 발표자료 (오랩실 세미나) = assets/papers/mdae-presentation.pdf · ② 논문 원고 (ESWA 투고본) = assets/papers/mdae.pdf
 - 요약(summary): 인플루언서와 제품 양측이 모두 신규인 콜드스타트 상황에서 마스킹 듀얼타워 오토엔코더로 공유 표현을 학습해 매칭하는 추천 논문 작업과, 그 선행연구로서 행동 그래프·텍스트 기반 추천모델을 매칭 도메인에 재현·비교한 기록입니다.
 - 섹션(sections):
   - 연구 질문 | 행동 로그가 거의 없는 신규 인플루언서와 신규 제품에도 텍스트·범주·수치 특성과 공유 투영으로 유효한 매칭 점수를 만들 수 있는지를 다룹니다.
