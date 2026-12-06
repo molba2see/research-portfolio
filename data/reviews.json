@@ -1,5 +1,19 @@
 [
  {
+  "venue": "X:AI · 논문 리뷰 (발표자)",
+  "date": "2025–2026",
+  "note": "국민대 인공지능 학회 X:AI 세션에서 직접 읽고 발표한 논문 리뷰",
+  "papers": [
+   { "abbrev": "DSPy", "title": "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines", "authors": "Khattab et al.", "year": 2023, "url": "https://youtu.be/Bfu-hVAdZ4M" },
+   { "abbrev": "T5", "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer", "authors": "Raffel et al.", "year": 2020, "url": "https://youtu.be/yIfHg_jjS14" },
+   { "abbrev": "Seq2Seq", "title": "Sequence to Sequence Learning with Neural Networks", "authors": "Sutskever et al.", "year": 2014, "url": "https://youtu.be/6RHmxrmVq3c" },
+   { "abbrev": "Alpaca", "title": "Alpaca: A Strong, Replicable Instruction-Following Model", "authors": "Taori et al.", "year": 2023, "url": "https://youtu.be/BvgGVUO48zM" },
+   { "abbrev": "RAG", "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks", "authors": "Lewis et al.", "year": 2020, "url": "https://youtu.be/3Q-uVGiNqao" },
+   { "abbrev": "RetinaNet", "title": "Focal Loss for Dense Object Detection", "authors": "Lin et al.", "year": 2017, "url": "https://youtu.be/ugcMg9h7AqA" },
+   { "abbrev": "BERT", "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding", "authors": "Devlin et al.", "year": 2019, "url": "https://youtu.be/lgm0uonwtSw" }
+  ]
+ },
+ {
   "venue": "FedUF · 선행연구 리뷰",
   "date": "2026.10",
   "note": "연합·추천 언러닝 논문 8편을 핵심 주장·방법·실험·한계와 FedUF와의 관계로 정리 (리뷰 발표자료 160장)",
@@ -15,21 +29,23 @@
   ]
  },
  {
-  "venue": "D&A · 세션 강의 (발표자)",
-  "date": "2025",
-  "note": "빅데이터 분석 학회 D&A 세션에서 직접 강의·발표한 영상",
+  "venue": "학회 세션 강의 (발표자)",
+  "date": "2025–2026",
+  "note": "D&A·X:AI 학회 세션에서 직접 강의·발표한 영상",
   "papers": [
-   { "abbrev": "Deep 6차시", "title": "ResNet · GoogLeNet 리뷰", "authors": "D&A Deep Session", "year": 2025, "url": "https://youtu.be/A5_XWvtZouY" },
-   { "abbrev": "Basic 3차시", "title": "Python 객체지향 · 클래스 · 모듈", "authors": "D&A Basic Session", "year": 2025, "url": "https://youtu.be/jujD8GTh4Qg" }
+   { "abbrev": "D&A Deep 6차시", "title": "ResNet · GoogLeNet 리뷰", "authors": "D&A Deep Session", "year": 2025, "url": "https://youtu.be/A5_XWvtZouY" },
+   { "abbrev": "D&A Basic 3차시", "title": "Python 객체지향 · 클래스 · 모듈", "authors": "D&A Basic Session", "year": 2025, "url": "https://youtu.be/jujD8GTh4Qg" },
+   { "abbrev": "X:AI Preview", "title": "Computer Vision (7기 DEEP PREVIEW 2주차)", "authors": "X:AI 세션", "year": 2026, "url": "https://youtu.be/Zb6VLXjArog" }
   ]
  },
  {
-  "venue": "D&X:W Conference · 발표",
+  "venue": "컨퍼런스·프로젝트 발표",
   "date": "2025–2026",
-  "note": "X:AI·D&A 연합 컨퍼런스에서 발표한 팀 프로젝트",
+  "note": "학회 컨퍼런스·ADV 세션에서 발표한 팀 프로젝트",
   "papers": [
-   { "abbrev": "2025", "title": "Personal Port Color — 개인 성향에 맞춘 종목 리포트", "authors": "제2회 D&X:W · LLM 팀", "year": 2025, "url": "https://youtu.be/WF4iKWyuRB0" },
-   { "abbrev": "2026", "title": "모여락 — 밴드 합주·공연 팀 매칭 플랫폼", "authors": "제3회 D&X:W · 서비스 2팀", "year": 2026, "url": "https://youtu.be/J99mc-nt1m4" }
+   { "abbrev": "2025 D&X:W", "title": "Personal Port Color — 개인 성향에 맞춘 종목 리포트", "authors": "제2회 · LLM 팀", "year": 2025, "url": "https://youtu.be/WF4iKWyuRB0" },
+   { "abbrev": "2026 D&X:W", "title": "모여락 — 밴드 합주·공연 팀 매칭 플랫폼", "authors": "제3회 · 서비스 2팀", "year": 2026, "url": "https://youtu.be/J99mc-nt1m4" },
+   { "abbrev": "6th ADV", "title": "에겐 테토 모델 (ADV 최종 발표)", "authors": "X:AI ADV Session", "year": 2025, "url": "https://youtu.be/4EfPbqHBqwo" }
   ]
  }
 ]
