@@ -413,3 +413,7 @@ html.dark .paper-pdf-frame{background:#2a2420}
 
 /* 포트레이트 옆 ✦ 별 장식 제거 */
 .portrait-panel::after{content:none}
+
+/* 카드 전체 클릭 (프로젝트 읽기 버튼 제거 후) */
+.project-card{cursor:pointer}
+.project-card:focus-visible{outline:3px solid #de8b2f;outline-offset:5px}
