@@ -5,7 +5,12 @@
   "eyebrow": "AI ENGINEER · COMPUTER VISION",
   "intro": "영상·이미지 인식과 멀티모달에 관심이 있는 예비 AI 연구자입니다. 접근성·에이전트 프로젝트에서 비전 파이프라인을 직접 구현해 왔습니다.",
   "ribbon": "예시 — CV 연구실 지원용 버전",
-  "pinned": ["sign", "moa", "dodumrun", "hymate"],
+  "pinned": [
+   "sign",
+   "moa",
+   "dodumrun",
+   "hymate"
+  ],
   "title": "이은진 — CV 연구 포트폴리오"
  },
  {
@@ -14,7 +19,11 @@
   "eyebrow": "AI ENGINEER · NLP & LANGUAGE MODELS",
   "intro": "언어모델의 신뢰성과 추천을 연구하는 예비 AI 연구자입니다. LLM 파인튜닝·RAG·추천을 실제 서비스와 논문으로 이어 왔습니다.",
   "ribbon": "예시 — NLP 연구실 지원용 버전",
-  "pinned": ["persona", "ppc", "agent", "chiikawa"],
+  "pinned": [
+   "persona",
+   "ppc",
+   "chiikawa"
+  ],
   "title": "이은진 — NLP 연구 포트폴리오"
  }
 ]
