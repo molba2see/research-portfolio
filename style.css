@@ -425,3 +425,8 @@ html.dark .paper-pdf-frame{background:#2a2420}
 .misc-more button:hover{border-color:#c98a5a;transform:translateY(-1px);box-shadow:0 5px 16px rgba(124,0,26,.09)}
 html.dark .misc-more button{background:#221b17;color:#ef7a86;border-color:#352b25}
 html.dark .misc-more button:hover{border-color:#4a3a30;box-shadow:0 6px 18px rgba(0,0,0,.4)}
+
+/* 카드 미리보기 16:9 (1920×1080 표지가 딱 맞게) */
+#project-grid .project-art{aspect-ratio:16/9;height:auto}
+#project-grid .project-art svg{height:auto;max-height:180px}
+@media(max-width:760px){#project-grid .project-art{height:auto}}
