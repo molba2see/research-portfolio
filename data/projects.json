@@ -352,7 +352,7 @@
    "SFT",
    "DPO"
   ],
-  "repo": null,
+  "repo": "https://github.com/X-AI-eXtension-Artificial-Intelligence/6th-ADV-SESSION/tree/EgenTeto-PersonaChat-DPO",
   "summary": "멀티턴 대화에서 두 페르소나를 일관되게 유지하도록 학습하며, 프롬프트와 SFT·DPO 조건을 비교했습니다.",
   "sections": [
    [
@@ -374,6 +374,10 @@
   ],
   "note": "평가 설계와 결과는 팀의 기록입니다. 사람 평가의 응답자 수와 원점수에 대한 확인 없이 개선율을 제시하지 않았습니다.",
   "links": [
+   [
+    "프로젝트 코드 (GitHub)",
+    "https://github.com/X-AI-eXtension-Artificial-Intelligence/6th-ADV-SESSION/tree/EgenTeto-PersonaChat-DPO"
+   ],
    [
     "발표 영상 · 6th ADV 최종 발표 (에겐 테토 모델)",
     "https://youtu.be/4EfPbqHBqwo"

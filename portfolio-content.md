@@ -133,7 +133,7 @@
 - 팀 구성(teamSize): 5인 팀
 - 성과·결과(result): 학회 프로젝트 최종 발표 · 팀 내부 평가서 최종 채택 모델이 최고 총점·평균 순위 (외부 수상·사용자 지표 없음)
 - 기술 스킬(tags): Ko-gemma, LoRA, SFT, DPO
-- 저장소(repo): (없음 → "프로젝트 기록")
+- 저장소(repo): https://github.com/X-AI-eXtension-Artificial-Intelligence/6th-ADV-SESSION/tree/EgenTeto-PersonaChat-DPO
 - 이미지(image): (없음)
 - 발표 자료(pdf): assets/docs/persona-final.pdf — X:AI ADV 최종 발표 자료 (에겐 테토 모델, 상세 다이얼로그 최상단에 임베드)
 - 카드 미리보기(cardImage): assets/projects/persona-cover.jpg — 발표자료 표지
@@ -147,6 +147,7 @@
   - 데이터 적합도 문제의식 | 데이터의 과제 적합도가 결과를 좌우한다는 점을 확인했고, 후속으로 평가자 편향·응답 길이·제시 순서 효과와 긴 대화 일반화를 검증 과제로 남겼습니다.
 - 비고(note): 평가 설계와 결과는 팀의 기록입니다. 사람 평가의 응답자 수와 원점수에 대한 확인 없이 개선율을 제시하지 않았습니다.
 - 링크(links):
+  - 프로젝트 코드 (GitHub) | https://github.com/X-AI-eXtension-Artificial-Intelligence/6th-ADV-SESSION/tree/EgenTeto-PersonaChat-DPO
   - 발표 영상 · 6th ADV 최종 발표 (에겐 테토 모델) | https://youtu.be/4EfPbqHBqwo
   - 발표 및 학습 기록 | https://app.notion.com/p/e389082a41fc8357ad3201fa4a604413
 - 카드 성과 종류(outcome_kind): 팀 비교 실험
