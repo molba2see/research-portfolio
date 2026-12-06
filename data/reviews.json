@@ -1,204 +1,123 @@
 [
  {
-  "venue": "X:AI · 논문 리뷰 (발표자)",
-  "date": "2025–2026",
-  "note": "국민대 인공지능 학회 X:AI 세션에서 직접 읽고 발표한 논문 리뷰",
+  "venue": "논문 리뷰 · 영상 & 블로그",
+  "date": "X:AI · galaxyou.tistory.com",
+  "note": "학회에서 읽고 발표한 논문 리뷰 — 발표 영상 7편, 블로그 정리 글 20편",
   "papers": [
    {
-    "abbrev": "DSPy",
-    "title": "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines",
-    "authors": "Khattab et al.",
-    "year": 2023,
-    "url": "https://youtu.be/Bfu-hVAdZ4M"
+    "abbrev": "ResNet",
+    "title": "Deep Residual Learning for Image Recognition",
+    "blog": "https://galaxyou.tistory.com/2"
    },
    {
-    "abbrev": "T5",
-    "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
-    "authors": "Raffel et al.",
-    "year": 2020,
-    "url": "https://youtu.be/yIfHg_jjS14"
+    "abbrev": "Inception",
+    "title": "Rethinking the Inception Architecture for Computer Vision",
+    "blog": "https://galaxyou.tistory.com/3"
    },
    {
-    "abbrev": "Seq2Seq",
-    "title": "Sequence to Sequence Learning with Neural Networks",
-    "authors": "Sutskever et al.",
-    "year": 2014,
-    "url": "https://youtu.be/6RHmxrmVq3c"
+    "abbrev": "U-Net",
+    "title": "U-Net: Convolutional Networks for Biomedical Image Segmentation",
+    "blog": "https://galaxyou.tistory.com/4"
    },
    {
-    "abbrev": "Alpaca",
-    "title": "Alpaca: A Strong, Replicable Instruction-Following Model",
-    "authors": "Taori et al.",
-    "year": 2023,
-    "url": "https://youtu.be/BvgGVUO48zM"
+    "abbrev": "Transformer",
+    "title": "Attention Is All You Need",
+    "blog": "https://galaxyou.tistory.com/5"
    },
    {
-    "abbrev": "RAG",
-    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
-    "authors": "Lewis et al.",
-    "year": 2020,
-    "url": "https://youtu.be/3Q-uVGiNqao"
-   },
-   {
-    "abbrev": "RetinaNet",
-    "title": "Focal Loss for Dense Object Detection",
-    "authors": "Lin et al.",
-    "year": 2017,
-    "url": "https://youtu.be/ugcMg9h7AqA"
+    "abbrev": "GPT",
+    "title": "Improving Language Understanding by Generative Pre-Training",
+    "blog": "https://galaxyou.tistory.com/6"
    },
    {
     "abbrev": "BERT",
     "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
-    "authors": "Devlin et al.",
-    "year": 2019,
-    "url": "https://youtu.be/lgm0uonwtSw"
-   }
-  ]
- },
- {
-  "venue": "블로그 · 논문 정리 (Tistory)",
-  "date": "galaxyou.tistory.com",
-  "note": "학습하며 읽은 논문 20편을 글로 정리 — NLP·CV·생성모델",
-  "papers": [
-   {
-    "abbrev": "",
-    "title": "[CV] ResNet",
-    "authors": "",
-    "year": "",
-    "url": "https://galaxyou.tistory.com/2"
+    "video": "https://youtu.be/lgm0uonwtSw",
+    "blog": "https://galaxyou.tistory.com/7"
    },
    {
-    "abbrev": "",
-    "title": "[CV] Inception V2/V3",
-    "authors": "",
-    "year": "",
-    "url": "https://galaxyou.tistory.com/3"
+    "abbrev": "SPPNet",
+    "title": "Spatial Pyramid Pooling in Deep Convolutional Networks",
+    "blog": "https://galaxyou.tistory.com/8"
    },
    {
-    "abbrev": "",
-    "title": "[CV] U-Net",
-    "authors": "",
-    "year": "",
-    "url": "https://galaxyou.tistory.com/4"
+    "abbrev": "Fast R-CNN",
+    "title": "Fast R-CNN",
+    "blog": "https://galaxyou.tistory.com/9"
    },
    {
-    "abbrev": "",
-    "title": "Transformer - Attention is All you need",
-    "authors": "",
-    "year": "",
-    "url": "https://galaxyou.tistory.com/5"
+    "abbrev": "YOLO",
+    "title": "You Only Look Once: Unified, Real-Time Object Detection",
+    "blog": "https://galaxyou.tistory.com/10"
    },
    {
-    "abbrev": "",
-    "title": "[NLP] GPT",
-    "authors": "",
-    "year": "",
-    "url": "https://galaxyou.tistory.com/6"
+    "abbrev": "Seq2Seq",
+    "title": "Sequence to Sequence Learning with Neural Networks",
+    "video": "https://youtu.be/6RHmxrmVq3c",
+    "blog": "https://galaxyou.tistory.com/12"
    },
    {
-    "abbrev": "",
-    "title": "[NLP] BERT",
-    "authors": "",
-    "year": "",
-    "url": "https://galaxyou.tistory.com/7"
+    "abbrev": "Faster R-CNN",
+    "title": "Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks",
+    "blog": "https://galaxyou.tistory.com/17"
    },
    {
-    "abbrev": "",
-    "title": "[CV] SPPNet",
-    "authors": "",
-    "year": "",
-    "url": "https://galaxyou.tistory.com/8"
+    "abbrev": "RetinaNet",
+    "title": "Focal Loss for Dense Object Detection",
+    "video": "https://youtu.be/ugcMg9h7AqA",
+    "blog": "https://galaxyou.tistory.com/18"
    },
    {
-    "abbrev": "",
-    "title": "[CV] Fast R-CNN",
-    "authors": "",
-    "year": "",
-    "url": "https://galaxyou.tistory.com/9"
+    "abbrev": "Mask R-CNN",
+    "title": "Mask R-CNN",
+    "blog": "https://galaxyou.tistory.com/19"
    },
    {
-    "abbrev": "",
-    "title": "[CV] YOLO",
-    "authors": "",
-    "year": "",
-    "url": "https://galaxyou.tistory.com/10"
+    "abbrev": "VAE",
+    "title": "Auto-Encoding Variational Bayes",
+    "blog": "https://galaxyou.tistory.com/20"
    },
    {
-    "abbrev": "",
-    "title": "[NLP] Seq2Seq — LSTM으로 문장을 문장으로 바꾸기",
-    "authors": "",
-    "year": "",
-    "url": "https://galaxyou.tistory.com/12"
+    "abbrev": "GAN",
+    "title": "Generative Adversarial Networks",
+    "blog": "https://galaxyou.tistory.com/21"
    },
    {
-    "abbrev": "",
-    "title": "[CV] Faster R-CNN — Region Proposal도 신경망으로 학습하기",
-    "authors": "",
-    "year": "",
-    "url": "https://galaxyou.tistory.com/17"
+    "abbrev": "T5",
+    "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+    "video": "https://youtu.be/yIfHg_jjS14",
+    "blog": "https://galaxyou.tistory.com/22"
    },
    {
-    "abbrev": "",
-    "title": "[CV] RetinaNet — Focal Loss로 쉬운 배경의 영향 줄이기",
-    "authors": "",
-    "year": "",
-    "url": "https://galaxyou.tistory.com/18"
+    "abbrev": "ELECTRA",
+    "title": "ELECTRA: Pre-training Text Encoders as Discriminators Rather Than Generators",
+    "blog": "https://galaxyou.tistory.com/23"
    },
    {
-    "abbrev": "",
-    "title": "[CV] Mask R-CNN — RoIAlign으로 픽셀 위치까지 맞추기",
-    "authors": "",
-    "year": "",
-    "url": "https://galaxyou.tistory.com/19"
+    "abbrev": "BART",
+    "title": "BART: Denoising Sequence-to-Sequence Pre-training for NLG, Translation, and Comprehension",
+    "blog": "https://galaxyou.tistory.com/24"
    },
    {
-    "abbrev": "",
-    "title": "[생성모델] VAE — 잠재분포를 학습하고 샘플링하기",
-    "authors": "",
-    "year": "",
-    "url": "https://galaxyou.tistory.com/20"
+    "abbrev": "GPT-3",
+    "title": "Language Models are Few-Shot Learners",
+    "blog": "https://galaxyou.tistory.com/25"
    },
    {
-    "abbrev": "",
-    "title": "[생성모델] GAN — 생성기와 판별기의 경쟁으로 분포 배우기",
-    "authors": "",
-    "year": "",
-    "url": "https://galaxyou.tistory.com/21"
+    "abbrev": "RAG",
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "video": "https://youtu.be/3Q-uVGiNqao",
+    "blog": "https://galaxyou.tistory.com/26"
    },
    {
-    "abbrev": "",
-    "title": "[NLP] T5 — 모든 언어 문제를 Text-to-Text로 통일하기",
-    "authors": "",
-    "year": "",
-    "url": "https://galaxyou.tistory.com/22"
+    "abbrev": "DSPy",
+    "title": "DSPy: Compiling Declarative Language Model Calls into Self-Improving Pipelines",
+    "video": "https://youtu.be/Bfu-hVAdZ4M"
    },
    {
-    "abbrev": "",
-    "title": "[NLP] ELECTRA — 바뀐 토큰을 찾아 더 효율적으로 사전학습하기",
-    "authors": "",
-    "year": "",
-    "url": "https://galaxyou.tistory.com/23"
-   },
-   {
-    "abbrev": "",
-    "title": "[NLP] BART — 손상된 문서를 복원하며 이해와 생성 함께 배우기",
-    "authors": "",
-    "year": "",
-    "url": "https://galaxyou.tistory.com/24"
-   },
-   {
-    "abbrev": "",
-    "title": "[NLP] GPT-3 — 파인튜닝 없이 예시로 과제 수행하기",
-    "authors": "",
-    "year": "",
-    "url": "https://galaxyou.tistory.com/25"
-   },
-   {
-    "abbrev": "",
-    "title": "[NLP] RAG — 검색한 지식과 언어 생성을 함께 학습하기",
-    "authors": "",
-    "year": "",
-    "url": "https://galaxyou.tistory.com/26"
+    "abbrev": "Alpaca",
+    "title": "Alpaca: A Strong, Replicable Instruction-Following Model",
+    "video": "https://youtu.be/BvgGVUO48zM"
    }
   ]
  },

@@ -210,3 +210,8 @@ button:focus-visible,a:focus-visible,summary:focus-visible{outline-color:#7c001a
 .rv-title a{color:var(--green)}
 .rv-meta{font-size:11px;color:var(--muted);margin-top:3px}
 @media(max-width:760px){.review-group ol li{padding-left:28px}}
+
+/* Review link chips (영상 / 글) */
+.rv-links{display:inline-flex;gap:6px;margin-left:10px;vertical-align:middle}
+.rv-chip{font-size:10px;font-weight:600;color:#7c001a;background:#f6efdd;border:1px solid #ddceb0;border-radius:20px;padding:2px 9px;white-space:nowrap}
+.rv-chip:hover{background:#efe4cf}
