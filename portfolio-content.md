@@ -13,27 +13,29 @@
 ## 사이트 메타
 - 제목(title): 이은진 · Research Portfolio
 - 설명(description): 이은진의 연구 포트폴리오. 추천시스템, 언어모델과 한국수어 AI 프로젝트 및 실험 기록을 소개합니다.
-- 테마색(theme-color): #e34234
+- 테마색(theme-color): #7c001a (크림슨 + 크림 톤)
 - 이메일: molba2see@gmail.com · GitHub: https://github.com/molba2see
 
 ## 헤더 / 내비게이션
+- 상단 라인(별도): Tistory ↗ (https://galaxyou.tistory.com/) · GitHub ↗ (https://github.com/molba2see)
 - 워드마크: EUNJIN LEE — RESEARCH PORTFOLIO
-- 메뉴: Projects · Research · Activities · Contact
+- 메뉴: Projects · Research · Activities · Contact · 테마 전환 버튼(다크/라이트)
 
 ## 히어로 (Home)
 - Eyebrow: AI ENGINEER · ASPIRING RESEARCHER
 - 이름: 이은진 (Eunjin Lee)
-- 한 줄 문장: 가능성을 발견하고, **기술로 현실을 만듭니다.**
+- 한 줄 문장: 가능성을 연구하고, **기술로 증명해냅니다.**
 - 소개: AI와 데이터로 여러 문제를 직접 구현하고 검증해 왔습니다. 이제 기술의 활용을 넘어 그 원리와 한계를 탐구하는 예비 AI 연구자로 나아가고자 합니다.
 - 버튼: 프로젝트 살펴보기 / CV 다운로드
 - 메타1: AI빅데이터융합경영학과 — **소프트웨어융합전공 복수전공**
 - 메타2: Undergraduate — **2027.02 졸업 예정**
-- 포트레이트 패널: HELLO, I’M EUNJIN · A CURIOUS MIND · AI Agents · LLM & RAG · Recommendation · Accessibility
+- 포트레이트 패널: AI Agents · LLM & RAG · Recommendation · Accessibility
 
 ## 하이라이트 바
 - RECOGNITION: 2026 캡스톤 디자인 **금상** — 국민대학교 소프트웨어융합대학 · Pickple 팀
+- PAPERS: 연구 논문 **2편** — MDAE 심사 중 · FedUF 작성 중 (클릭 시 Research 탭으로 이동)
 - EXPERIENCE: 모델 학습에서 **서비스 배포까지** — LLM 파인튜닝 · 추천 로직 · AWS 운영
-- CODE & RECORDS: GitHub / molba2see — 구현과 실험의 기록을 확인하세요
+- (기존 BLOG·CODE 링크는 상단 별도 라인으로 이동 → 위 "헤더 / 내비게이션" 참고)
 
 ## 01 / RESEARCH INTERESTS — 지금 탐구하는 질문들
 부제: 서비스에서 만난 문제를 검증 가능한 연구 질문으로 연결합니다.
@@ -45,9 +47,10 @@
 ## 02 / PROJECTS & RESEARCH — 프로젝트와 연구
 부제: 구분·성과·팀 구성과 내 역할, 핵심 기능과 트러블슈팅까지 정리했습니다.
 
-대분류(세그먼트): 개발 · 빅데이터 · AI  |  세부 분류(필터): CS · 프론트엔드 · 백엔드 · 인프라 · 데이터분석 · 머신러닝 · NLP · LLM · CV · 추천시스템 · AI에이전트 · 오디오
+탭: 프로젝트 16 · 연구·논문 2 (Research 탭은 "연구" 세그먼트와 "논문 리뷰" 세그먼트로 구분)
+카테고리 필터: CS · 프론트엔드 · 백엔드 · 인프라 · 데이터분석 · 머신러닝 · NLP · LLM · CV · 추천시스템 · AI에이전트 · 오디오 (대분류 세그먼트는 제거하고 카테고리 필터만 유지)
 
-### 프로젝트 (15)
+### 프로젝트 (16)
 
 #### 1. Link:D Match
 - 구분(category): 캡스톤 · 팀 프로젝트
@@ -80,7 +83,34 @@
 - 카드 성과 종류(outcome_kind): 팀 수상 · 서비스 구현
 - 카드 성과 한 줄(outcome): 캡스톤 금상 · 공개 팀 지표 기준 평균 추천 응답 약 1.8초
 
-#### 2. 페르소나 파인튜닝
+#### 2. 도둠런 · AI 러닝 인솔
+- 구분(category): 창업 · 팀 프로젝트
+- 대분류(major): 개발, AI
+- 세부 분류(detail): 백엔드, 데이터분석
+- 기간(date): 2026 · 진행 중
+- 상태(status): AI 인솔 스타트업 · 진행 중
+- 기능적 이점 한 줄(benefitName): 도둠런 — 1초 만에 러닝 자세를 분석하는 AI 인솔 (백엔드·마케팅 팀원)
+- 부제(subtitle): AI 러닝 인솔 스타트업의 백엔드·마케팅 팀원
+- 내 역할(role): 백엔드 개발 · 마케팅 (팀원)
+- 팀 구성(teamSize): 창업 팀 (대표 박상규 · 팀원 다수), 본인은 백엔드·마케팅 팀원
+- 성과·결과(result): Hi-5 AI 2026 페스티벌(모두의 창업 주관) 제품 시연 평가 2위 · 현재 권역 오디션 파이널 준비 중 (팀 성과)
+- 기술 스킬(tags): Backend, API, 러닝 데이터, 마케팅
+- 저장소(repo): (없음 → "프로젝트 기록")
+- 이미지(image): (없음)
+- 문제 제시(problem): 러너 인구가 급증했지만 기존 스마트 인솔은 무겁고 두껍고 비싸 러닝에 상용화되지 못했습니다. 자체 개발 압력센서와 AI로 가볍고(15g)·얇고(1mm)·저렴한 실시간 러닝 자세 분석 인솔을 만드는 창업 프로젝트입니다.
+- 사회 기여·경제적 이득(impact): 합리적인 가격의 AI 러닝 분석으로 올바른 운동 습관과 생활체육 접근성을 넓히는 방향입니다. (제품 출시·투자 등 사업 성과는 진행 중)
+- 핵심 기능(features):
+  - 제품 개요 · 팀 | 통신모듈+센서 인솔로 여러 러닝화에 탈부착하고, 앱·스마트워치 연동으로 실시간 발 압력 분포와 러닝 자세를 분석·교정 피드백합니다.
+  - 본인 역할 · 백엔드·마케팅 | 창업 팀의 백엔드 개발과 마케팅을 팀원으로 담당했습니다. 센서·AI·하드웨어 기술과 특허는 대표 및 기술팀의 성과입니다.
+- 트러블슈팅(troubleshooting):
+  - (없음)
+- 비고(note): 주식회사 도둠판(대표 박상규)의 창업 프로젝트에 백엔드·마케팅 팀원으로 참여한 기록입니다. 센서·AI·하드웨어 기술과 특허는 회사·대표의 성과이며 개인 성과로 주장하지 않습니다. 회사의 재무·투자·로드맵 등 비공개 정보와 발표자료 이미지는 제외했습니다. 권역 오디션 파이널을 앞둔 진행 중 프로젝트입니다.
+- 링크(links):
+  - 언론 보도 · 동아일보 (「도둠판」) | https://www.donga.com/news/article/all/20251105/132711095/1
+- 카드 성과 종류(outcome_kind): 창업 팀 · 수상
+- 카드 성과 한 줄(outcome): Hi-5 AI 2026 제품 시연 평가 2위 · 백엔드·마케팅 팀원으로 참여 (파이널 진행 중)
+
+#### 3. 페르소나 파인튜닝
 - 구분(category): 팀 프로젝트 · 학회
 - 대분류(major): AI
 - 세부 분류(detail): NLP, LLM
@@ -108,7 +138,7 @@
 - 카드 성과 종류(outcome_kind): 팀 비교 실험
 - 카드 성과 한 줄(outcome): 두 페르소나 × 세 학습 조건의 6개 모델 비교 · 일부 모델 학습과 최종 발표 담당
 
-#### 3. Personal Port Color
+#### 4. Personal Port Color
 - 구분(category): 팀 프로젝트 · 학회 컨퍼런스
 - 대분류(major): AI, 개발
 - 세부 분류(detail): LLM, NLP, 백엔드
@@ -137,7 +167,7 @@
 - 카드 성과 종류(outcome_kind): 서비스 시연 · 발표
 - 카드 성과 한 줄(outcome): 성향별 종목 보고서 생성 시연 · 4인 팀장으로 연합 컨퍼런스 발표
 
-#### 4. 한국수어 AI
+#### 5. 한국수어 AI
 - 구분(category): 팀 프로젝트 · 진행 중
 - 대분류(major): AI
 - 세부 분류(detail): NLP, CV, 머신러닝
@@ -165,7 +195,7 @@
 - 카드 성과 종류(outcome_kind): 파이프라인 구축 · 진행 중
 - 카드 성과 한 줄(outcome): 글로스 SFT·LoRA·RAG 및 모션 학습 경로 구축 · 성능 검증 진행 전
 
-#### 5. HS코드 분류 챗봇
+#### 6. HS코드 분류 챗봇
 - 구분(category): 대회·공모전
 - 대분류(major): AI
 - 세부 분류(detail): NLP, LLM
@@ -193,7 +223,7 @@
 - 카드 성과 종류(outcome_kind): 챗봇 구현
 - 카드 성과 한 줄(outcome): HS코드 분류 지원 챗봇 완성 · 파인튜닝과 UX 담당
 
-#### 6. Portfolio OS
+#### 7. Portfolio OS
 - 구분(category): 개인 프로젝트
 - 대분류(major): 개발
 - 세부 분류(detail): 백엔드, CS
@@ -220,7 +250,7 @@
 - 카드 성과 종류(outcome_kind): API 구현
 - 카드 성과 한 줄(outcome): 프로젝트·활동·교육 데이터 CRUD와 대시보드 요약 API 구현
 
-#### 7. 날씨 빅데이터 콘테스트
+#### 8. 날씨 빅데이터 콘테스트
 - 구분(category): 대회·공모전
 - 대분류(major): 빅데이터, AI
 - 세부 분류(detail): 데이터분석, 머신러닝
@@ -247,7 +277,7 @@
 - 카드 성과 종류(outcome_kind): 저장된 실험 · 팀 채택
 - 카드 성과 한 줄(outcome): 본인 LightGBM 튜닝 기록 RMSE 0.77 · 팀 채택 표시
 
-#### 8. 스마트 해운물류 AI 챌린지
+#### 9. 스마트 해운물류 AI 챌린지
 - 구분(category): 대회·공모전
 - 대분류(major): 빅데이터, AI
 - 세부 분류(detail): 데이터분석, 머신러닝
@@ -275,7 +305,7 @@
 - 카드 성과 종류(outcome_kind): 저장된 제출 실험
 - 카드 성과 한 줄(outcome): 본인 MLP 기록 public 0.81058 · 폴드·시드별 검증과 제출 점수 비교
 
-#### 9. KOPIS 빅데이터 공모전
+#### 10. KOPIS 빅데이터 공모전
 - 구분(category): 대회·공모전
 - 대분류(major): 빅데이터, AI
 - 세부 분류(detail): 데이터분석, 추천시스템
@@ -302,7 +332,7 @@
 - 카드 성과 종류(outcome_kind): 서비스 제안
 - 카드 성과 한 줄(outcome): 공연 패스권 제안서의 배경·필요성과 분석 방법 설계 · 구현 성과와 구분
 
-#### 10. 라프디 AI 에이전트
+#### 11. 라프디 AI 에이전트
 - 구분(category): 회사 프로젝트
 - 대분류(major): AI, 개발
 - 세부 분류(detail): AI에이전트, LLM, 백엔드
@@ -330,7 +360,7 @@
 - 카드 성과 종류(outcome_kind): 워크플로우 구현
 - 카드 성과 한 줄(outcome): 추천·브랜드 문서 검색·제안서 생성과 실행 상태 관리 경로 통합
 
-#### 11. 모여락 · 음악 분석과 추천
+#### 12. 모여락 · 음악 분석과 추천
 - 구분(category): 팀 프로젝트
 - 대분류(major): AI, 빅데이터
 - 세부 분류(detail): 오디오, 추천시스템, 데이터분석
@@ -360,7 +390,7 @@
 - 카드 성과 종류(outcome_kind): 실측·통제 평가 · 추천
 - 카드 성과 한 줄(outcome): 한 곡 전처리 132→35.4초, 인위적 변화 11/11 탐지 · 곡·팀원 추천 API 구성
 
-#### 12. 모아 · 파일 라이프사이클 에이전트
+#### 13. 모아 · 파일 라이프사이클 에이전트
 - 구분(category): 팀 프로젝트
 - 대분류(major): AI, 개발
 - 세부 분류(detail): AI에이전트, CV, 백엔드
@@ -387,7 +417,7 @@
 - 카드 성과 종류(outcome_kind): 에이전트 시연
 - 카드 성과 한 줄(outcome): 캡처·강의자료 분류, 사용자 승인과 되돌리기, 웹 상태 연결
 
-#### 13. Hy! mate · 초보운전 동승 코치
+#### 14. Hy! mate · 초보운전 동승 코치
 - 구분(category): 팀 프로젝트
 - 대분류(major): 개발
 - 세부 분류(detail): 프론트엔드, CS
@@ -414,7 +444,7 @@
 - 카드 성과 종류(outcome_kind): 차량용 앱 구현
 - 카드 성과 한 줄(outcome): 실도로 경로, 차량 신호 판정, 정차 피드백과 주행 리포트 구현
 
-#### 14. 라프디 다중 플랫폼 크롤링
+#### 15. 라프디 다중 플랫폼 크롤링
 - 구분(category): 회사 프로젝트
 - 대분류(major): 개발, 빅데이터
 - 세부 분류(detail): 백엔드, 데이터분석
@@ -441,7 +471,7 @@
 - 카드 성과 종류(outcome_kind): 데이터 파이프라인
 - 카드 성과 한 줄(outcome): 3개 플랫폼 수집기, URL 정규화·공통 스키마·재개 처리와 오류 출력 경로 구성
 
-#### 15. Chiikawa Todo · 먼작귀 할 일 노트
+#### 16. Chiikawa Todo · 먼작귀 할 일 노트
 - 구분(category): 개인 프로젝트
 - 대분류(major): 개발, AI
 - 세부 분류(detail): 프론트엔드, 백엔드, 인프라, LLM
@@ -475,8 +505,8 @@
 #### 1. MDAE · 양측 콜드스타트 추천 논문
 - 대분류(major): AI
 - 세부 분류(detail): 추천시스템, 머신러닝
-- 기간(date): 2026 · 작성 중
-- 상태(status): 원고 · 선행연구 재현 · Figure
+- 기간(date): 2026 · 심사 중
+- 상태(status): ESWA 투고 · 심사 중 (Under Review)
 - 부제(subtitle): 마스킹 듀얼타워 오토엔코더와 선행연구 재현
 - 내 역할(role): 원고·평가 검토 · 모델 재현 · 공통 실행기·임베딩 추론 · 발표와 Figure
 - 기술 스킬(tags): Masked Autoencoder, Two-Tower, BGE-M3, HGIB, RecBole-PJF, Cold-start
@@ -492,22 +522,23 @@
   - 산출물 | 영어·한국어 원고, 그림 후보 19개와 편집용 자료, 고유 참고 논문 67편의 조사 기록을 정리했습니다. Cold–Cold 평가와 공유 projection은 현재 원고 기준으로 구분해 과거 초안 수치와 합산하지 않았습니다.
   - 평가의 범위 | 재현 저장소 기본 설정은 사용자별 80/10/10 무작위 분할, uni20 샘플링, seed 2020, Recall@5 기반 모델 선택입니다. 실행 시 설정이 덮어써질 수 있어 단일 실행 결과를 다른 조건이나 전체 후보 랭킹과 직접 비교하지 않았습니다.
   - 남은 연구 질문 | 신규 인플루언서와 시간 순서 분할에서도 텍스트·그래프 결합의 이득이 유지되는지 검증하고 싶습니다. 행동 채널·특성을 각각 제거하는 실험과 반복 시드의 평균·분산 보고를 계획하고 있습니다.
-- 비고(note): 작성 중인 논문입니다. 저자 순서·투고처·심사·게재 여부는 확정하지 않았고, 파일명에 특정 학술지가 있다는 사실만으로 투고·접수를 단정하지 않았습니다. HGIB·MBCGCN은 선행연구 코드 기반 재현·적용이며 원 논문의 모델 제안이나 게재 실적을 개인 성과로 주장하지 않습니다. 수치는 저장된 단일 실행 기록으로 재실행·재검증하지 않았습니다.
+- 비고(note): 현재 Expert Systems with Applications(ESWA)에 투고되어 심사 중(under review)입니다. 게재 확정 전이며 최종 저자 순서·게재 여부는 확정되지 않았습니다. HGIB·MBCGCN은 선행연구 코드 기반 재현·적용이며 원 논문의 모델 제안이나 게재 실적을 개인 성과로 주장하지 않습니다. 수치는 저장된 단일 실행 기록으로 재실행·재검증하지 않았습니다.
 - 링크(links):
+  - 언론 보도 · 전자신문 (오랩실 세미나 발표) | https://www.etnews.com/20261106000047
   - HGIB 코드 | https://github.com/molba2see/hgib
   - 베이스라인 결과 CSV | https://github.com/molba2see/RecBole/blob/main/results/full_run_retry/model_results.csv
   - 기본 평가 설정 | https://github.com/molba2see/RecBole/blob/main/recbole_pjf/properties/overall.yaml
   - 통합 모델 실행 코드 · 비공개 | https://github.com/molba2see/model_inference
   - 임베딩 추론 모듈 · 비공개 | https://github.com/molba2see/inference
   - 연구·Figure 작업 자료 · 비공개 | https://github.com/molba2see/lafd2
-- 성과 종류(outcome_kind): 원고·Figure · 선행연구 재현
-- 성과 한 줄(outcome): 한·영 원고·그림 후보 19개·참고 논문 67편과 발표 준비 · HGIB 도메인 적용과 3개 베이스라인 비교·공통 실행·추론 경로 구성 (투고·게재 미확정)
+- 성과 종류(outcome_kind): 원고 투고·심사 중 · 선행연구 재현
+- 성과 한 줄(outcome): 한·영 원고·그림 후보 19개·참고 논문 67편 · HGIB 도메인 적용과 3개 베이스라인 비교·공통 실행·추론 경로 구성 (ESWA 투고 후 심사 중)
 
 #### 2. FedUF · 연합 순차추천 언러닝 논문
 - 대분류(major): AI
 - 세부 분류(detail): 추천시스템, 머신러닝
 - 기간(date): 2026.10–11 · 작성 중
-- 상태(status): 원고·실험·선행연구 검토
+- 상태(status): 원고 작성 중 · 실험·선행연구 검토
 - 부제(subtitle): 탈퇴 사용자·삭제 구매의 흔적을 지우는 언러닝
 - 내 역할(role): 연구 자료·실험 결과 검토 · 문헌 조사 · 평가 해석
 - 기술 스킬(tags): Federated Learning, SASRec, Machine Unlearning, Membership Inference
@@ -525,6 +556,17 @@
   - (없음)
 - 성과 종류(outcome_kind): 원고·실험 검토
 - 성과 한 줄(outcome): 제안·사전등록·실험·선행연구로 이어지는 자료 검토와 평가 해석 · 저장된 분석 기준, 투고·게재 미확정
+
+### 논문 리뷰 (Research 탭 · "논문 리뷰" 세그먼트)
+> 데이터 출처: `data/reviews.json` (사이트에서 영상/글 칩으로 자동 렌더링). 아래는 그룹·편수 요약입니다.
+
+- **논문 리뷰 · 영상 & 블로그** (X:AI · galaxyou.tistory.com) — 학회에서 읽고 발표한 논문 22편 (발표 영상 7편, 블로그 정리 글 20편)
+  - CV·검출: ResNet · Inception · U-Net · SPPNet · Fast R-CNN · YOLO · Faster R-CNN · RetinaNet · Mask R-CNN
+  - 생성·표현: VAE · GAN
+  - NLP·LLM: Transformer · GPT · BERT · Seq2Seq · T5 · ELECTRA · BART · GPT-3 · RAG · DSPy · Alpaca
+- **FedUF · 선행연구 리뷰** (2026.10) — 연합·추천 언러닝 논문 8편 (리뷰 발표자료 160장): FRU · SRU · SalUn · FedAU² · SURF · FedShare · FedMemPrune · ERASE
+- **학회 세션 강의 (발표자)** (2025–2026) — 직접 강의·발표한 영상 3편: D&A Deep 6차시(ResNet·GoogLeNet) · D&A Basic 3차시(Python 객체지향) · X:AI 7기 DEEP PREVIEW 2주차(CV)
+- **컨퍼런스·프로젝트 발표** (2025–2026) — 팀 프로젝트 발표 3편: 2025 D&X:W Personal Port Color · 2026 D&X:W 모여락 · 6th ADV 에겐 테토 모델
 
 ## 03 / EXPERIMENT NOTE — 결과를 기록하고, 조건을 함께 읽습니다.
 부제: 추천 베이스라인의 저장된 단일 실행 기록. 수치의 차이와 실험의 범위를 함께 살펴봅니다.
