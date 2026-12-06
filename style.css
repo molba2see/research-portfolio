@@ -336,3 +336,7 @@ html.dark .detail-note{background:#241d18;border-left-color:#e24b5d;color:#c3b39
 html.dark dialog .detail-links a{border-color:#4a3a30;color:#ef7a86}
 html.dark .todo{background:#3a2a18;border-color:#8a6a2a;color:#e4bd72}
 html.dark .status:before{background:#e24b5d}
+
+/* Lab (per-grad-school) ribbon */
+.lab-ribbon{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.3px;color:var(--green);background:var(--peach);border:1px solid var(--line);border-radius:20px;padding:5px 13px;margin-bottom:16px}
+html.dark .lab-ribbon{background:#2a1f1b;border-color:#3a2e27}
