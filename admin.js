@@ -34,6 +34,11 @@ const parsePairs = s => s.split('\n').map(l => l.trim()).filter(Boolean).map(l =
   const i = l.indexOf('|'); return i < 0 ? [l.trim(), ''] : [l.slice(0, i).trim(), l.slice(i + 1).trim()];
 });
 const pairsToText = arr => Array.isArray(arr) ? arr.map(([a, b]) => `${a} | ${b}`).join('\n') : '';
+const docsToText = arr => Array.isArray(arr) ? arr.map(d => `${d.label || ''} | ${d.pdf || d.url || ''}`).join('\n') : '';
+const parseDocs = text => text.split('\n').map(l => l.trim()).filter(Boolean).map(l => {
+  const i = l.indexOf('|'); const label = i < 0 ? '' : l.slice(0, i).trim(); const path = (i < 0 ? l : l.slice(i + 1)).trim();
+  const o = /\.pdf($|[#?])/i.test(path) ? { pdf: path } : { url: path }; o.label = label; return o;
+});
 
 /* ---------- load ---------- */
 $('load').onclick = load;
@@ -70,7 +75,6 @@ function selectEntry(i) {
   $('f-category').value = p.category || '';
   $('f-type').value = p.type || '';
   $('f-title').value = p.title || '';
-  $('f-benefit').value = p.benefitName || '';
   $('f-subtitle').value = p.subtitle || '';
   $('f-date').value = p.date || '';
   $('f-status').value = p.status || '';
@@ -92,6 +96,16 @@ function selectEntry(i) {
   $('f-label').value = p.label || '';
   $('f-summary').value = p.summary || '';
   $('f-sections').value = pairsToText(p.sections);
+  $('f-major').value = (p.major || []).join(', ');
+  $('f-detail').value = (p.detail || []).join(', ');
+  $('f-cardimage').value = p.cardImage || '';
+  $('f-image').value = p.image || '';
+  $('f-contrib').value = pairsToText(p.contributions);
+  $('f-pdf').value = p.pdf || '';
+  $('f-pdflabel').value = p.pdfLabel || '';
+  $('f-deckurl').value = p.deckUrl || '';
+  $('f-docs').value = docsToText(p.docs);
+  $('f-misc').checked = !!p.misc;
 }
 
 /* ---------- form -> object (preserve unknown fields) ---------- */
@@ -107,15 +121,17 @@ function applyForm() {
   p.date = $('f-date').value.trim();
   p.status = $('f-status').value.trim();
   p.role = $('f-role').value.trim();
+  if ('myRole' in p) p.myRole = p.role; // keep dialog '내 역할' in sync with role
   p.note = $('f-note').value.trim();
   p.outcome_kind = $('f-okind').value.trim();
   p.outcome = $('f-outcome').value.trim();
   p.tags = splitComma($('f-tags').value);
+  if ('skills' in p) p.skills = p.tags.slice(); // keep '기술 스킬' display in sync with tags
   p.links = parsePairs($('f-links').value);
   p.competition = $('f-competition').checked;
   const repo = $('f-repo').value.trim(); p.repo = repo || null;
   // optional: empty => remove so UI shows '보완 필요' / 'X'
-  optional(p, 'benefitName', $('f-benefit').value.trim());
+  delete p.benefitName; // merged into subtitle (한 줄 소개)
   optional(p, 'result', $('f-result').value.trim());
   optional(p, 'teamSize', $('f-team').value.trim());
   optional(p, 'problem', $('f-problem').value.trim());
@@ -126,6 +142,16 @@ function applyForm() {
   arrOptional(p, 'features', $('f-features').value);
   arrOptional(p, 'troubleshooting', $('f-trouble').value);
   arrOptional(p, 'sections', $('f-sections').value);
+  const major = splitComma($('f-major').value); if (major.length) p.major = major; else delete p.major;
+  const detail = splitComma($('f-detail').value); if (detail.length) p.detail = detail; else delete p.detail;
+  optional(p, 'cardImage', $('f-cardimage').value.trim());
+  optional(p, 'image', $('f-image').value.trim());
+  optional(p, 'pdf', $('f-pdf').value.trim());
+  optional(p, 'pdfLabel', $('f-pdflabel').value.trim());
+  optional(p, 'deckUrl', $('f-deckurl').value.trim());
+  arrOptional(p, 'contributions', $('f-contrib').value);
+  const docs = parseDocs($('f-docs').value); if (docs.length) p.docs = docs; else delete p.docs;
+  if ($('f-misc').checked) p.misc = true; else delete p.misc;
   state.projects[state.idx] = p;
 }
 function optional(p, k, v) { if (v) p[k] = v; else delete p[k]; }
@@ -172,6 +198,16 @@ $('commit').onclick = async () => {
     state.sha = j.content.sha;
     setStatus('저장 완료 — 약 1분 뒤 사이트에 반영됩니다.', 'ok');
   } catch (e) { setStatus('저장 실패: ' + e.message + ' (토큰 권한/만료를 확인하세요)', 'err'); }
+};
+
+/* ---------- preview (no commit) ---------- */
+$('preview').onclick = () => {
+  if (state.idx >= 0) applyForm();
+  if (!state.projects.length) { setStatus('먼저 GitHub에서 불러오세요.', 'err'); return; }
+  try { localStorage.setItem('pf_preview', JSON.stringify(state.projects)); }
+  catch (e) { setStatus('미리보기 저장 실패: ' + e.message, 'err'); return; }
+  window.open('index.html?preview=1&t=' + Date.now(), '_blank');
+  setStatus('미리보기를 새 탭에서 열었습니다 (커밋되지 않음).', 'ok');
 };
 
 refreshTokenState();

@@ -82,9 +82,12 @@ a{color:#2455d6}
    <div><label for="f-type">분야 필터 (type)</label><input id="f-type" type="text" list="types" placeholder="recommendation / language / analysis / software">
     <datalist id="types"><option>recommendation</option><option>language</option><option>analysis</option><option>software</option></datalist></div>
   </div>
+  <div class="grid2">
+   <div><label for="f-major">분야 (major, 쉼표 — 상단 필터)</label><input id="f-major" type="text" placeholder="AI, 개발, 빅데이터"></div>
+   <div><label for="f-detail">분야 상세 (detail, 쉼표 — 카드 태그·필터)</label><input id="f-detail" type="text" placeholder="추천시스템, 머신러닝, 백엔드"></div>
+  </div>
   <label for="f-title">프로젝트명 (title)</label><input id="f-title" type="text">
-  <label for="f-benefit">기능적 이점 한 줄 (benefitName)</label><input id="f-benefit" type="text" placeholder="예: Link:D Match — 상품에 맞는 인플루언서를 자동으로 잇는 매칭">
-  <label for="f-subtitle">부제 (subtitle)</label><input id="f-subtitle" type="text">
+  <label for="f-subtitle">한 줄 소개 (subtitle · 카드 설명 + 상세창)</label><input id="f-subtitle" type="text">
   <div class="grid2">
    <div><label for="f-date">기간 (date)</label><input id="f-date" type="text" placeholder="예: 2026 봄"></div>
    <div><label for="f-status">상태 (status)</label><input id="f-status" type="text" placeholder="예: 5인 팀 · 캡스톤"></div>
@@ -96,8 +99,13 @@ a{color:#2455d6}
   <label for="f-role">내 역할 (role)</label><input id="f-role" type="text">
   <label for="f-tags">기술 스킬 (쉼표로 구분)</label><input id="f-tags" type="text" placeholder="Django, FastAPI, AWS">
   <label for="f-repo">GitHub 링크 (repo, 비우면 '프로젝트 기록')</label><input id="f-repo" type="text" placeholder="https://github.com/...">
+  <div class="grid2">
+   <div><label for="f-cardimage">카드 이미지 (cardImage)</label><input id="f-cardimage" type="text" placeholder="assets/projects/xxx-cover.jpg"></div>
+   <div><label for="f-image">상세/폴백 이미지 (image)</label><input id="f-image" type="text" placeholder="assets/projects/xxx.jpg"></div>
+  </div>
   <label for="f-problem">문제 제시 (비우면 '보완 필요')</label><textarea id="f-problem"></textarea>
   <label for="f-impact">사회 기여·경제적 이득 (비우면 '보완 필요')</label><textarea id="f-impact"></textarea>
+  <label for="f-contrib">개인 기여 — 한 줄에 하나, <code>제목 | 설명</code> (프로젝트 상세 상단)</label><textarea id="f-contrib"></textarea>
   <label for="f-features">핵심 기능 — 한 줄에 하나, <code>제목 | 설명</code></label><textarea id="f-features" placeholder="의미 기반 매칭 | 상품 설명을 임베딩해 유사도를 계산합니다."></textarea>
   <label for="f-trouble">트러블슈팅 — 한 줄에 하나, <code>제목 | 설명</code> (비우면 '보완 필요')</label><textarea id="f-trouble"></textarea>
   <label for="f-links">링크 — 한 줄에 하나, <code>라벨 | URL</code></label><textarea id="f-links" placeholder="프로젝트 코드 | https://github.com/..."></textarea>
@@ -114,10 +122,18 @@ a{color:#2455d6}
    <label for="f-label">라벨 (art-label, 영문 대문자)</label><input id="f-label" type="text" placeholder="RECOMMENDATION / DEPLOYMENT">
    <label for="f-summary">요약 (summary · 연구 탭 상세에서 사용)</label><textarea id="f-summary"></textarea>
    <label for="f-sections">연구용 섹션 — 한 줄에 하나, <code>제목 | 내용</code> (연구 탭 상세)</label><textarea id="f-sections"></textarea>
+   <div class="grid2">
+    <div><label for="f-pdf">임베드 문서 (pdf)</label><input id="f-pdf" type="text" placeholder="assets/docs/xxx.pdf"></div>
+    <div><label for="f-pdflabel">문서 라벨 (pdfLabel)</label><input id="f-pdflabel" type="text" placeholder="발표 자료"></div>
+   </div>
+   <label for="f-deckurl">웹 덱 URL (deckUrl · pdf 대신 HTML 덱)</label><input id="f-deckurl" type="text" placeholder="assets/decks/xxx.html 또는 https://...">
+   <label for="f-docs">여러 문서 — 한 줄에 하나, <code>라벨 | 경로</code> (.pdf 또는 URL, pdf보다 우선)</label><textarea id="f-docs" placeholder="논문 원고 | assets/papers/x.pdf"></textarea>
+   <div class="chk"><input id="f-misc" type="checkbox"><label for="f-misc" style="margin:0">기타 프로젝트 (misc · 접힌 '더보기' 섹션에 표시)</label></div>
   </details>
  </div>
 
  <div class="sticky">
+  <button id="preview">미리보기 (커밋 안 함)</button>
   <button id="commit" class="primary">GitHub에 저장 · 배포</button>
   <span id="status"></span>
  </div>

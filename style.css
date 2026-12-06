@@ -438,3 +438,9 @@ html.dark .misc-more button:hover{border-color:#4a3a30;box-shadow:0 6px 18px rgb
 html.dark .to-top{background:#e24b5d;color:#181311;box-shadow:0 6px 20px #0006}
 html.dark .to-top:hover{background:#ef7a86}
 @media(max-width:760px){.to-top{right:16px;bottom:16px;width:42px;height:42px;font-size:18px}}
+.skill-row .spec-chip{background:#eae8e3;border:0;border-radius:4px;color:#6a6055;padding:4px 10px}
+.skill-row .spec-chip::before{content:"#";opacity:.45;margin-right:1px}
+html.dark .skill-row .spec-chip{background:#2b2621;color:#bdb0a0}
+.preview-banner{position:fixed;top:0;left:0;right:0;z-index:200;background:#e34234;color:#fff;font-size:12px;text-align:center;padding:7px 14px;letter-spacing:.3px;box-shadow:0 2px 8px #0003}
+.preview-banner a{color:#fff;text-decoration:underline;margin-left:10px;font-weight:600}
+html.preview-mode body{padding-top:34px}
