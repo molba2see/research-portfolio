@@ -17,7 +17,6 @@
 - 이메일: molba2see@gmail.com · GitHub: https://github.com/molba2see
 
 ## 헤더 / 내비게이션
-- 상단 라인(별도): Tistory ↗ (https://galaxyou.tistory.com/) · GitHub ↗ (https://github.com/molba2see)
 - 워드마크: EUNJIN LEE — RESEARCH PORTFOLIO
 - 메뉴: Projects · Research · Activities · Contact · 테마 전환 버튼(다크/라이트)
 
@@ -35,7 +34,10 @@
 - RECOGNITION: 2026 캡스톤 디자인 **금상** — 국민대학교 소프트웨어융합대학 · Pickple 팀
 - PAPERS: 연구 논문 **2편** — MDAE 심사 중 · FedUF 작성 중 (클릭 시 Research 탭으로 이동)
 - EXPERIENCE: 모델 학습에서 **서비스 배포까지** — LLM 파인튜닝 · 추천 로직 · AWS 운영
-- (기존 BLOG·CODE 링크는 상단 별도 라인으로 이동 → 위 "헤더 / 내비게이션" 참고)
+
+## 연결 링크 (하이라이트 바 바로 아래 · 아이콘 + 설명 카드 2개)
+- **Tistory 블로그** — 은진이의 갓생살기 · 논문 리뷰와 공부 기록을 꾸준히 올립니다 (https://galaxyou.tistory.com/)
+- **GitHub / molba2see** — 프로젝트 구현과 실험 코드를 공개합니다 (https://github.com/molba2see)
 
 ## 01 / RESEARCH INTERESTS — 지금 탐구하는 질문들
 부제: 서비스에서 만난 문제를 검증 가능한 연구 질문으로 연결합니다.

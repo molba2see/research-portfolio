@@ -341,12 +341,23 @@ html.dark .status:before{background:#e24b5d}
 .lab-ribbon{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.3px;color:var(--green);background:var(--peach);border:1px solid var(--line);border-radius:20px;padding:5px 13px;margin-bottom:16px}
 html.dark .lab-ribbon{background:#2a1f1b;border-color:#3a2e27}
 
-/* Top utility line: Tistory / GitHub */
-.topbar{border-bottom:1px solid var(--line)}
-.topbar .wrap{display:flex;justify-content:flex-end;gap:22px;padding:9px 0;font-size:11px;letter-spacing:.3px}
-.topbar a{color:var(--muted);display:inline-flex;align-items:center;gap:4px;transition:color .2s}
-.topbar a:hover{color:var(--green)}
-html.dark .topbar{border-color:#352b25}
+/* Connect links: Tistory / GitHub cards below the hero */
+.connect-links{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:34px auto 0}
+.connect-card{display:flex;align-items:center;gap:16px;border:1px solid var(--line);border-radius:14px;padding:18px 20px;background:var(--white);transition:transform .2s,box-shadow .2s,border-color .2s}
+.connect-card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(124,0,26,.08);border-color:#d8c8a6}
+.connect-icon{flex-shrink:0;width:48px;height:48px;border-radius:13px;display:flex;align-items:center;justify-content:center;background:#f1e9d7;color:#7c001a}
+.connect-icon svg{width:25px;height:25px}
+.connect-text{display:flex;flex-direction:column;gap:3px;min-width:0}
+.connect-text b{font-size:14px;font-weight:600;color:var(--ink)}
+.connect-arrow{color:#7c001a;margin-left:2px}
+.connect-text small{font-size:11px;color:var(--muted);line-height:1.65;word-break:keep-all}
+@media(max-width:760px){.connect-links{grid-template-columns:1fr;gap:12px;margin-top:26px}}
+html.dark .connect-card{background:#221b17;border-color:#352b25}
+html.dark .connect-card:hover{border-color:#4a3a30;box-shadow:0 10px 26px rgba(0,0,0,.4)}
+html.dark .connect-icon{background:#2a211c;color:#ef7a86}
+html.dark .connect-text b{color:#ece2d4}
+html.dark .connect-arrow{color:#ef7a86}
+html.dark .connect-text small{color:#a89a86}
 
 /* Research dialog: embedded paper PDF at the top */
 .paper-pdf{margin:0 0 22px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--white)}
