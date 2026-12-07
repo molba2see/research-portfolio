@@ -441,9 +441,6 @@ html.dark .to-top:hover{background:#ef7a86}
 .skill-row .spec-chip{background:#eae8e3;border:0;border-radius:4px;color:#6a6055;padding:4px 10px}
 .skill-row .spec-chip::before{content:"#";opacity:.45;margin-right:1px}
 html.dark .skill-row .spec-chip{background:#2b2621;color:#bdb0a0}
-.preview-banner{position:fixed;top:0;left:0;right:0;z-index:200;background:#e34234;color:#fff;font-size:12px;text-align:center;padding:7px 14px;letter-spacing:.3px;box-shadow:0 2px 8px #0003}
-.preview-banner a{color:#fff;text-decoration:underline;margin-left:10px;font-weight:600}
-html.preview-mode body{padding-top:34px}
 .project-art .art-date,.project-art .art-cat{position:absolute;top:12px;font-size:9px;letter-spacing:.3px;z-index:1;max-width:60%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .project-art .art-date{left:14px}
 .project-art .art-cat{right:14px}
