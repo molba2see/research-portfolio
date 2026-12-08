@@ -39,6 +39,8 @@ h2 .c{color:var(--cyan)}
 .shot{width:100%;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 34px 80px #000a;background:#000}
 .shot img{display:block;width:100%}
 .cap{color:var(--mut);font-size:13px;margin-top:14px;line-height:1.6;word-break:keep-all}
+.cycle{display:flex;align-items:center;justify-content:center}
+.cycle svg{width:100%;max-width:410px;height:auto}
 /* three screenshots */
 .shots3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:22px;margin-top:40px}
 .shots3 figure{margin:0}
@@ -89,12 +91,27 @@ h2 .c{color:var(--cyan)}
  <div class="foot"><span>국민대학교 · 5인 팀 · 초보운전 동승 코치</span><span class="pg">01 / 08</span></div>
 </section>
 
-<section class="slide">
- <span class="tag"><span class="dot"></span> Problem</span>
- <h2 style="margin-top:18px">초보운전자가 기대는 건<br>조수석의 <span class="c">동승자</span>다.</h2>
- <p class="q">"이따 우회전이야, 깜빡이 미리 켜자" · "방금 차선 변경 좋았어"</p>
- <p class="lead">조언이 두려움을 덜고 격려가 자신감이 된다. 문제는 <b>혼자가 되는 순간 그 모든 게 사라진다</b>는 것. 초행길·고속도로를 피하고, 뭘 잘했는지 모르니 경험이 자신감으로 쌓이지 않는다 — 피하고, 기회가 줄고, 더 못 늘는 악순환.</p>
- <p class="lead">기존 운전점수 앱은 스마트폰 GPS가 전부라 <b>과속·급가속 정도만</b> 본다. 방향지시등을 언제 켰는지, 전조등·와이퍼를 챙겼는지는 모른다.</p>
+<section class="slide split">
+ <div class="col">
+  <span class="tag"><span class="dot"></span> Problem</span>
+  <h2 style="margin-top:18px">초보운전자가 기대는 건<br>조수석의 <span class="c">동승자</span>다.</h2>
+  <p class="q">"이따 우회전이야, 깜빡이 미리 켜자" · "방금 차선 변경 좋았어"</p>
+  <p class="lead">조언이 두려움을 덜고 격려가 자신감이 된다. 혼자가 되는 순간 그게 사라지면, 뭘 잘했는지 모르니 경험이 자신감으로 쌓이지 않는다. 기존 운전점수 앱은 GPS로 <b>과속·급가속</b>만 볼 뿐, 방향지시등·전조등은 모른다.</p>
+ </div>
+ <div class="cycle">
+  <svg viewBox="0 0 430 442" fill="none" aria-hidden="true">
+   <defs><marker id="hcy" markerWidth="10" markerHeight="10" refX="6.5" refY="5" orient="auto"><path d="M0 1 L9 5 L0 9Z" fill="#39d0d8"/></marker></defs>
+   <path d="M128 394 C44 366 44 74 128 46" stroke="#39d0d8" stroke-width="2.5" marker-end="url(#hcy)" opacity=".92"/>
+   <text x="24" y="222" fill="#39d0d8" font-family="'Noto Sans KR',sans-serif" font-weight="800" font-size="16" transform="rotate(-90 24 222)" text-anchor="middle">악순환</text>
+   <path d="M262 76 L262 186" stroke="#5b8cff" stroke-width="2.5" marker-end="url(#hcy)"/>
+   <path d="M262 250 L262 360" stroke="#5b8cff" stroke-width="2.5" marker-end="url(#hcy)"/>
+   <g font-family="'Noto Sans KR',sans-serif" font-weight="700" font-size="15.5" fill="#e8eefc" text-anchor="middle">
+    <rect x="128" y="18" width="268" height="56" rx="15" fill="#13244a" stroke="#2d4066" stroke-width="1.5"/><text x="262" y="52">초행길·고속도로를 피한다</text>
+    <rect x="128" y="192" width="268" height="56" rx="15" fill="#13244a" stroke="#2d4066" stroke-width="1.5"/><text x="262" y="226">경험이 자신감으로 안 쌓인다</text>
+    <rect x="128" y="366" width="268" height="56" rx="15" fill="#13244a" stroke="#2d4066" stroke-width="1.5"/><text x="262" y="400">같은 실수를 반복한다</text>
+   </g>
+  </svg>
+ </div>
  <div class="foot"><span>Hy! mate</span><span class="pg">02 / 08</span></div>
 </section>
 
