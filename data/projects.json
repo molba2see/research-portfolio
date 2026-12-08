@@ -948,8 +948,6 @@
    "Jupyter"
   ],
   "repo": "https://github.com/molba2see/shuttleup",
-  "pdf": "assets/docs/shuttleup-proposal.pdf",
-  "pdfLabel": "기획안 (공개본)",
   "problem": "국민대학교를 오가는 학생·교직원은 고정 시간표만 있고 실시간 도착 정보가 없는 셔틀버스 대신 택시를 자주 이용합니다. 택시 쏠림은 통학 비용과 탄소 배출을 함께 키웁니다. 택시 수요가 몰리는 구간·시간대를 데이터로 찾아 셔틀 노선을 최적화하고, 실시간 위치와 수요응답형 예약을 더해 택시를 셔틀로 대체하는 서비스를 기획했습니다.",
   "impact": "통학 택시 이용을 셔틀버스로 전환해 1인당 탄소 배출과 교통 혼잡을 줄이는 기후 대응 방향입니다. 수요가 집중되는 구간에 셔틀을 추가 배치하고 날씨·학사 일정에 맞춰 운행을 조정해 대기 시간을 줄이는 것을 목표로 했습니다. (실제 배차·감축 효과는 기획·분석 단계로 미측정)",
   "features": [
@@ -1001,7 +999,17 @@
   "detail": [
    "데이터분석"
   ],
-  "cardImage": "assets/projects/shuttleup-cover.jpg"
+  "cardImage": "assets/projects/shuttleup-cover.jpg",
+  "docs": [
+   {
+    "pdf": "assets/docs/shuttleup-deck.pdf",
+    "label": "발표 자료"
+   },
+   {
+    "pdf": "assets/docs/shuttleup-proposal.pdf",
+    "label": "기획안 (공개본)"
+   }
+  ]
  },
  {
   "id": "music",
