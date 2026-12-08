@@ -76,7 +76,7 @@ window.pinOrder=function(arr,ids){var set=new Set(ids),pin=[],rest=[];arr.forEac
  function setL(hex,L,ds){var a=r2hsl.apply(null,h2r(hex));return hsl2h(a[0],Math.max(0,Math.min(100,a[1]+(ds||0))),Math.max(0,Math.min(100,L)));}
  function applyAccent(hex){
   var a=hex,ad=dL(hex,-16),ah=dL(hex,8),ax=dL(hex,-32),bright=setL(hex,70,8),fill=setL(hex,56,0);
-  var textL=['.monogram','.eyebrow','.research-number','.text-button','.highlight-bar b','.highlight-bar a p span','.project-bottom button','.project-bottom a','.inline-link','.document-list a','.activity-role','.timeline time','.qualification-code','.qualification-card time','.dialog-benefit','.feature-list b','.outcome-box>span','.spec-grid>div>span','.review-group-head h3','.rv-title a','.rv-title b','.file-icon','.hero-statement em','.tags span','.spec-chip','.cat-badge','.card-cat','.rv-chip','.lab-ribbon'];
+  var textL=['.monogram','.monogram span','.eyebrow','.research-number','.text-button','.highlight-bar b','.highlight-bar a p span','.project-bottom button','.project-bottom a','.inline-link','.document-list a','.activity-role','.timeline time','.qualification-code','.qualification-card time','.dialog-benefit','.feature-list b','.outcome-box>span','.spec-grid>div>span','.review-group-head h3','.rv-title a','.rv-title b','.file-icon','.hero-statement em','.tags span','.spec-chip','.cat-badge','.card-cat','.rv-chip','.lab-ribbon'];
   var c=[];
   c.push(textL.join(',')+'{color:'+a+'}');
   c.push('html.dark '+textL.join(',html.dark ')+'{color:'+bright+'}');
