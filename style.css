@@ -360,7 +360,7 @@ html.dark .connect-arrow{color:#ef7a86}
 html.dark .connect-text small{color:#a89a86}
 
 /* Research dialog: embedded paper PDF at the top */
-.paper-pdf{margin:0 0 22px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--white)}
+.paper-pdf{margin:24px 0 22px;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--white)}
 .paper-pdf-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 15px;background:#f1e9d7;border-bottom:1px solid var(--line)}
 .pdf-badge{font-size:9px;font-weight:700;letter-spacing:1.4px;color:#7c001a}
 .paper-pdf-head a{font-size:10px;color:#7c001a;border:1px solid #d8c8a6;border-radius:3px;padding:6px 11px;white-space:nowrap}

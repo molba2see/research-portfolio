@@ -93,7 +93,7 @@ window.pinOrder=function(arr,ids){var set=new Set(ids),pin=[],rest=[];arr.forEac
   c.push('.project-art .art-word{color:'+a+'!important}html.dark .project-art .art-word{color:'+bright+'!important}');
   // ----- background tinting (light mode only; dark mode keeps its own palette) -----
   var H=r2hsl.apply(null,h2r(hex))[0],T=function(L,S){return hsl2h(H,S,L);},nd='html:not(.dark) ',RGB=h2r(hex),sh=function(al){return 'rgba('+RGB[0]+','+RGB[1]+','+RGB[2]+','+al+')';};
-  c.push('html:not(.dark){--paper:'+T(97.5,62)+';--line:'+T(87,30)+';--green:'+a+';--muted:'+T(45,15)+';--ink:'+T(15,20)+'}');
+  c.push('html:not(.dark){--paper:'+T(97.5,62)+';--line:'+T(87,30)+';--green:'+a+';--muted:'+T(46,22)+';--ink:'+T(15,20)+'}');
   c.push('html.dark{--green:'+bright+'}');
   c.push(nd+'.connect-icon{background:'+T(94,52)+';color:'+a+'}');
   c.push(nd+'.connect-arrow{color:'+a+'}');
@@ -103,7 +103,8 @@ window.pinOrder=function(arr,ids){var set=new Set(ids),pin=[],rest=[];arr.forEac
   c.push(nd+'.project-card:hover{box-shadow:0 8px 24px '+sh('.14')+'}');
   c.push(nd+'.to-top{box-shadow:0 6px 20px '+sh('.3')+'}');
   c.push(nd+'.to-top.show:hover{box-shadow:0 10px 26px '+sh('.4')+'}');
-  c.push(nd+'.portrait-frame{box-shadow:0 9px 25px '+sh('.18')+'}');
+  c.push(nd+'.portrait-frame{box-shadow:0 9px 25px '+sh('.18')+';border-color:'+T(94,45)+'}');
+  c.push('html.dark .portrait-frame{border-color:'+T(18,22)+'}');
   c.push(nd+'.research-visual{box-shadow:8px 10px 0 '+T(90,55)+'}');
   c.push('html.dark .research-visual{box-shadow:8px 10px 0 '+ax+'}');
   c.push(nd+'.projects-section{background:'+T(93,64)+'}');
@@ -117,8 +118,8 @@ window.pinOrder=function(arr,ids){var set=new Set(ids),pin=[],rest=[];arr.forEac
   c.push(nd+'.research-grid article{border-top-color:'+T(68,58)+'}');
   c.push('html.dark .research-grid article{border-top-color:'+sh('.5')+'}');
   c.push('dialog::backdrop{background:'+T(13,45)+'cc}');
-  c.push(nd+'.spec-grid>div{background:'+T(95,55)+';border-color:'+T(85,42)+'}');
-  c.push(nd+'.spec-grid>div>p{color:'+T(28,24)+'}');
+  c.push(nd+'.spec-grid>div{background:'+T(97,34)+';border-color:'+T(90,26)+'}');
+  c.push(nd+'.spec-grid>div>p{color:'+T(24,14)+'}');
   c.push(nd+'.paper-pdf-head{background:'+T(95,55)+'}');
   c.push(nd+'.pdf-badge,'+nd+'.paper-pdf-head a{color:'+a+'}');
   c.push(nd+'.paper-pdf-head a{border-color:'+T(82,42)+'}');
