@@ -147,6 +147,7 @@ window.pinOrder=function(arr,ids){var set=new Set(ids),pin=[],rest=[];arr.forEac
   var intro=document.querySelector('.hero-intro');if(intro&&lab.intro)intro.textContent=lab.intro;
   if(lab.ribbon){var hc=document.querySelector('.hero-copy');if(hc&&!document.querySelector('.lab-ribbon')){var r=document.createElement('div');r.className='lab-ribbon';r.textContent=lab.ribbon;hc.insertBefore(r,hc.firstChild);}}
   if(lab.title)document.title=lab.title;
+  if(lab.cv){var cvb=document.querySelector('#cv-dl');if(cvb){cvb.href=lab.cv;cvb.setAttribute('download','이은진_CV.pdf');}}
   if(lab.ri&&lab.ri.length){var rg=document.querySelector('.research-grid');if(rg)rg.innerHTML=lab.ri.map(function(r,i){return '<article><span class="research-number">'+('0'+(i+1)).slice(-2)+'</span><h3>'+esc(r[0])+'</h3><p>'+esc(r[1])+'</p><div class="tags">'+((r[2]||[]).map(function(t){return '<span>'+esc(t)+'</span>';}).join(''))+'</div></article>';}).join('');}
  }).catch(function(){});
 })();

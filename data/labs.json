@@ -43,7 +43,8 @@
     ]
    ]
   ],
-  "title": "이은진 — 연구 포트폴리오 · 서울대 DSBA"
+  "title": "이은진 — 연구 포트폴리오 · 서울대 DSBA",
+  "cv": "assets/cv/snu.pdf"
  },
  {
   "slug": "kaist",
@@ -89,7 +90,8 @@
     ]
    ]
   ],
-  "title": "이은진 — 연구 포트폴리오 · KAIST CILab"
+  "title": "이은진 — 연구 포트폴리오 · KAIST CILab",
+  "cv": "assets/cv/kaist.pdf"
  },
  {
   "slug": "postech",
@@ -135,7 +137,8 @@
     ]
    ]
   ],
-  "title": "이은진 — 연구 포트폴리오 · POSTECH ML Lab"
+  "title": "이은진 — 연구 포트폴리오 · POSTECH ML Lab",
+  "cv": "assets/cv/postech.pdf"
  },
  {
   "slug": "korea",
@@ -181,7 +184,8 @@
     ]
    ]
   ],
-  "title": "이은진 — 연구 포트폴리오 · 고려대 SLP"
+  "title": "이은진 — 연구 포트폴리오 · 고려대 SLP",
+  "cv": "assets/cv/korea.pdf"
  },
  {
   "slug": "yonsei",
@@ -227,6 +231,7 @@
     ]
    ]
   ],
-  "title": "이은진 — 연구 포트폴리오 · 연세대 Lang&AGI"
+  "title": "이은진 — 연구 포트폴리오 · 연세대 Lang&AGI",
+  "cv": "assets/cv/yonsei.pdf"
  }
 ]
