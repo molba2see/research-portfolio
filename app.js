@@ -114,6 +114,12 @@ window.pinOrder=function(arr,ids){var set=new Set(ids),pin=[],rest=[];arr.forEac
   c.push('html.dark .hero-statement em{background:linear-gradient(transparent 72%,'+sh('.3')+' 72%)}');
   c.push(nd+'.research-grid article{border-top-color:'+T(68,58)+'}');
   c.push('html.dark .research-grid article{border-top-color:'+sh('.5')+'}');
+  c.push('dialog::backdrop{background:'+T(13,45)+'cc}');
+  c.push(nd+'.spec-grid>div{background:'+T(95,55)+';border-color:'+T(85,42)+'}');
+  c.push(nd+'.spec-grid>div>p{color:'+T(28,24)+'}');
+  c.push(nd+'.paper-pdf-head{background:'+T(95,55)+'}');
+  c.push(nd+'.pdf-badge,'+nd+'.paper-pdf-head a{color:'+a+'}');
+  c.push(nd+'.paper-pdf-head a{border-color:'+T(82,42)+'}');
   var st=document.getElementById('lab-accent');if(!st){st=document.createElement('style');st.id='lab-accent';document.head.appendChild(st);}
   st.textContent=c.join('\n');
  }
