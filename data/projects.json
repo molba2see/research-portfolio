@@ -188,7 +188,8 @@
    },
    {
     "pdf": "assets/papers/mdae.pdf",
-    "label": "논문 원고 (ESWA 투고본)"
+    "label": "논문 원고 (ESWA 투고본)",
+    "open": true
    }
   ],
   "type": "recommendation",
@@ -260,18 +261,6 @@
    [
     "기본 평가 설정",
     "https://github.com/molba2see/RecBole/blob/main/recbole_pjf/properties/overall.yaml"
-   ],
-   [
-    "통합 모델 실행 코드 · 비공개",
-    "https://github.com/molba2see/model_inference"
-   ],
-   [
-    "임베딩 추론 모듈 · 비공개",
-    "https://github.com/molba2see/inference"
-   ],
-   [
-    "연구·Figure 작업 자료 · 비공개",
-    "https://github.com/molba2see/lafd2"
    ]
   ],
   "kind": "research",
@@ -295,7 +284,8 @@
    },
    {
     "pdf": "assets/papers/feduf.pdf",
-    "label": "FedUF 논문 원고 (작성 중)"
+    "label": "FedUF 논문 원고 (작성 중)",
+    "open": true
    }
   ],
   "cardImage": "assets/projects/feduf-arch.jpg",
@@ -304,9 +294,9 @@
   "label": "WORKING PAPER / FEDERATED UNLEARNING",
   "title": "FedUF · 연합 순차추천 언러닝 논문",
   "subtitle": "탈퇴 사용자·삭제 구매의 흔적을 지우는 언러닝",
-  "date": "2026.10–11 · 작성 중",
-  "status": "원고 작성 중 · 실험·선행연구 검토",
-  "role": "연구 자료·실험 결과 검토 · 문헌 조사 · 평가 해석",
+  "date": "2026.10– · 2027.01 투고 예정",
+  "status": "작성 중 · 2027년 1월 투고 예정",
+  "role": "제안 절차 정리 · 선행연구 조사 · 평가 해석",
   "tags": [
    "Federated Learning",
    "SASRec",
@@ -314,34 +304,12 @@
    "Membership Inference"
   ],
   "repo": null,
-  "summary": "연합 순차추천 모델에서 탈퇴한 사용자나 삭제된 구매의 흔적을 줄이는 언러닝(FedUF, Federated Uprooting of Footprints) 연구입니다. 삭제 사용자의 기울기로 고른 아이템 임베딩과 시퀀스 인코더를 함께 편집하고 남은 사용자로 보수 학습합니다.",
-  "sections": [
-   [
-    "연구 질문",
-    "중앙 서버가 원본 데이터를 보지 못하는 연합 환경에서, 특정 사용자·구매 흔적을 전체 재학습 없이 제거하면서 남은 사용자 성능을 지킬 수 있는지를 다룹니다."
-   ],
-   [
-    "제안 개요 · 원고 기준",
-    "삭제 사용자의 기울기로 영향이 큰 아이템 임베딩 행을 고르고 시퀀스 인코더와 함께 편집한 뒤 남은 사용자로 보수적으로 재학습하는 흔적 기반 언러닝 절차입니다. 초기 원고 제목은 ‘Where Do Deleted Users Hide? …’이며 최종 제목은 미확정입니다."
-   ],
-   [
-    "개인 기여",
-    "제안서·사전등록·MAIN/MAIN2 실험과 추가 공격·대조 자료를 검토하고, 타깃 외 선행연구 조사, 연합학습 라운드·epoch, 공격 AUC 해석 등 평가 해석을 정리했습니다."
-   ],
-   [
-    "평가 축 · 수치 비공개",
-    "사용자 삭제 성공률, 망각까지의 정지 라운드, U-LiRA 같은 멤버십 추론 공격 AUC로 ‘잊었는지’를 측정하는 실험·분석이 있습니다. 구체 수치는 초안별로 달라 비공개 기록으로 두었고, 저장된 분석 보고서 기준이며 재실행하지 않았습니다."
-   ],
-   [
-    "남은 쟁점",
-    "약한 망각 기준의 빠른 회복과 재학습 모델과의 구별 불가능성은 다릅니다. 강한 공격·추가 학습 후 재부상, 로컬 다중 스텝, 구매 한 건 삭제에서의 한계가 남아 있습니다."
-   ]
-  ],
-  "note": "작성 중인 논문입니다. 코드 작성 분담·저자 등재·순서·투고 여부는 확정하지 않았고, 과거 초안의 저자 표기를 현재 저자 명단으로 간주하지 않았습니다. 저장된 분석·원고 자료 기준 요약입니다.",
+  "summary": "연합 순차추천 모델에서 탈퇴한 사용자나 삭제된 구매의 흔적을 전체 재학습 없이 지우는 언러닝(FedUF, Federated Uprooting of Footprints) 연구입니다. 삭제 사용자의 기울기로 고른 아이템 임베딩과 시퀀스 인코더를 함께 편집하고, 남은 사용자로 보수적으로 재학습합니다.",
+  "note": "작성 중인 논문입니다. 2027년 1월 투고를 목표로 하며, 저자 등재·순서와 구체 실험 수치는 투고본에서 확정됩니다. 저장된 분석·원고 자료를 바탕으로 제안 절차와 평가 축을 정리했습니다.",
   "links": [],
   "kind": "research",
-  "outcome_kind": "원고·실험 검토",
-  "outcome": "제안·사전등록·실험·선행연구로 이어지는 자료 검토와 평가 해석 · 저장된 분석 기준, 투고·게재 미확정",
+  "outcome_kind": "원고 작성 중 · 2027.01 투고 예정",
+  "outcome": "흔적 기반 선택적 언러닝 절차 제안 · 멤버십 추론(U-LiRA) AUC·삭제 성공률·망각 라운드로 평가 · 재학습 근접 경향 (투고·게재 미확정)",
   "major": [
    "AI"
   ],
@@ -349,7 +317,69 @@
    "추천시스템",
    "머신러닝"
   ],
-  "image": "assets/projects/feduf-arch.jpg"
+  "image": "assets/projects/feduf-arch.jpg",
+  "body": [
+   [
+    "h",
+    "기존 방식의 문제"
+   ],
+   [
+    "p",
+    "추천 모델에서 특정 사용자나 구매 기록의 영향을 지우는 가장 확실한 방법은 그 데이터를 뺀 전체 재학습입니다. 그러나 중앙 서버가 원본 데이터를 보지 못하는 연합(federated) 환경에서는 전체 재학습 비용이 매우 크고, 영향함수·분할 학습 기반의 근사 언러닝도 곡률 계산이나 과거 업데이트 저장 부담을 안고 있습니다."
+   ],
+   [
+    "f",
+    "\\theta^{*} = \\operatorname*{arg\\,min}_{\\theta} \\sum_{u \\in U} \\mathcal{L}(\\theta;\\, D_u) \\qquad \\theta^{-} = \\operatorname*{arg\\,min}_{\\theta} \\sum_{u \\in U \\setminus \\{u_f\\}} \\mathcal{L}(\\theta;\\, D_u)"
+   ],
+   [
+    "p",
+    "게다가 순차·세션 추천에서는 삭제 대상 기록을 지워도 남은 사용자들의 협업·순서 신호로 그 흔적을 다시 추론할 수 있습니다. 즉 '지웠다'는 것을 재학습한 모델과 구별 불가능한 수준으로 보장하기 어렵다는 점이 핵심 난제입니다."
+   ],
+   [
+    "h",
+    "FedUF의 제안"
+   ],
+   [
+    "p",
+    "FedUF(Federated Uprooting of Footprints)는 전체 재학습 대신 삭제 사용자가 남긴 '흔적(footprint)'을 선택적으로 도려내는 절차를 제안합니다. 먼저 삭제 사용자의 손실 기울기로 영향이 큰 아이템 임베딩 행을 고릅니다."
+   ],
+   [
+    "f",
+    "g_{u_f} = \\nabla_{\\theta}\\, \\mathcal{L}(\\theta;\\, D_{u_f}) \\qquad S = \\operatorname*{Top\\text{-}k}_{i}\\ \\left\\lVert \\frac{\\partial \\mathcal{L}_{u_f}}{\\partial E_i} \\right\\rVert_{2}"
+   ],
+   [
+    "p",
+    "선택한 아이템 임베딩과 시퀀스 인코더를 함께 편집해 삭제 사용자의 기여를 제거한 뒤, 남은 사용자로 보수적으로 재학습해 성능 저하를 억제합니다. 이때 편집 전 모델에서 과도하게 벗어나지 않도록 근접 항으로 제약합니다."
+   ],
+   [
+    "f",
+    "E_i \\leftarrow E_i - \\eta\\, \\hat{g}_i \\quad (i \\in S), \\qquad \\varphi \\leftarrow \\varphi - \\eta\\, \\nabla_{\\varphi}\\, \\mathcal{L}_{u_f}"
+   ],
+   [
+    "f",
+    "\\min_{\\theta}\\ \\sum_{u \\in U \\setminus \\{u_f\\}} \\mathcal{L}(\\theta;\\, D_u) \\;+\\; \\lambda\\, \\lVert \\theta - \\theta_{\\mathrm{edit}} \\rVert^{2}"
+   ],
+   [
+    "h",
+    "평가와 성과"
+   ],
+   [
+    "p",
+    "언러닝은 '얼마나 지웠는가'와 '남은 성능을 지켰는가'를 함께 봐야 합니다. 삭제 효과는 삭제 성공률과 망각까지 걸린 연합 라운드 수로, 흔적이 정말 사라졌는지는 U-LiRA 같은 멤버십 추론 공격의 AUC로 측정합니다. AUC가 0.5(무작위 추측)에 가까울수록 삭제 사용자가 학습에 포함됐는지 구별할 수 없다는 뜻입니다."
+   ],
+   [
+    "f",
+    "\\mathrm{AUC}_{\\mathrm{MIA}} \\to 0.5 \\qquad \\Delta = \\bigl|\\, \\mathrm{Perf}(\\theta_{\\mathrm{unlearn}}) - \\mathrm{Perf}(\\theta_{\\mathrm{retrain}}) \\,\\bigr|"
+   ],
+   [
+    "p",
+    "FedUF는 전체 재학습 없이도 멤버십 추론 공격 AUC를 재학습 모델에 근접하게 낮추면서 잔존 사용자의 추천 성능 저하를 작게 유지하는 경향을 보입니다. 약한 망각 기준에서의 빠른 회복, 강한 공격·추가 학습 이후의 흔적 재부상, 구매 한 건 단위 삭제의 한계는 남은 쟁점으로 원고에서 정리하고 있습니다."
+   ],
+   [
+    "p",
+    "FedUF는 작성 중인 논문으로 2027년 1월 투고를 목표로 합니다. 제안 절차와 평가 축을 중심으로 정리했으며, 구체 수치와 최종 저자 구성은 투고본에서 확정됩니다."
+   ]
+  ]
  },
  {
   "id": "persona",

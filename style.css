@@ -468,3 +468,11 @@ html.dark .hashtags span::before{color:#8c7450}
 .role-block .role-k{font-size:9px;font-weight:700;color:var(--green);letter-spacing:.6px;display:block;margin-bottom:6px}
 .role-block p{font-size:12px;line-height:1.7;color:var(--ink);word-break:keep-all}
 html.dark .team-tag{background:#2a2019;border-color:#3f3027}
+.outcome-row{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:14px 0}
+.outcome-row .outcome-box{margin:0;flex:1 1 auto}
+.outcome-row .team-tag{margin:0;flex:0 0 auto}
+.outcome-spacer{flex:1}
+.formula{font-family:var(--serif);font-size:15px;line-height:1.75;text-align:center;color:var(--ink);margin:16px 0;padding:13px 10px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);letter-spacing:.2px;overflow-x:auto}
+.rv-tag{display:inline-block;font-size:10px;padding:2px 9px;border:1px solid var(--line);border-radius:20px;color:var(--muted);margin-left:9px;vertical-align:middle;white-space:nowrap;font-weight:400}
+.rv-desc{font-size:12px;line-height:1.8;color:var(--muted);margin:6px 0 0;word-break:keep-all}
+.formula .katex-display{margin:0}
