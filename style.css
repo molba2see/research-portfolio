@@ -462,3 +462,9 @@ html.dark .hashtags span::before{color:#8c7450}
 .dialog-gh{color:var(--green);flex-shrink:0;margin-top:5px;display:inline-flex}
 .dialog-gh svg,.card-gh svg{display:block}
 .card-gh{display:inline-flex}
+.team-tag{display:inline-block;font-size:11px;background:#fff6e2;border:1px solid var(--line);border-radius:20px;padding:5px 14px;margin:4px 0 2px;color:var(--ink)}
+.team-tag b{font-weight:700;color:var(--green);font-size:9px;letter-spacing:.6px;margin-right:7px}
+.role-block{margin:13px 0 8px}
+.role-block .role-k{font-size:9px;font-weight:700;color:var(--green);letter-spacing:.6px;display:block;margin-bottom:6px}
+.role-block p{font-size:12px;line-height:1.7;color:var(--ink);word-break:keep-all}
+html.dark .team-tag{background:#2a2019;border-color:#3f3027}
