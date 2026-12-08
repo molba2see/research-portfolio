@@ -1,29 +1,237 @@
 [
  {
-  "slug": "example-cv-7f3a",
-  "accent": "#2a6df0",
-  "eyebrow": "AI ENGINEER · COMPUTER VISION",
-  "intro": "영상·이미지 인식과 멀티모달에 관심이 있는 예비 AI 연구자입니다. 접근성·에이전트 프로젝트에서 비전 파이프라인을 직접 구현해 왔습니다.",
-  "ribbon": "예시 — CV 연구실 지원용 버전",
+  "slug": "snu",
+  "accent": "#003380",
+  "eyebrow": "RECOMMENDATION · LLM RELIABILITY · XAI",
+  "intro": "추천의 표현학습과 언어모델의 신뢰성·평가를 연구하는 예비 연구자입니다. 양측 콜드스타트 추천(MDAE)과 RAG·파인튜닝을 실제 서비스와 논문으로 이어 왔습니다.",
+  "ribbon": "서울대 DSBA (강필성 교수) 지원용",
   "pinned": [
-   "sign",
+   "match",
+   "ppc",
+   "persona",
+   "music",
    "moa",
+   "chiikawa",
    "dodumrun",
-   "hymate"
+   "sign"
   ],
-  "title": "이은진 — CV 연구 포트폴리오"
+  "ri": [
+   [
+    "추천을 위한 표현학습",
+    "희소한 행동 로그에서 텍스트·그래프를 결합해, 새 사용자·아이템에도 유효한 추천을 만들 수 있을까요? 양측 콜드스타트(MDAE)와 그래프 모델(HGIB·LightGCN)을 다룹니다.",
+    [
+     "Two-Tower / MDAE",
+     "Graph",
+     "Cold-start"
+    ]
+   ],
+   [
+    "언어모델의 신뢰성·평가",
+    "검색과 파인튜닝은 각각 어떤 오류를 줄일까요? 근거 일치와 생성 정확도를 분리하고, LLM-as-judge·사람 평가로 생성 품질을 검증합니다.",
+    [
+     "RAG",
+     "LLM-as-judge",
+     "Evaluation"
+    ]
+   ],
+   [
+    "설명 가능한 의사결정",
+    "추천·분류 결과가 왜 그렇게 나왔는지, 근거와 함께 검증 가능한 형태로 제시하는 방법에 관심이 있습니다.",
+    [
+     "XAI",
+     "Evidence",
+     "Reliability"
+    ]
+   ]
+  ],
+  "title": "이은진 — 연구 포트폴리오 · 서울대 DSBA"
  },
  {
-  "slug": "example-nlp-9c21",
-  "accent": "#13855a",
-  "eyebrow": "AI ENGINEER · NLP & LANGUAGE MODELS",
-  "intro": "언어모델의 신뢰성과 추천을 연구하는 예비 AI 연구자입니다. LLM 파인튜닝·RAG·추천을 실제 서비스와 논문으로 이어 왔습니다.",
-  "ribbon": "예시 — NLP 연구실 지원용 버전",
+  "slug": "kaist",
+  "accent": "#1f4899",
+  "eyebrow": "MULTIMODAL MACHINE UNLEARNING",
+  "intro": "연합 환경의 머신 언러닝과 멀티모달 표현 편집을 연구하는 예비 연구자입니다. 삭제된 사용자의 흔적을 선택적으로 지우는 FedUF를 진행하고 있습니다.",
+  "ribbon": "KAIST CILab (김창익 교수) 지원용",
   "pinned": [
+   "match",
+   "moa",
+   "ppc",
+   "persona",
+   "music",
+   "chiikawa",
+   "sign",
+   "dodumrun"
+  ],
+  "ri": [
+   [
+    "표현 편집 기반 머신 언러닝",
+    "삭제된 사용자를 전체 재학습 없이 잊게 할 수 있을까요? FedUF에서 영향이 큰 아이템 임베딩과 시퀀스 인코더만 선택적으로 편집하고 보수적으로 재학습합니다.",
+    [
+     "Machine Unlearning",
+     "Federated",
+     "Selective Editing"
+    ]
+   ],
+   [
+    "멀티모달 모델의 언러닝",
+    "선택적·재학습 없는 망각을 비전-언어 표현으로 확장하는 방법에 관심이 있습니다.",
+    [
+     "Multimodal",
+     "Vision-Language",
+     "Forgetting"
+    ]
+   ],
+   [
+    "망각의 엄밀한 평가",
+    "멤버십 추론(U-LiRA)과 프라이버시 감사로 언러닝 모델이 정말 잊었는지 검증합니다.",
+    [
+     "U-LiRA",
+     "Membership Inference",
+     "Privacy"
+    ]
+   ]
+  ],
+  "title": "이은진 — 연구 포트폴리오 · KAIST CILab"
+ },
+ {
+  "slug": "postech",
+  "accent": "#a61955",
+  "eyebrow": "MACHINE UNLEARNING · GUARANTEES · THEORY",
+  "intro": "삭제 보장이 있는 머신 언러닝과 엄밀한 평가를 지향하는 예비 연구자입니다. 흔적 기반 선택 편집(FedUF)에서 제약 최적화·인증된 망각으로 나아가려 합니다.",
+  "ribbon": "POSTECH ML Lab (박상돈 교수) 지원용",
+  "pinned": [
+   "match",
+   "moa",
+   "ppc",
+   "persona",
+   "music",
+   "chiikawa",
+   "sign",
+   "dodumrun"
+  ],
+  "ri": [
+   [
+    "삭제 보장이 있는 머신 언러닝",
+    "FedUF의 흔적 기반 선택 편집을 넘어, 제약 최적화(Augmented-Lagrangian)와 인증된 망각으로 나아가고 싶습니다.",
+    [
+     "Certified Unlearning",
+     "Constrained Opt.",
+     "Federated"
+    ]
+   ],
+   [
+    "공격 기반의 엄밀한 평가",
+    "삭제 성공 기준과 멤버십 추론(U-LiRA) 검증으로 망각을 공격 관점에서 평가합니다.",
+    [
+     "U-LiRA",
+     "Deletion Success",
+     "Verification"
+    ]
+   ],
+   [
+    "생성 결과의 신뢰성",
+    "모델·RAG 출력이 근거에 맞고 정확하게 유지되는지 평가합니다.",
+    [
+     "Grounding",
+     "Evaluation",
+     "LLM-as-judge"
+    ]
+   ]
+  ],
+  "title": "이은진 — 연구 포트폴리오 · POSTECH ML Lab"
+ },
+ {
+  "slug": "korea",
+  "accent": "#862633",
+  "eyebrow": "SPEECH & AUDIO AI",
+  "intro": "오디오 분석과 근거 기반 판단을 연구하는 예비 연구자입니다. 합주 음원을 분리·정렬해 차이를 근거와 함께 짚고, 불확실하면 판단을 유보하는 파이프라인을 만들었습니다.",
+  "ribbon": "고려대 SLP (김찬우 교수) 지원용",
+  "pinned": [
+   "music",
    "persona",
    "ppc",
-   "chiikawa"
+   "match",
+   "moa",
+   "sign",
+   "chiikawa",
+   "dodumrun"
   ],
-  "title": "이은진 — NLP 연구 포트폴리오"
+  "ri": [
+   [
+    "근거 기반 오디오 차이 탐지",
+    "레퍼런스와의 차이를 탐지하되, 신호가 불확실하면 판단을 유보할 수 있을까요? 합주 음원 분리·정렬(Demucs·DTW)로 근거와 함께 차이를 제시합니다.",
+    [
+     "Demucs",
+     "DTW",
+     "Audio"
+    ]
+   ],
+   [
+    "오디오 추론 에이전트",
+    "분석 도구를 오케스트레이션해 추적 가능한 설명형 판단을 만드는 방법에 관심이 있습니다.",
+    [
+     "Tool-use",
+     "Agent",
+     "Explainability"
+    ]
+   ],
+   [
+    "오디오·멀티모달 평가",
+    "LLM-as-judge와 사람 평가로 오디오·멀티모달 모델을 검증합니다.",
+    [
+     "CLAP",
+     "Evaluation",
+     "Multimodal"
+    ]
+   ]
+  ],
+  "title": "이은진 — 연구 포트폴리오 · 고려대 SLP"
+ },
+ {
+  "slug": "yonsei",
+  "accent": "#1766ff",
+  "eyebrow": "LLM AGENTS · HUMAN-IN-THE-LOOP",
+  "intro": "사람과 협업하는 LLM 에이전트와 선호 튜닝 기반 대화를 연구하는 예비 연구자입니다. 승인·되돌리기를 갖춘 다단계 에이전트와 페르소나 일관성 대화를 구현해 왔습니다.",
+  "ribbon": "연세대 Language & AGI Lab (여진영 교수) 지원용",
+  "pinned": [
+   "match",
+   "moa",
+   "chiikawa",
+   "ppc",
+   "persona",
+   "music",
+   "sign",
+   "dodumrun"
+  ],
+  "ri": [
+   [
+    "도구 사용 LLM 에이전트",
+    "사용자 승인과 복구를 갖춘 신뢰할 수 있는 다단계 에이전트를 만들 수 있을까요? 자연어 입력을 분야별 에이전트로 라우팅하고 오케스트레이션합니다.",
+    [
+     "Agents",
+     "Tool-use",
+     "Human-in-the-loop"
+    ]
+   ],
+   [
+    "선호 튜닝 기반 페르소나 대화",
+    "SFT·DPO로 다중 턴 대화에서 캐릭터 일관성을 유지하는 방법을 연구합니다.",
+    [
+     "SFT & DPO",
+     "Persona",
+     "Dialogue"
+    ]
+   ],
+   [
+    "언어모델의 신뢰성·평가",
+    "LLM-as-judge와 사람 평가로 생성 품질을 검증합니다.",
+    [
+     "LLM-as-judge",
+     "Evaluation",
+     "Reliability"
+    ]
+   ]
+  ],
+  "title": "이은진 — 연구 포트폴리오 · 연세대 Lang&AGI"
  }
 ]
