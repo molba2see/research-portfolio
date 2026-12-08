@@ -104,6 +104,8 @@ window.pinOrder=function(arr,ids){var set=new Set(ids),pin=[],rest=[];arr.forEac
   c.push(nd+'.to-top{box-shadow:0 6px 20px '+sh('.3')+'}');
   c.push(nd+'.to-top.show:hover{box-shadow:0 10px 26px '+sh('.4')+'}');
   c.push(nd+'.portrait-frame{box-shadow:0 9px 25px '+sh('.18')+'}');
+  c.push(nd+'.research-visual{box-shadow:8px 10px 0 '+T(90,55)+'}');
+  c.push('html.dark .research-visual{box-shadow:8px 10px 0 '+ax+'}');
   c.push(nd+'.projects-section{background:'+T(93,64)+'}');
   c.push(nd+'.project-art,'+nd+'.project-art.match,'+nd+'.project-art.language,'+nd+'.project-art.sign,'+nd+'.project-art.research,'+nd+'.project-art.financial,'+nd+'.project-art.customs,'+nd+'.project-art.software{background:'+T(87,62)+'}');
   c.push(nd+'.activity-card,'+nd+'.file-icon,'+nd+'.menu-toggle{background:'+T(97,52)+'}');
