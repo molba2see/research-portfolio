@@ -45,6 +45,19 @@ h2{font-family:'Noto Sans KR';font-weight:800;font-size:clamp(30px,4.6vw,56px);l
 .ag b{font-family:'Noto Sans KR';font-weight:700;font-size:16px}
 .ag span{display:block;color:var(--mut);font-size:12.5px;margin-top:5px}
 @media(max-width:760px){.slide{padding:8vh 7vw}.orch{display:none}.grid2{grid-template-columns:1fr}.cover h1{font-size:15vw}}
+@media print{
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ html,body{height:auto;overflow:visible;scroll-snap-type:none}
+ @page{size:1280px 720px;margin:0}
+ .slide{height:720px!important;width:1280px;padding:56px 80px;page-break-after:always;overflow:hidden;justify-content:center}
+ .slide:last-child{page-break-after:auto}
+ .foot{left:80px;right:80px;bottom:30px}
+ .flow{flex-wrap:nowrap!important}
+ .grid2{grid-template-columns:1fr 1fr!important}
+ .cover{justify-content:center;padding-bottom:104px}
+ .cover h1{font-size:82px}
+ .orch{width:460px;right:70px}
+}
 </style>
 </head>
 <body>

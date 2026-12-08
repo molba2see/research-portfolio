@@ -1090,8 +1090,6 @@
  },
  {
   "id": "moa",
-  "deckUrl": "https://molba2see.github.io/KCC_agent/",
-  "pdfLabel": "KCC 발표 자료 (웹)",
   "cardImage": "assets/projects/moa-cover.jpg",
   "type": "software",
   "art": "moa",
@@ -1166,12 +1164,16 @@
    "CV",
    "백엔드"
   ],
-  "result": "KCC 동아리 캡스톤 프로젝트 동상"
+  "result": "KCC 동아리 캡스톤 프로젝트 동상",
+  "docs": [
+   {
+    "pdf": "assets/docs/moa-deck.pdf",
+    "label": "발표 자료"
+   }
+  ]
  },
  {
   "id": "hymate",
-  "deckUrl": "assets/decks/hymate.html",
-  "pdfLabel": "발표 자료",
   "cardImage": "assets/projects/hymate-cover.jpg",
   "type": "software",
   "art": "vehicle",
@@ -1245,13 +1247,17 @@
   "detail": [
    "프론트엔드",
    "CS"
+  ],
+  "docs": [
+   {
+    "pdf": "assets/docs/hymate-deck.pdf",
+    "label": "발표 자료"
+   }
   ]
  },
  {
   "id": "chiikawa",
   "kind": "project",
-  "deckUrl": "assets/decks/todo.html",
-  "pdfLabel": "발표 자료",
   "cardImage": "assets/projects/todo-cover.jpg",
   "image": "assets/projects/chiikawa-cover.jpg",
   "category": "개인 프로젝트",
@@ -1317,6 +1323,12 @@
    "백엔드",
    "인프라",
    "LLM"
+  ],
+  "docs": [
+   {
+    "pdf": "assets/docs/todo-deck.pdf",
+    "label": "발표 자료"
+   }
   ]
  }
 ]
