@@ -22,7 +22,7 @@ const grid=document.querySelector('#project-grid');
 const artBlock=p=>`<div class="project-art ${p.art||''}${(p.cardImage||p.image)?' has-photo':''}">${(p.cardImage||p.image)?`<img src="${esc(p.cardImage||p.image)}" alt="${esc(p.title)} 미리보기" loading="lazy">`:(arts[p.art]||'')}${p.date?`<span class="art-date">${esc(p.date)}</span>`:''}${p.category?`<span class="art-cat">${esc(p.category)}</span>`:''}</div>`;
 const hashtags=arr=>(Array.isArray(arr)&&arr.length)?`<div class="hashtags">${arr.map(t=>`<span>${esc(t)}</span>`).join('')}</div>`:'';
 const achievement=p=>{const v=p.result||p.outcome;return v?`<div class="outcome-box"><span>성과</span><p>${esc(v)}</p></div>`:'';};
-const githubRow=p=>p.repo?`<div class="detail-github"><a href="${p.repo}" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div>`:'';
+const githubRow=p=>p.repo?`<div class="detail-github"><a href="${p.repo}" target="_blank" rel="noopener noreferrer" aria-label="GitHub 저장소" title="GitHub"><svg viewBox="0 0 16 16" width="24" height="24" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.58.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 2-.27c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.57.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg></a></div>`:'';
 const renderCards = list => list.map(p=>`<article class="project-card" data-project="${p.id}"${p.misc?' data-misc="true"':''} tabindex="0" aria-label="${esc(p.title)} 상세 보기" data-type="${p.type}" data-competition="${!!p.competition}" data-major="${(p.major||[]).join('|')}" data-detail="${(p.detail||[]).join('|')}">${artBlock(p)}<div class="project-content"><h3>${esc(p.title)}</h3><p class="description">${esc(p.subtitle||'')}</p>${achievement(p)}${hashtags(p.detail)}<div class="project-bottom">${p.repo?`<a href="${p.repo}" target="_blank" rel="noopener noreferrer">GitHub ↗</a>`:'<span style="font-size:10px;color:var(--muted)">프로젝트 기록</span>'}</div></div></article>`).join('');
 function renderAll(){const allProj=projects.filter(p=>p.kind==='project'),res=projects.filter(p=>p.kind==='research');const proj=[...allProj.filter(p=>!p.misc),...allProj.filter(p=>p.misc)];grid.innerHTML=renderCards(proj);
 document.querySelector('#research-experience-grid').innerHTML=renderCards(res);const set=(sel,txt)=>{const el=document.querySelector(sel);if(el)el.textContent=txt};set('#tab-projects span',proj.length);set('#tab-research span',res.length);applyFilters();}
@@ -45,7 +45,7 @@ const pdfBlock=p=>{let items=[];if(p.docs&&p.docs.length)items=p.docs;else if(p.
 function dialogV2(p){
  const spec=[];if(p.teamSize)spec.push(['팀 구성',esc(p.teamSize)]);if(p.myRole||p.role)spec.push(['내 역할',esc(p.myRole||p.role)]);
  const skills=p.skills||p.tags||[];
- return `${artBlock(p)}<h2 id="dialog-title">${esc(p.title)}</h2><p class="dialog-benefit">${esc(p.subtitle||'')}</p>${achievement(p)}${hashtags(p.detail)}${githubRow(p)}${spec.length?`<div class="spec-grid">${spec.map(([k,v])=>`<div><span>${k}</span><p>${v}</p></div>`).join('')}</div>`:''}${pdfBlock(p)}<h3>문제 제시</h3><p class="detail-p">${fieldVal(p.problem)}</p><h3>핵심 기능</h3>${bulletList(p.features)}<h3>사회 기여 · 경제적 이득</h3><p class="detail-p">${fieldVal(p.impact)}</p>${skills.length?`<h3>기술 스택</h3>${hashtags(skills)}`:''}<h3>집중한 문제 · 트러블슈팅</h3>${bulletList(p.troubleshooting)}${linkList(p)}`;
+ return `${artBlock(p)}<h2 id="dialog-title">${esc(p.title)}</h2><p class="dialog-benefit">${esc(p.subtitle||'')}</p>${achievement(p)}${hashtags(p.detail)}${githubRow(p)}${spec.length?`<div class="spec-grid">${spec.map(([k,v])=>`<div><span>${k}</span><p>${v}</p></div>`).join('')}</div>`:''}${pdfBlock(p)}<h3>문제 제시</h3><p class="detail-p">${fieldVal(p.problem)}</p><h3>핵심 기능</h3>${bulletList(p.features)}<h3>사회 기여 · 경제적 이득</h3><p class="detail-p">${fieldVal(p.impact)}</p>${skills.length?`<h3>기술 스택</h3>${hashtags(skills)}`:''}${p.troubleshooting&&p.troubleshooting.length?'<h3>집중한 문제 · 트러블슈팅</h3>'+bulletList(p.troubleshooting):''}${linkList(p)}`;
 }
 function dialogLegacy(p){
  return `<p class="dialog-meta">${esc(p.date)} / ${esc(p.status)}</p><h2 id="dialog-title">${esc(p.title)}</h2><p class="dialog-summary">${esc(p.summary)}</p>${classRow(p)}${pdfBlock(p)}<div class="outcome-box"><span>성과 · ${esc(p.outcome_kind)}</span><p>${esc(p.outcome)}</p></div><div class="tags">${p.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div>${p.metrics?`<div class="project-metrics">${p.metrics.map(([value,label])=>`<div><strong>${esc(value)}</strong><span>${esc(label)}</span></div>`).join('')}</div>`:''}${p.sections.map(([title,text])=>`<h3>${esc(title)}</h3><p class="detail-p">${esc(text)}</p>`).join('')}${linkList(p)}`;
@@ -118,8 +118,17 @@ window.pinOrder=function(arr,ids){var set=new Set(ids),pin=[],rest=[];arr.forEac
   c.push(nd+'.research-grid article{border-top-color:'+T(68,58)+'}');
   c.push('html.dark .research-grid article{border-top-color:'+sh('.5')+'}');
   c.push('dialog::backdrop{background:'+T(13,45)+'cc}');
-  c.push(nd+'.spec-grid>div{background:'+T(97,34)+';border-color:'+T(90,26)+'}');
+  c.push(nd+'.spec-grid>div{background:none;border:0;padding:4px 2px}');
   c.push(nd+'.spec-grid>div>p{color:'+T(24,14)+'}');
+  c.push(nd+'.tags span,'+nd+'.rv-chip,'+nd+'.detail-links a,'+nd+'.menu-toggle,'+nd+'.paper-pdf-head a{border-color:'+T(82,34)+'}');
+  c.push(nd+'.project-card{border-color:'+T(87,26)+'}');
+  c.push(nd+'.feature-list li{border-bottom-color:'+T(88,24)+'}');
+  c.push(nd+'.hashtags span{color:'+a+'}');c.push('html.dark .hashtags span{color:'+bright+'}');
+  c.push(nd+'#misc-toggle{color:'+a+'}');
+  c.push(nd+'.dot{box-shadow:0 0 0 4px '+T(88,42)+'}');
+  c.push('.contact-section .eyebrow,.contact-github,#copy-status{color:'+T(86,52)+'}');
+  c.push('.contact-actions>a{border-bottom-color:'+T(72,45)+'}');
+  c.push('.contact-actions button{color:'+T(90,35)+';border-color:'+T(72,40)+'}');
   c.push(nd+'.paper-pdf-head{background:'+T(95,55)+'}');
   c.push(nd+'.pdf-badge,'+nd+'.paper-pdf-head a{color:'+a+'}');
   c.push(nd+'.paper-pdf-head a{border-color:'+T(82,42)+'}');
