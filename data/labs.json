@@ -4,7 +4,6 @@
   "accent": "#003380",
   "eyebrow": "RECOMMENDATION · LLM RELIABILITY · XAI",
   "intro": "추천의 표현학습과 언어모델의 신뢰성·평가를 연구하는 예비 연구자입니다. 양측 콜드스타트 추천(MDAE)과 RAG·파인튜닝을 실제 서비스와 논문으로 이어 왔습니다.",
-  "ribbon": "서울대 DSBA (강필성 교수) 지원용",
   "pinned": [
    "match",
    "ppc",
@@ -51,7 +50,6 @@
   "accent": "#1f4899",
   "eyebrow": "MULTIMODAL MACHINE UNLEARNING",
   "intro": "연합 환경의 머신 언러닝과 멀티모달 표현 편집을 연구하는 예비 연구자입니다. 삭제된 사용자의 흔적을 선택적으로 지우는 FedUF를 진행하고 있습니다.",
-  "ribbon": "KAIST CILab (김창익 교수) 지원용",
   "pinned": [
    "match",
    "moa",
@@ -144,7 +142,6 @@
   "accent": "#862633",
   "eyebrow": "SPEECH & AUDIO AI",
   "intro": "오디오 분석과 근거 기반 판단을 연구하는 예비 연구자입니다. 합주 음원을 분리·정렬해 차이를 근거와 함께 짚고, 불확실하면 판단을 유보하는 파이프라인을 만들었습니다.",
-  "ribbon": "고려대 SLP (김찬우 교수) 지원용",
   "pinned": [
    "music",
    "persona",
@@ -191,7 +188,6 @@
   "accent": "#1766ff",
   "eyebrow": "LLM AGENTS · HUMAN-IN-THE-LOOP",
   "intro": "사람과 협업하는 LLM 에이전트와 선호 튜닝 기반 대화를 연구하는 예비 연구자입니다. 승인·되돌리기를 갖춘 다단계 에이전트와 페르소나 일관성 대화를 구현해 왔습니다.",
-  "ribbon": "연세대 Language & AGI Lab (여진영 교수) 지원용",
   "pinned": [
    "match",
    "moa",
