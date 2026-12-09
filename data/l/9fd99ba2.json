@@ -1,0 +1,47 @@
+{
+ "slug": "9fd99ba2",
+ "accent": "#003380",
+ "eyebrow": "RECOMMENDATION · LLM RELIABILITY · XAI",
+ "intro": "추천의 표현학습과 언어모델의 신뢰성·평가를 연구하는 예비 연구자입니다. 양측 콜드스타트 추천(MDAE)과 RAG·파인튜닝을 실제 서비스와 논문으로 이어 왔습니다.",
+ "pinned": [
+  "match",
+  "ppc",
+  "persona",
+  "music",
+  "moa",
+  "chiikawa",
+  "dodumrun",
+  "sign"
+ ],
+ "ri": [
+  [
+   "추천을 위한 표현학습",
+   "희소한 행동 로그에서 텍스트·그래프를 결합해, 새 사용자·아이템에도 유효한 추천을 만들 수 있을까요? 양측 콜드스타트(MDAE)와 그래프 모델(HGIB·LightGCN)을 다룹니다.",
+   [
+    "Two-Tower / MDAE",
+    "Graph",
+    "Cold-start"
+   ]
+  ],
+  [
+   "언어모델의 신뢰성·평가",
+   "검색과 파인튜닝은 각각 어떤 오류를 줄일까요? 근거 일치와 생성 정확도를 분리하고, LLM-as-judge·사람 평가로 생성 품질을 검증합니다.",
+   [
+    "RAG",
+    "LLM-as-judge",
+    "Evaluation"
+   ]
+  ],
+  [
+   "설명 가능한 의사결정",
+   "추천·분류 결과가 왜 그렇게 나왔는지, 근거와 함께 검증 가능한 형태로 제시하는 방법에 관심이 있습니다.",
+   [
+    "XAI",
+    "Evidence",
+    "Reliability"
+   ]
+  ]
+ ],
+ "title": "이은진 — 연구 포트폴리오 · 서울대 DSBA",
+ "cv": "assets/cv/9fd99ba2.pdf"
+}

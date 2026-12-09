@@ -1,0 +1,47 @@
+{
+ "slug": "fa392144",
+ "accent": "#1766ff",
+ "eyebrow": "LLM AGENTS · HUMAN-IN-THE-LOOP",
+ "intro": "사람과 협업하는 LLM 에이전트와 선호 튜닝 기반 대화를 연구하는 예비 연구자입니다. 승인·되돌리기를 갖춘 다단계 에이전트와 페르소나 일관성 대화를 구현해 왔습니다.",
+ "pinned": [
+  "match",
+  "moa",
+  "chiikawa",
+  "ppc",
+  "persona",
+  "music",
+  "sign",
+  "dodumrun"
+ ],
+ "ri": [
+  [
+   "도구 사용 LLM 에이전트",
+   "사용자 승인과 복구를 갖춘 신뢰할 수 있는 다단계 에이전트를 만들 수 있을까요? 자연어 입력을 분야별 에이전트로 라우팅하고 오케스트레이션합니다.",
+   [
+    "Agents",
+    "Tool-use",
+    "Human-in-the-loop"
+   ]
+  ],
+  [
+   "선호 튜닝 기반 페르소나 대화",
+   "SFT·DPO로 다중 턴 대화에서 캐릭터 일관성을 유지하는 방법을 연구합니다.",
+   [
+    "SFT & DPO",
+    "Persona",
+    "Dialogue"
+   ]
+  ],
+  [
+   "언어모델의 신뢰성·평가",
+   "LLM-as-judge와 사람 평가로 생성 품질을 검증합니다.",
+   [
+    "LLM-as-judge",
+    "Evaluation",
+    "Reliability"
+   ]
+  ]
+ ],
+ "title": "이은진 — 연구 포트폴리오 · 연세대 Lang&AGI",
+ "cv": "assets/cv/fa392144.pdf"
+}

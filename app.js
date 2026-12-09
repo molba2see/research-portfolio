@@ -115,7 +115,8 @@ window.pinOrder=function(arr,ids){var set=new Set(ids),pin=[],rest=[];arr.forEac
   c.push(nd+'.project-art,'+nd+'.project-art.match,'+nd+'.project-art.language,'+nd+'.project-art.sign,'+nd+'.project-art.research,'+nd+'.project-art.financial,'+nd+'.project-art.customs,'+nd+'.project-art.software{background:'+T(87,62)+'}');
   c.push(nd+'.activity-card,'+nd+'.file-icon,'+nd+'.menu-toggle{background:'+T(97,52)+'}');
   c.push(nd+'.chart-panel,'+nd+'.qualification-card,'+nd+'.detail-note{background:'+T(94,58)+'}');
-  c.push(nd+'.spec-chip,'+nd+'.card-cat,'+nd+'.cat-badge,'+nd+'.tags span,'+nd+'.team-tag,'+nd+'.hashtags span{background:'+T(94,50)+'}');
+  c.push(nd+'.spec-chip,'+nd+'.card-cat,'+nd+'.cat-badge,'+nd+'.tags span,'+nd+'.team-tag,'+nd+'.rv-chip,'+nd+'.hashtags span{background:'+T(94,50)+'}');
+  c.push(nd+'.segmented{background:'+T(94,55)+';border-color:'+T(84,34)+'}');
   c.push(nd+'.cat-badge.alt{background:'+T(91,60)+'}');
   c.push(nd+'.hero-statement em{background:linear-gradient(transparent 72%,'+T(83,60)+' 72%)}');
   c.push('html.dark .hero-statement em{background:linear-gradient(transparent 72%,'+sh('.3')+' 72%)}');
@@ -124,7 +125,7 @@ window.pinOrder=function(arr,ids){var set=new Set(ids),pin=[],rest=[];arr.forEac
   c.push('dialog::backdrop{background:'+T(13,45)+'cc}');
   c.push(nd+'.spec-grid>div{background:none;border:0;padding:4px 2px}');
   c.push(nd+'.spec-grid>div>p{color:'+T(24,14)+'}');
-  c.push(nd+'.tags span,'+nd+'.rv-chip,'+nd+'.detail-links a,'+nd+'.menu-toggle,'+nd+'.paper-pdf-head a{border-color:'+T(82,34)+'}');
+  c.push(nd+'.tags span,'+nd+'.rv-chip,'+nd+'.spec-chip,'+nd+'.detail-links a,'+nd+'.menu-toggle,'+nd+'.paper-pdf-head a{border-color:'+T(82,34)+'}');
   c.push(nd+'.project-card{border-color:'+T(87,26)+'}');
   c.push(nd+'.feature-list li{border-bottom-color:'+T(88,24)+'}');
   c.push(nd+'.hashtags span{color:'+a+'}');c.push('html.dark .hashtags span{color:'+bright+'}');
@@ -142,8 +143,8 @@ window.pinOrder=function(arr,ids){var set=new Set(ids),pin=[],rest=[];arr.forEac
  }
  window.__applyAccent=applyAccent;
  var slug=new URLSearchParams(location.search).get('lab');
- window.__labReady=(!slug)?Promise.resolve():fetch('data/labs.json',{cache:'no-store'}).then(function(r){return r.json();}).then(function(labs){
-  var lab=(labs||[]).find(function(x){return x.slug===slug;});
+ var tok=(slug||'').replace(/[^a-z0-9_-]/gi,'');
+ window.__labReady=(!tok)?Promise.resolve():fetch('data/l/'+tok+'.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(lab){
   if(!lab)return;
   window.__lab=lab;
   if(lab.accent)applyAccent(lab.accent);

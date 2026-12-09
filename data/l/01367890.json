@@ -1,0 +1,47 @@
+{
+ "slug": "01367890",
+ "accent": "#1f4899",
+ "eyebrow": "MULTIMODAL MACHINE UNLEARNING",
+ "intro": "연합 환경의 머신 언러닝과 멀티모달 표현 편집을 연구하는 예비 연구자입니다. 삭제된 사용자의 흔적을 선택적으로 지우는 FedUF를 진행하고 있습니다.",
+ "pinned": [
+  "match",
+  "moa",
+  "ppc",
+  "persona",
+  "music",
+  "chiikawa",
+  "sign",
+  "dodumrun"
+ ],
+ "ri": [
+  [
+   "표현 편집 기반 머신 언러닝",
+   "삭제된 사용자를 전체 재학습 없이 잊게 할 수 있을까요? FedUF에서 영향이 큰 아이템 임베딩과 시퀀스 인코더만 선택적으로 편집하고 보수적으로 재학습합니다.",
+   [
+    "Machine Unlearning",
+    "Federated",
+    "Selective Editing"
+   ]
+  ],
+  [
+   "멀티모달 모델의 언러닝",
+   "선택적·재학습 없는 망각을 비전-언어 표현으로 확장하는 방법에 관심이 있습니다.",
+   [
+    "Multimodal",
+    "Vision-Language",
+    "Forgetting"
+   ]
+  ],
+  [
+   "망각의 엄밀한 평가",
+   "멤버십 추론(U-LiRA)과 프라이버시 감사로 언러닝 모델이 정말 잊었는지 검증합니다.",
+   [
+    "U-LiRA",
+    "Membership Inference",
+    "Privacy"
+   ]
+  ]
+ ],
+ "title": "이은진 — 연구 포트폴리오 · KAIST CILab",
+ "cv": "assets/cv/01367890.pdf"
+}
