@@ -391,12 +391,12 @@ html.dark .paper-pdf-frame{background:#2a2420}
 @media(max-width:760px){.learning-record h3{font-size:22px}.learning-record li{font-size:16px}}
 
 /* Activities: X:AI & D&A as full-width feature rows; 손말·드림멘토 compact */
-.activity-card.feature{grid-column:1 / -1;display:grid;grid-template-columns:minmax(190px,0.82fr) 1.55fr;column-gap:52px;row-gap:3px;align-content:start;padding:34px 38px}
-.activity-card.feature>.mini-label{grid-column:1;grid-row:1}
-.activity-card.feature>h3{grid-column:1;grid-row:2;font-size:31px;margin:8px 0 4px}
-.activity-card.feature>.activity-org{grid-column:1;grid-row:3;font-size:12px}
-.activity-card.feature>.activity-role{grid-column:1;grid-row:4;margin-top:17px;font-size:13px}
-.activity-card.feature>time{grid-column:1;grid-row:5}
+.activity-card.feature{grid-column:1 / -1;display:grid;grid-template-columns:minmax(250px,1fr) 1.25fr;column-gap:50px;row-gap:4px;align-content:start;padding:36px 40px}
+.activity-card.feature>.mini-label{grid-column:1;grid-row:1;font-size:11px}
+.activity-card.feature>h3{grid-column:1;grid-row:2;font-size:40px;margin:11px 0 5px}
+.activity-card.feature>.activity-org{grid-column:1;grid-row:3;font-size:14px}
+.activity-card.feature>.activity-role{grid-column:1;grid-row:4;margin-top:20px;font-size:15px}
+.activity-card.feature>time{grid-column:1;grid-row:5;font-size:12px}
 .activity-card.feature>.activity-description{grid-column:2;grid-row:1 / 5;margin-top:0;font-size:13px;line-height:2.05}
 .activity-card.feature>.activity-videos{grid-column:2;grid-row:5;margin-top:14px}
 .activity-card.feature>.tags{grid-column:2;grid-row:6;margin-top:16px;padding-top:0}
@@ -408,8 +408,9 @@ html.dark .paper-pdf-frame{background:#2a2420}
 @media(max-width:760px){.activity-card.feature{display:flex;flex-direction:column;padding:23px}.activity-card.feature>h3{font-size:25px;margin:8px 0 0}.activity-card.feature>.activity-description{line-height:1.95}}
 
 /* 학회 로고 (X:AI · D&A feature 카드 제목 옆) */
-.activity-card.feature>h3{display:flex;align-items:center;gap:13px}
+.activity-card.feature>h3{display:flex;align-items:center;gap:15px}
 .activity-logo{height:38px;width:auto;max-width:130px;object-fit:contain;flex-shrink:0;border-radius:6px}
+.activity-card.feature .activity-logo{height:50px}
 
 /* 포트레이트 옆 ✦ 별 장식 제거 */
 .portrait-panel::after{content:none}
@@ -464,7 +465,7 @@ html.dark .hashtags span::before{color:#8c7450}
 .card-gh{display:inline-flex}
 .team-tag{display:inline-block;font-size:11px;background:#fff6e2;border:1px solid var(--line);border-radius:20px;padding:5px 14px;margin:4px 0 2px;color:var(--ink)}
 .team-tag b{font-weight:700;color:var(--green);font-size:9px;letter-spacing:.6px;margin-right:7px}
-.role-block{margin:13px 0 8px}
+.role-block{margin:22px 0 18px}
 .role-block .role-k{font-size:9px;font-weight:700;color:var(--green);letter-spacing:.6px;display:block;margin-bottom:6px}
 .role-block p{font-size:12px;line-height:1.7;color:var(--ink);word-break:keep-all}
 html.dark .team-tag{background:#2a2019;border-color:#3f3027}
