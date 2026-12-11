@@ -1,0 +1,47 @@
+{
+ "slug": "c6235ac4",
+ "accent": "#003380",
+ "eyebrow": "MULTI-AGENT LLM · RELIABILITY · BIG-DATA AI",
+ "intro": "여러 LLM 에이전트가 협업할 때 왜 답이 달라지는지와, 검색·튜닝으로 언어모델의 신뢰성을 어떻게 높일지 연구하는 예비 연구자입니다. 추천→제안서→승인으로 이어지는 다중 에이전트 파이프라인(Link:D Match)과 RAG·파인튜닝을 실제 서비스와 논문으로 이어 왔습니다.",
+ "pinned": [
+  "match",
+  "chiikawa",
+  "moa",
+  "ppc",
+  "persona",
+  "music",
+  "sign",
+  "dodumrun"
+ ],
+ "ri": [
+  [
+   "멀티에이전트 LLM의 일관성",
+   "여러 LLM 에이전트가 협업할 때 생기는 답의 불일치를 어떻게 측정하고 줄일 수 있을까요? 자연어 요청을 분야별 에이전트로 라우팅하고, 승인·되돌리기를 갖춘 다단계 오케스트레이션(Link:D Match)을 구현했습니다.",
+   [
+    "Multi-agent",
+    "Consistency",
+    "Orchestration"
+   ]
+  ],
+  [
+   "검색 기반 신뢰성·편향 완화",
+   "언어모델의 편향을 줄이고 검색 근거를 더 충실히 따르게 만들 수 있을까요? RAG와 파인튜닝이 각각 줄이는 오류를 분리하고, LLM-as-judge·사람 평가로 생성 품질을 검증합니다.",
+   [
+    "RAG",
+    "Bias",
+    "Evaluation"
+   ]
+  ],
+  [
+   "빅데이터 기반 표현학습",
+   "희소한 행동 로그에서 그래프·텍스트를 결합해 새 사용자·아이템에도 유효한 표현을 학습할 수 있을까요? 양측 콜드스타트 추천(MDAE)과 그래프 모델(HGIB·LightGCN)을 다룹니다.",
+   [
+    "Graph",
+    "Representation",
+    "Cold-start"
+   ]
+  ]
+ ],
+ "title": "이은진 — 연구 포트폴리오 · 서울과기대 BIGBASE",
+ "cv": "assets/cv/c6235ac4.pdf"
+}
